@@ -1,0 +1,3 @@
+# Only installed by run.py when the system has no Node 22+ (Node and npm as a Python wheel).
+# "nodejs-wheel" (not "-binaries" alone) so that npm is there for `npm ci`.
+nodejs-wheel~=22.0
