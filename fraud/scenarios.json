@@ -1,0 +1,29 @@
+{
+ "keterangan": "Skenario HomeKlin (pesanan Rp100rb-1,0jt). 'expected' ditulis sebelum model dijalankan dan tidak disesuaikan dengan model; 'catatan' menjelaskan alasannya. Dipakai oleh tests_py dan fraud.demo.",
+ "skenario": [
+  {"id": "pelanggan_lama_normal", "nama": "Pelanggan lama, pesanan biasa Rp250rb via QRIS",
+   "request": {"channel": "QRIS", "hour": 14, "amount": 250000, "acct_age_days": 700, "new_device": 0, "new_beneficiary": 0, "txn_count_1h": 0, "txn_count_24h": 1, "failed_login_24h": 0, "geo_distance_km": 5, "amount_vs_avg": 1.0},
+   "expected": ["allow"], "catatan": "Akun lama, perangkat dikenal, nominal sama dengan kebiasaan."},
+  {"id": "pelanggan_lama_transfer_kecil", "nama": "Pelanggan lama, transfer Rp100rb, 1 transaksi/jam",
+   "request": {"channel": "Transfer", "hour": 10, "amount": 100000, "acct_age_days": 1200, "new_device": 0, "new_beneficiary": 0, "txn_count_1h": 1, "txn_count_24h": 2, "failed_login_24h": 0, "geo_distance_km": 8, "amount_vs_avg": 1.0},
+   "expected": ["allow"], "catatan": "Pesanan terkecil HomeKlin, perilaku normal."},
+  {"id": "pelanggan_lama_pesanan_besar", "nama": "Pelanggan lama, pesanan besar Rp1,0jt e-wallet (rata-rata sendiri Rp900rb)",
+   "request": {"channel": "E-Wallet", "hour": 19, "amount": 1000000, "acct_age_days": 400, "new_device": 0, "new_beneficiary": 0, "txn_count_1h": 0, "txn_count_24h": 1, "failed_login_24h": 0, "geo_distance_km": 12, "amount_vs_avg": 1.1},
+   "expected": ["allow", "review"], "catatan": "Nominal tinggi tetapi sesuai kebiasaan; review dapat diterima karena kerugian bila salah = nominal besar."},
+  {"id": "pelanggan_pertama_sah", "nama": "Pelanggan pertama yang sah: akun 1 hari, perangkat baru, alamat baru, Rp250rb, 0 transaksi/jam",
+   "request": {"channel": "QRIS", "hour": 11, "amount": 250000, "acct_age_days": 1, "new_device": 1, "new_beneficiary": 1, "txn_count_1h": 0, "txn_count_24h": 0, "failed_login_24h": 0, "geo_distance_km": 10, "amount_vs_avg": 1.0},
+   "expected": ["allow", "review"], "catatan": "Pelanggan sah baru jangan diblokir; review masih wajar. Lihat hasil_lanjutan.json -> pelanggan_pertama untuk kuantifikasi."},
+  {"id": "akun_baru_serangan", "nama": "Akun baru + perangkat baru + 4 percobaan/jam + gagal login + Rp800rb",
+   "request": {"channel": "Transfer", "hour": 3, "amount": 800000, "acct_age_days": 1, "new_device": 1, "new_beneficiary": 1, "txn_count_1h": 4, "txn_count_24h": 6, "failed_login_24h": 4, "geo_distance_km": 300, "amount_vs_avg": 8},
+   "expected": ["review", "block"], "catatan": "Gabungan semua sinyal fraud praktikum."},
+  {"id": "ambil_alih_akun", "nama": "Akun lama diambil alih: perangkat baru, 3 gagal login, penerima baru, jauh, Rp600rb",
+   "request": {"channel": "E-Wallet", "hour": 2, "amount": 600000, "acct_age_days": 500, "new_device": 1, "new_beneficiary": 1, "txn_count_1h": 2, "txn_count_24h": 3, "failed_login_24h": 3, "geo_distance_km": 250, "amount_vs_avg": 4},
+   "expected": ["review", "block"], "catatan": "Pola ambil alih akun."},
+  {"id": "burst_transaksi", "nama": "Akun lama, 5 transaksi dalam 1 jam, Rp150rb",
+   "request": {"channel": "Kartu", "hour": 15, "amount": 150000, "acct_age_days": 900, "new_device": 0, "new_beneficiary": 0, "txn_count_1h": 5, "txn_count_24h": 9, "failed_login_24h": 0, "geo_distance_km": 10, "amount_vs_avg": 1.2},
+   "expected": ["allow", "review", "block"], "catatan": "Kecepatan tinggi saja belum pasti fraud; semua keputusan dicatat, tidak ada ekspektasi kuat."},
+  {"id": "malam_hari_normal", "nama": "Pelanggan lama memesan jam 02.00, Rp300rb, sinyal lain normal",
+   "request": {"channel": "QRIS", "hour": 2, "amount": 300000, "acct_age_days": 800, "new_device": 0, "new_beneficiary": 0, "txn_count_1h": 0, "txn_count_24h": 1, "failed_login_24h": 0, "geo_distance_km": 6, "amount_vs_avg": 1.0},
+   "expected": ["allow", "review"], "catatan": "Jam malam menaikkan risiko sedikit, tidak cukup untuk blokir."}
+ ]
+}
