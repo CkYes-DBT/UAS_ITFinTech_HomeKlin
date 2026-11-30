@@ -1,0 +1,1097 @@
+{
+ "asumsi": {
+  "c_review": 25000.0,
+  "c_block_pelanggan_baik": 150000.0,
+  "c_fn": "nominal transaksi itu sendiri",
+  "review_dianggap_menyelesaikan_kasus": true,
+  "kapasitas_review_per_60000": 600,
+  "catatan_def_praktikum": "FP*25.000 + FN*rata-rata nominal fraud (Rp677228); alert pada fraud tidak berbiaya",
+  "catatan_def_nominal": "fraud lolos = nominal; tiap review = Rp25.000 (fraud atau bukan); blokir pelanggan baik = Rp150.000"
+ },
+ "split": {
+  "n_latih": 98000,
+  "n_validasi": 42000,
+  "n_uji": 60000,
+  "fraud_latih": 514,
+  "fraud_validasi": 220,
+  "fraud_uji": 314,
+  "uji_sama_dengan_praktikum": true
+ },
+ "seleksi_model": {
+  "A_praktikum_dikalibrasi": {
+   "pr_auc_val": 0.9021015864913278,
+   "mentah": {
+    "brier": 0.0030542787179687167,
+    "ece": 0.007935453433318322,
+    "logloss": 0.01330402257313961
+   },
+   "sigmoid": {
+    "brier_silang": 0.0011958963596799947,
+    "biaya_val": 7184000.0
+   },
+   "isotonic": {
+    "brier_silang": 0.0011873088445473032,
+    "biaya_val": 5984300.0
+   },
+   "metode_terpilih": "isotonic",
+   "biaya_val": 5984300.0
+  },
+  "B_mentah_teregulasi": {
+   "pr_auc_val": 0.9168341116749552,
+   "mentah": {
+    "brier": 0.0009059022164920728,
+    "ece": 0.0004918687634870766,
+    "logloss": 0.004568180762682556
+   },
+   "sigmoid": {
+    "brier_silang": 0.0009254810452711295,
+    "biaya_val": 4425200.0
+   },
+   "isotonic": {
+    "brier_silang": 0.0009703944257126876,
+    "biaya_val": 4206000.0
+   },
+   "metode_terpilih": "isotonic",
+   "biaya_val": 4206000.0
+  },
+  "C_turunan_teregulasi": {
+   "pr_auc_val": 0.9167416445894292,
+   "mentah": {
+    "brier": 0.0009225547790089151,
+    "ece": 0.00033997093970599996,
+    "logloss": 0.004632552015143603
+   },
+   "sigmoid": {
+    "brier_silang": 0.0009364056912198886,
+    "biaya_val": 4359000.0
+   },
+   "isotonic": {
+    "brier_silang": 0.0009477454600120404,
+    "biaya_val": 4767400.0
+   },
+   "metode_terpilih": "sigmoid",
+   "biaya_val": 4359000.0
+  },
+  "D_turunan_dangkal": {
+   "pr_auc_val": 0.9197560453597,
+   "mentah": {
+    "brier": 0.0008899237736847694,
+    "ece": 0.0003763456431015921,
+    "logloss": 0.004434447446278465
+   },
+   "sigmoid": {
+    "brier_silang": 0.0008921155127439698,
+    "biaya_val": 4500200.0
+   },
+   "isotonic": {
+    "brier_silang": 0.0009360103055932384,
+    "biaya_val": 4425200.0
+   },
+   "metode_terpilih": "isotonic",
+   "biaya_val": 4425200.0
+  }
+ },
+ "model_terpilih": "B_mentah_teregulasi",
+ "metode_kalibrasi": "isotonic",
+ "peringkat": {
+  "pr_auc_praktikum": 0.929675159764807,
+  "pr_auc_lanjutan": 0.9247807186530856,
+  "roc_auc_praktikum": 0.9950723008799127,
+  "roc_auc_lanjutan": 0.9958467092433416
+ },
+ "kalibrasi": {
+  "praktikum_skor_mentah": {
+   "brier": 0.004833521259480317,
+   "ece": 0.013824428251810024,
+   "logloss": 0.020888607313541006
+  },
+  "lanjutan_belum_dikalibrasi": {
+   "brier": 0.0008423549086570251,
+   "ece": 0.00026252351593531944,
+   "logloss": 0.0039597199603023155
+  },
+  "lanjutan_terkalibrasi": {
+   "brier": 0.0008474205841058171,
+   "ece": 0.0004545121591448682,
+   "logloss": 0.004116940706875088
+  },
+  "praktikum_dikalibrasi_validasi": {
+   "brier": 0.0009635247629906855,
+   "ece": 0.0006357879922240392,
+   "logloss": 0.004696627010553127
+  },
+  "praktikum_98k_skor_mentah": {
+   "brier": 0.003056757556545449,
+   "ece": 0.008179396505146172,
+   "logloss": 0.013255662855301935
+  },
+  "metode": "isotonic",
+  "reliabilitas": {
+   "praktikum": [
+    {
+     "lo": 0,
+     "hi": 0.001,
+     "n": 0,
+     "rata_prediksi": null,
+     "frac_fraud": null
+    },
+    {
+     "lo": 0.001,
+     "hi": 0.005,
+     "n": 44997,
+     "rata_prediksi": 0.0038033195217478627,
+     "frac_fraud": 2.222370380247572e-05
+    },
+    {
+     "lo": 0.005,
+     "hi": 0.01,
+     "n": 7997,
+     "rata_prediksi": 0.006898208898205953,
+     "frac_fraud": 0.00025009378516943853
+    },
+    {
+     "lo": 0.01,
+     "hi": 0.05,
+     "n": 4746,
+     "rata_prediksi": 0.01957792365560099,
+     "frac_fraud": 0.0008428150021070375
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 670,
+     "rata_prediksi": 0.07026755771880426,
+     "frac_fraud": 0.004477611940298508
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.25,
+     "n": 591,
+     "rata_prediksi": 0.15755163379332351,
+     "frac_fraud": 0.00338409475465313
+    },
+    {
+     "lo": 0.25,
+     "hi": 0.5,
+     "n": 316,
+     "rata_prediksi": 0.3602217243829933,
+     "frac_fraud": 0.015822784810126583
+    },
+    {
+     "lo": 0.5,
+     "hi": 0.75,
+     "n": 222,
+     "rata_prediksi": 0.6173557553448655,
+     "frac_fraud": 0.02702702702702703
+    },
+    {
+     "lo": 0.75,
+     "hi": 0.9,
+     "n": 111,
+     "rata_prediksi": 0.818431721948788,
+     "frac_fraud": 0.09009009009009009
+    },
+    {
+     "lo": 0.9,
+     "hi": 1.0,
+     "n": 350,
+     "rata_prediksi": 0.9780705182534941,
+     "frac_fraud": 0.8028571428571428
+    }
+   ],
+   "mentah": [
+    {
+     "lo": 0,
+     "hi": 0.001,
+     "n": 57293,
+     "rata_prediksi": 7.394619682775387e-05,
+     "frac_fraud": 8.727069624561465e-05
+    },
+    {
+     "lo": 0.001,
+     "hi": 0.005,
+     "n": 1619,
+     "rata_prediksi": 0.002133918929670877,
+     "frac_fraud": 0.004323656578134651
+    },
+    {
+     "lo": 0.005,
+     "hi": 0.01,
+     "n": 306,
+     "rata_prediksi": 0.007179506326443776,
+     "frac_fraud": 0.006535947712418301
+    },
+    {
+     "lo": 0.01,
+     "hi": 0.05,
+     "n": 349,
+     "rata_prediksi": 0.02284487342740916,
+     "frac_fraud": 0.025787965616045846
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 65,
+     "rata_prediksi": 0.07135706194465305,
+     "frac_fraud": 0.09230769230769231
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.25,
+     "n": 61,
+     "rata_prediksi": 0.1525040098428472,
+     "frac_fraud": 0.13114754098360656
+    },
+    {
+     "lo": 0.25,
+     "hi": 0.5,
+     "n": 28,
+     "rata_prediksi": 0.3441435663874312,
+     "frac_fraud": 0.2857142857142857
+    },
+    {
+     "lo": 0.5,
+     "hi": 0.75,
+     "n": 23,
+     "rata_prediksi": 0.6440844455217972,
+     "frac_fraud": 0.782608695652174
+    },
+    {
+     "lo": 0.75,
+     "hi": 0.9,
+     "n": 24,
+     "rata_prediksi": 0.8249594036613145,
+     "frac_fraud": 0.9166666666666666
+    },
+    {
+     "lo": 0.9,
+     "hi": 1.0,
+     "n": 232,
+     "rata_prediksi": 0.9847794415931189,
+     "frac_fraud": 0.9870689655172413
+    }
+   ],
+   "terkalibrasi": [
+    {
+     "lo": 0,
+     "hi": 0.001,
+     "n": 57424,
+     "rata_prediksi": 0.00012511231906226034,
+     "frac_fraud": 8.707160769016439e-05
+    },
+    {
+     "lo": 0.001,
+     "hi": 0.005,
+     "n": 1,
+     "rata_prediksi": 0.0018517189633445405,
+     "frac_fraud": 0.0
+    },
+    {
+     "lo": 0.005,
+     "hi": 0.01,
+     "n": 759,
+     "rata_prediksi": 0.0072072072072072065,
+     "frac_fraud": 0.0013175230566534915
+    },
+    {
+     "lo": 0.01,
+     "hi": 0.05,
+     "n": 1394,
+     "rata_prediksi": 0.017068642413018476,
+     "frac_fraud": 0.01291248206599713
+    },
+    {
+     "lo": 0.05,
+     "hi": 0.1,
+     "n": 107,
+     "rata_prediksi": 0.0697582708184845,
+     "frac_fraud": 0.102803738317757
+    },
+    {
+     "lo": 0.1,
+     "hi": 0.25,
+     "n": 2,
+     "rata_prediksi": 0.21455564105293015,
+     "frac_fraud": 0.5
+    },
+    {
+     "lo": 0.25,
+     "hi": 0.5,
+     "n": 34,
+     "rata_prediksi": 0.39731685503068054,
+     "frac_fraud": 0.2647058823529412
+    },
+    {
+     "lo": 0.5,
+     "hi": 0.75,
+     "n": 12,
+     "rata_prediksi": 0.6408269376788868,
+     "frac_fraud": 0.8333333333333334
+    },
+    {
+     "lo": 0.75,
+     "hi": 0.9,
+     "n": 0,
+     "rata_prediksi": null,
+     "frac_fraud": null
+    },
+    {
+     "lo": 0.9,
+     "hi": 1.0,
+     "n": 267,
+     "rata_prediksi": 0.9846249687890138,
+     "frac_fraud": 0.9700374531835206
+    }
+   ]
+  }
+ },
+ "kebijakan": {
+  "tanpa_model": {
+   "biaya_def_praktikum": 212649698.66412213,
+   "biaya_nominal_nyata": 190164300.0,
+   "recall": 0.0,
+   "presisi": 0.0,
+   "fraud_hilang_rp": 190164300.0,
+   "alert": 0.0,
+   "review": 0.0,
+   "block": 0.0,
+   "blokir_pelanggan_baik": 0.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     190301163.45419848,
+     234321005.5343511
+    ],
+    "biaya_nominal_nyata": [
+     154871880.0,
+     226342657.5
+    ],
+    "recall": [
+     0.0,
+     0.0
+    ],
+    "presisi": [
+     0.0,
+     0.0
+    ],
+    "fraud_hilang_rp": [
+     154871880.0,
+     226342657.5
+    ],
+    "alert": [
+     0.0,
+     0.0
+    ],
+    "review": [
+     0.0,
+     0.0
+    ],
+    "block": [
+     0.0,
+     0.0
+    ],
+    "blokir_pelanggan_baik": [
+     0.0,
+     0.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    149729797.5,
+    220090012.5
+   ]
+  },
+  "praktikum_ambang_di_uji": {
+   "biaya_def_praktikum": 18417338.454198472,
+   "biaya_nominal_nyata": 15846100.0,
+   "recall": 0.9394904458598726,
+   "presisi": 0.5705996131528046,
+   "fraud_hilang_rp": 2921100.0,
+   "alert": 517.0,
+   "review": 517.0,
+   "block": 0.0,
+   "blokir_pelanggan_baik": 0.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     12873261.73664122,
+     24290462.80295801
+    ],
+    "biaya_nominal_nyata": [
+     13773897.5,
+     18453620.0
+    ],
+    "recall": [
+     0.9126128427865782,
+     0.9641579979685475
+    ],
+    "presisi": [
+     0.5296153417947006,
+     0.6108025426419887
+    ],
+    "fraud_hilang_rp": [
+     1236272.5,
+     5414377.5
+    ],
+    "alert": [
+     473.0,
+     562.025
+    ],
+    "review": [
+     473.0,
+     562.025
+    ],
+    "block": [
+     0.0,
+     0.0
+    ],
+    "blokir_pelanggan_baik": [
+     0.0,
+     0.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    7624357.5,
+    12485127.5
+   ]
+  },
+  "praktikum_ambang_di_validasi": {
+   "biaya_def_praktikum": 25635653.435114503,
+   "biaya_nominal_nyata": 24139600.0,
+   "recall": 0.9490445859872612,
+   "presisi": 0.3348314606741573,
+   "fraud_hilang_rp": 1889600.0,
+   "alert": 890.0,
+   "review": 890.0,
+   "block": 0.0,
+   "blokir_pelanggan_baik": 0.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     20367146.009064887,
+     30803993.73568702
+    ],
+    "biaya_nominal_nyata": [
+     22244600.0,
+     26063112.5
+    ],
+    "recall": [
+     0.9249127239063999,
+     0.9716289568149679
+    ],
+    "presisi": [
+     0.305842861553918,
+     0.3649401703012975
+    ],
+    "fraud_hilang_rp": [
+     904475.0,
+     3017927.4999999995
+    ],
+    "alert": [
+     830.975,
+     950.025
+    ],
+    "review": [
+     830.975,
+     950.025
+    ],
+    "block": [
+     0.0,
+     0.0
+    ],
+    "blokir_pelanggan_baik": [
+     0.0,
+     0.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    16080770.0,
+    19941820.0
+   ]
+  },
+  "praktikum_ambang_validasi_biaya_nominal": {
+   "biaya_def_praktikum": 19505708.49236641,
+   "biaya_nominal_nyata": 15412200.0,
+   "recall": 0.9203821656050956,
+   "presisi": 0.7372448979591837,
+   "fraud_hilang_rp": 5612200.0,
+   "alert": 392.0,
+   "review": 392.0,
+   "block": 0.0,
+   "blokir_pelanggan_baik": 0.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     13134403.435114503,
+     26228616.889312975
+    ],
+    "biaya_nominal_nyata": [
+     11960550.0,
+     19929385.0
+    ],
+    "recall": [
+     0.8892402629016553,
+     0.9482786429365962
+    ],
+    "presisi": [
+     0.6940273894380341,
+     0.7792264752791069
+    ],
+    "fraud_hilang_rp": [
+     2325897.5,
+     10076762.5
+    ],
+    "alert": [
+     353.975,
+     430.025
+    ],
+    "review": [
+     353.975,
+     430.025
+    ],
+    "block": [
+     0.0,
+     0.0
+    ],
+    "blokir_pelanggan_baik": [
+     0.0,
+     0.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    6147017.5,
+    13783162.5
+   ]
+  },
+  "lanjutan_tanpa_batas_kapasitas": {
+   "biaya_def_praktikum": 29995818.606870227,
+   "biaya_nominal_nyata": 6045500.0,
+   "recall": 0.8630573248407644,
+   "presisi": 0.8856209150326797,
+   "fraud_hilang_rp": 3820500.0,
+   "alert": 306.0,
+   "review": 41.0,
+   "block": 265.0,
+   "blokir_pelanggan_baik": 8.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     21618453.53053435,
+     38208239.39169846
+    ],
+    "biaya_nominal_nyata": [
+     4285885.0,
+     8011139.999999995
+    ],
+    "recall": [
+     0.8237285419382877,
+     0.8972602739726028
+    ],
+    "presisi": [
+     0.8489149469897767,
+     0.9184952978056427
+    ],
+    "fraud_hilang_rp": [
+     2344242.5,
+     5613955.0
+    ],
+    "alert": [
+     273.975,
+     340.0
+    ],
+    "review": [
+     29.975,
+     54.02499999999998
+    ],
+    "block": [
+     234.975,
+     298.0
+    ],
+    "blokir_pelanggan_baik": [
+     3.0,
+     14.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "lanjutan": {
+   "biaya_def_praktikum": 29995818.606870227,
+   "biaya_nominal_nyata": 6045500.0,
+   "recall": 0.8630573248407644,
+   "presisi": 0.8856209150326797,
+   "fraud_hilang_rp": 3820500.0,
+   "alert": 306.0,
+   "review": 41.0,
+   "block": 265.0,
+   "blokir_pelanggan_baik": 8.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     21618453.53053435,
+     38208239.39169846
+    ],
+    "biaya_nominal_nyata": [
+     4285885.0,
+     8011139.999999995
+    ],
+    "recall": [
+     0.8237285419382877,
+     0.8972602739726028
+    ],
+    "presisi": [
+     0.8489149469897767,
+     0.9184952978056427
+    ],
+    "fraud_hilang_rp": [
+     2344242.5,
+     5613955.0
+    ],
+    "alert": [
+     273.975,
+     340.0
+    ],
+    "review": [
+     29.975,
+     54.02499999999998
+    ],
+    "block": [
+     234.975,
+     298.0
+    ],
+    "blokir_pelanggan_baik": [
+     3.0,
+     14.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "lanjutan_pagar": {
+   "biaya_def_praktikum": 30070818.606870227,
+   "biaya_nominal_nyata": 6120500.0,
+   "recall": 0.8630573248407644,
+   "presisi": 0.8770226537216829,
+   "fraud_hilang_rp": 3820500.0,
+   "alert": 309.0,
+   "review": 44.0,
+   "block": 265.0,
+   "blokir_pelanggan_baik": 8.0,
+   "ci95": {
+    "biaya_def_praktikum": [
+     21692203.53053435,
+     38405739.391698465
+    ],
+    "biaya_nominal_nyata": [
+     4352400.0,
+     8101229.999999998
+    ],
+    "recall": [
+     0.8237285419382877,
+     0.8972602739726028
+    ],
+    "presisi": [
+     0.839114033459972,
+     0.9100544376611641
+    ],
+    "fraud_hilang_rp": [
+     2344242.5,
+     5613955.0
+    ],
+    "alert": [
+     276.0,
+     343.025
+    ],
+    "review": [
+     32.0,
+     58.0
+    ],
+    "block": [
+     234.975,
+     298.0
+    ],
+    "blokir_pelanggan_baik": [
+     3.0,
+     14.0
+    ]
+   },
+   "selisih_biaya_vs_lanjutan_ci95": [
+    0.0,
+    175000.0
+   ]
+  }
+ },
+ "kebocoran_ambang": {
+  "per_seed": [
+   {
+    "seed": 7,
+    "ambang_validasi": 0.16983441861397852,
+    "ambang_uji": 0.5963013760286509,
+    "biaya_uji_ambang_validasi": 25635653.435114503,
+    "biaya_uji_ambang_uji": 19024023.47328244,
+    "optimisme_rp": 6611629.961832061,
+    "optimisme_persen": 25.790760428894565
+   },
+   {
+    "seed": 0,
+    "ambang_validasi": 0.5308463567071825,
+    "ambang_uji": 0.6318328626864166,
+    "biaya_uji_ambang_validasi": 22094566.79389313,
+    "biaya_uji_ambang_uji": 20571795.133587785,
+    "optimisme_rp": 1522771.6603053436,
+    "optimisme_persen": 6.892063892948709
+   },
+   {
+    "seed": 1,
+    "ambang_validasi": 0.5249009039265318,
+    "ambang_uji": 0.36988250031507003,
+    "biaya_uji_ambang_validasi": 21778480.152671754,
+    "biaya_uji_ambang_uji": 20715110.114503816,
+    "optimisme_rp": 1063370.0381679386,
+    "optimisme_persen": 4.882664128596162
+   },
+   {
+    "seed": 2,
+    "ambang_validasi": 0.273733232241502,
+    "ambang_uji": 0.47297355649469647,
+    "biaya_uji_ambang_validasi": 21540110.114503816,
+    "biaya_uji_ambang_uji": 18744566.79389313,
+    "optimisme_rp": 2795543.320610687,
+    "optimisme_persen": 12.97831490066681
+   },
+   {
+    "seed": 3,
+    "ambang_validasi": 0.40818954791360007,
+    "ambang_uji": 0.4965150892787579,
+    "biaya_uji_ambang_validasi": 19869566.79389313,
+    "biaya_uji_ambang_uji": 19071795.133587785,
+    "optimisme_rp": 797771.6603053436,
+    "optimisme_persen": 4.015043048399712
+   },
+   {
+    "seed": 4,
+    "ambang_validasi": 0.4720564515049389,
+    "ambang_uji": 0.5283630144636232,
+    "biaya_uji_ambang_validasi": 20796795.133587785,
+    "biaya_uji_ambang_uji": 20524023.47328244,
+    "optimisme_rp": 272771.66030534357,
+    "optimisme_persen": 1.311604305149906
+   }
+  ],
+  "optimisme_persen_rata2": 9.31174178410931,
+  "optimisme_persen_min": 1.311604305149906,
+  "optimisme_persen_maks": 25.790760428894565
+ },
+ "ambang_praktikum": {
+  "di_uji": 0.6830467617073198,
+  "di_validasi_def_praktikum": 0.16983441861397852,
+  "di_validasi_def_nominal": 0.7333307046991446
+ },
+ "sensitivitas": {
+  "c_review": [
+   {
+    "c_review": 10000,
+    "lanjutan": {
+     "biaya_def_praktikum": 25975763.54961832,
+     "biaya_nominal_nyata": 4663000.0,
+     "recall": 0.89171974522293,
+     "presisi": 0.7035175879396985,
+     "fraud_hilang_rp": 2713000.0,
+     "alert": 398.0,
+     "review": 180.0,
+     "block": 218.0,
+     "blokir_pelanggan_baik": 1.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 22865110.114503816,
+     "biaya_nominal_nyata": 9276800.0,
+     "recall": 0.9426751592356688,
+     "presisi": 0.4094052558782849,
+     "fraud_hilang_rp": 2046800.0,
+     "alert": 723.0,
+     "review": 723.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   },
+   {
+    "c_review": 25000,
+    "lanjutan": {
+     "biaya_def_praktikum": 29995818.606870227,
+     "biaya_nominal_nyata": 6045500.0,
+     "recall": 0.8630573248407644,
+     "presisi": 0.8856209150326797,
+     "fraud_hilang_rp": 3820500.0,
+     "alert": 306.0,
+     "review": 41.0,
+     "block": 265.0,
+     "blokir_pelanggan_baik": 8.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 19505708.49236641,
+     "biaya_nominal_nyata": 15412200.0,
+     "recall": 0.9203821656050956,
+     "presisi": 0.7372448979591837,
+     "fraud_hilang_rp": 5612200.0,
+     "alert": 392.0,
+     "review": 392.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   },
+   {
+    "c_review": 100000,
+    "lanjutan": {
+     "biaya_def_praktikum": 32906960.30534351,
+     "biaya_nominal_nyata": 7592000.0,
+     "recall": 0.8471337579617835,
+     "presisi": 0.9432624113475178,
+     "fraud_hilang_rp": 5192000.0,
+     "alert": 282.0,
+     "review": 0.0,
+     "block": 282.0,
+     "blokir_pelanggan_baik": 16.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 33734188.645038165,
+     "biaya_nominal_nyata": 41023800.0,
+     "recall": 0.8439490445859873,
+     "presisi": 0.9233449477351916,
+     "fraud_hilang_rp": 12323800.0,
+     "alert": 287.0,
+     "review": 287.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   },
+   {
+    "c_review": 250000,
+    "lanjutan": {
+     "biaya_def_praktikum": 32906960.30534351,
+     "biaya_nominal_nyata": 7592000.0,
+     "recall": 0.8471337579617835,
+     "presisi": 0.9432624113475178,
+     "fraud_hilang_rp": 5192000.0,
+     "alert": 282.0,
+     "review": 0.0,
+     "block": 282.0,
+     "blokir_pelanggan_baik": 16.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 46853755.438931294,
+     "biaya_nominal_nyata": 80659600.0,
+     "recall": 0.7802547770700637,
+     "presisi": 0.98,
+     "fraud_hilang_rp": 18159600.0,
+     "alert": 250.0,
+     "review": 250.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   }
+  ],
+  "c_block": [
+   {
+    "c_block": 50000,
+    "lanjutan": {
+     "biaya_def_praktikum": 27964133.587786257,
+     "biaya_nominal_nyata": 4987900.0,
+     "recall": 0.8726114649681529,
+     "presisi": 0.8867313915857605,
+     "fraud_hilang_rp": 3762900.0,
+     "alert": 309.0,
+     "review": 31.0,
+     "block": 278.0,
+     "blokir_pelanggan_baik": 9.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 19505708.49236641,
+     "biaya_nominal_nyata": 15412200.0,
+     "recall": 0.9203821656050956,
+     "presisi": 0.7372448979591837,
+     "fraud_hilang_rp": 5612200.0,
+     "alert": 392.0,
+     "review": 392.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   },
+   {
+    "c_block": 150000,
+    "lanjutan": {
+     "biaya_def_praktikum": 29995818.606870227,
+     "biaya_nominal_nyata": 6045500.0,
+     "recall": 0.8630573248407644,
+     "presisi": 0.8856209150326797,
+     "fraud_hilang_rp": 3820500.0,
+     "alert": 306.0,
+     "review": 41.0,
+     "block": 265.0,
+     "blokir_pelanggan_baik": 8.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 19505708.49236641,
+     "biaya_nominal_nyata": 15412200.0,
+     "recall": 0.9203821656050956,
+     "presisi": 0.7372448979591837,
+     "fraud_hilang_rp": 5612200.0,
+     "alert": 392.0,
+     "review": 392.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   },
+   {
+    "c_block": 300000,
+    "lanjutan": {
+     "biaya_def_praktikum": 31350275.28625954,
+     "biaya_nominal_nyata": 6319400.0,
+     "recall": 0.856687898089172,
+     "presisi": 0.8848684210526315,
+     "fraud_hilang_rp": 3869400.0,
+     "alert": 304.0,
+     "review": 86.0,
+     "block": 218.0,
+     "blokir_pelanggan_baik": 1.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 19505708.49236641,
+     "biaya_nominal_nyata": 15412200.0,
+     "recall": 0.9203821656050956,
+     "presisi": 0.7372448979591837,
+     "fraud_hilang_rp": 5612200.0,
+     "alert": 392.0,
+     "review": 392.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   },
+   {
+    "c_block": 500000,
+    "lanjutan": {
+     "biaya_def_praktikum": 31350275.28625954,
+     "biaya_nominal_nyata": 6519400.0,
+     "recall": 0.856687898089172,
+     "presisi": 0.8848684210526315,
+     "fraud_hilang_rp": 3869400.0,
+     "alert": 304.0,
+     "review": 86.0,
+     "block": 218.0,
+     "blokir_pelanggan_baik": 1.0
+    },
+    "praktikum_ambang_validasi": {
+     "biaya_def_praktikum": 19505708.49236641,
+     "biaya_nominal_nyata": 15412200.0,
+     "recall": 0.9203821656050956,
+     "presisi": 0.7372448979591837,
+     "fraud_hilang_rp": 5612200.0,
+     "alert": 392.0,
+     "review": 392.0,
+     "block": 0.0,
+     "blokir_pelanggan_baik": 0.0
+    }
+   }
+  ],
+  "kapasitas": [
+   {
+    "kapasitas_review": null,
+    "lanjutan": {
+     "biaya_def_praktikum": 29995818.606870227,
+     "biaya_nominal_nyata": 6045500.0,
+     "recall": 0.8630573248407644,
+     "presisi": 0.8856209150326797,
+     "fraud_hilang_rp": 3820500.0,
+     "alert": 306.0,
+     "review": 41.0,
+     "block": 265.0,
+     "blokir_pelanggan_baik": 8.0
+    }
+   },
+   {
+    "kapasitas_review": 600,
+    "lanjutan": {
+     "biaya_def_praktikum": 29995818.606870227,
+     "biaya_nominal_nyata": 6045500.0,
+     "recall": 0.8630573248407644,
+     "presisi": 0.8856209150326797,
+     "fraud_hilang_rp": 3820500.0,
+     "alert": 306.0,
+     "review": 41.0,
+     "block": 265.0,
+     "blokir_pelanggan_baik": 8.0
+    }
+   },
+   {
+    "kapasitas_review": 60,
+    "lanjutan": {
+     "biaya_def_praktikum": 29995818.606870227,
+     "biaya_nominal_nyata": 6045500.0,
+     "recall": 0.8630573248407644,
+     "presisi": 0.8856209150326797,
+     "fraud_hilang_rp": 3820500.0,
+     "alert": 306.0,
+     "review": 41.0,
+     "block": 265.0,
+     "blokir_pelanggan_baik": 8.0
+    }
+   },
+   {
+    "kapasitas_review": 30,
+    "lanjutan": {
+     "biaya_def_praktikum": 31125275.28625954,
+     "biaya_nominal_nyata": 6729100.0,
+     "recall": 0.856687898089172,
+     "presisi": 0.911864406779661,
+     "fraud_hilang_rp": 4779100.0,
+     "alert": 295.0,
+     "review": 30.0,
+     "block": 265.0,
+     "blokir_pelanggan_baik": 8.0
+    }
+   },
+   {
+    "kapasitas_review": 15,
+    "lanjutan": {
+     "biaya_def_praktikum": 32906960.30534351,
+     "biaya_nominal_nyata": 6917000.0,
+     "recall": 0.8471337579617835,
+     "presisi": 0.9432624113475178,
+     "fraud_hilang_rp": 5192000.0,
+     "alert": 282.0,
+     "review": 15.0,
+     "block": 267.0,
+     "blokir_pelanggan_baik": 9.0
+    }
+   },
+   {
+    "kapasitas_review": 0,
+    "lanjutan": {
+     "biaya_def_praktikum": 32906960.30534351,
+     "biaya_nominal_nyata": 7592000.0,
+     "recall": 0.8471337579617835,
+     "presisi": 0.9432624113475178,
+     "fraud_hilang_rp": 5192000.0,
+     "alert": 282.0,
+     "review": 0.0,
+     "block": 282.0,
+     "blokir_pelanggan_baik": 16.0
+    }
+   }
+  ]
+ },
+ "pelanggan_pertama": {
+  "n": 59686,
+  "frac_allow": 0.9335019937673826,
+  "frac_review": 0.04917401065576517,
+  "frac_block": 0.017323995576852193,
+  "median_skor": 0.023026315789473683,
+  "p95_skor": 0.36363636363636365,
+  "catatan": "Kontrafaktual pada pelanggan sah; data sintetis hampir tidak memuat pelanggan sah baru, jadi ini ekstrapolasi model."
+ },
+ "praktikum_asli": {
+  "best_cost": 18417338.454198472,
+  "nomodel_cost": 212649698.6641221,
+  "best_tp": 295,
+  "best_fp": 222,
+  "best_fn": 19
+ },
+ "detik_total": 40.13895069999853,
+ "detik_latih": 7.288693300011801
+}
