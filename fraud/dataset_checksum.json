@@ -1,0 +1,6 @@
+{
+ "sha256_csv": "3cb843fe8d20913b6b206a6c868178e3d837d749938566e5212acf0227c90bc0",
+ "baris": 200000,
+ "jumlah_fraud": 1048,
+ "keterangan": "SHA-256 teks CSV transaksi_fraud.csv praktikum; generator fraud/data.py (seed 42) menghasilkan byte yang sama (diverifikasi dengan numpy 2.5.3 / pandas 3.0.6). CSV 10 MB tidak di-commit; dibangkitkan ulang bila perlu."
+}
