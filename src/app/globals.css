@@ -1,0 +1,396 @@
+@import "tailwindcss";
+
+/*
+ * HomeKlin design tokens: the single source for colour, type, spacing, radii, elevation,
+ * layering and motion. Most apps still use the T3b tokens (their old doc is in git history, commit
+ * 96335bf); the redesign (T3c) is in markdown/design.md and is live on the landing page and the admin
+ * console through `.theme-forest` (see below).
+ *
+ * Tailwind's default palette, radii, shadows, font sizes and fonts are cleared below, so a
+ * component can only use these tokens (a stray `text-zinc-600` simply does not exist).
+ * `static` emits every variable even when no utility uses it, so `var(--z-nav)` etc. work.
+ *
+ * Light theme only (user decision, 2026-10-18): customers check on their home from a phone in
+ * daylight, and agency staff work at desks in lit rooms. See markdown/design.md.
+ */
+@theme static {
+  --color-*: initial;
+  --radius-*: initial;
+  --shadow-*: initial;
+  --text-*: initial;
+  --font-*: initial;
+
+  /* Neutrals: a cool off-white tinted toward the brand hue (165, evergreen). Never pure white. */
+  --color-canvas: oklch(0.982 0.005 165); /* page background */
+  --color-surface: oklch(0.997 0.002 165); /* cards, bars, inputs */
+  --color-surface-sunken: oklch(0.958 0.009 165); /* chips, hover fill on surface, tracks */
+  --color-panel: oklch(0.966 0.008 165); /* back-office sidebar, landing footer */
+  --color-border: oklch(0.91 0.012 165); /* dividers, card edges (decorative) */
+  --color-border-control: oklch(0.6 0.02 165); /* form-control edges: 3.9:1 on surface */
+  --color-ink: oklch(0.24 0.025 165); /* headings, body text: 16.2:1 on surface */
+  --color-ink-muted: oklch(0.44 0.02 165); /* secondary text: 7.6:1 on surface, 7.3:1 on canvas */
+  --color-ink-faint: oklch(0.52 0.018 165); /* meta, placeholders: 5.4:1 on surface, 4.8:1 on sunken */
+  --color-on-brand: oklch(0.995 0.003 165); /* text and icons on brand-600 and darker */
+
+  /* Brand: evergreen. Text sits on 600 and darker only; 500 and lighter are decoration. */
+  --color-brand-50: oklch(0.968 0.02 165); /* tinted panels, icon circles, live pill */
+  --color-brand-100: oklch(0.935 0.04 165); /* selected nav item: brand-800 text on it 8.8:1 */
+  --color-brand-200: oklch(0.875 0.065 165); /* hover border on tints */
+  --color-brand-300: oklch(0.79 0.09 165); /* timeline line, decorative strokes */
+  --color-brand-500: oklch(0.6 0.11 165); /* live dot; never under text (white on it 3.7:1) */
+  --color-brand-600: oklch(0.5 0.095 165); /* primary buttons, focus ring: white text 5.7:1 */
+  --color-brand-700: oklch(0.43 0.082 165); /* hover, text links, live text: 7.7:1 on surface */
+  --color-brand-800: oklch(0.36 0.068 165); /* pressed, text on brand-100 */
+  --color-brand-900: oklch(0.29 0.05 165); /* pressed on brand-700 */
+
+  /* Focus ring. Containers on brand colour set --color-focus to on-brand locally. */
+  --color-focus: var(--color-brand-600);
+
+  /* Semantic states: text colour (>= 5:1 on its surface) plus a tinted surface. */
+  --color-success: oklch(0.5 0.11 150);
+  --color-success-surface: oklch(0.955 0.035 150);
+  --color-warning: oklch(0.52 0.11 65);
+  --color-warning-surface: oklch(0.962 0.04 85);
+  --color-danger: oklch(0.52 0.17 25);
+  --color-danger-surface: oklch(0.962 0.018 25);
+  --color-info: oklch(0.5 0.1 235);
+  --color-info-surface: oklch(0.958 0.022 235);
+
+  /* Live video is the reassuring core of the product, so it wears the brand green, never a red
+     REC dot. Always paired with words ("Sedang berlangsung"). */
+  --color-live: var(--color-brand-700);
+  --color-live-surface: var(--color-brand-50);
+  --color-live-dot: var(--color-brand-500);
+
+  /* Star rating icon only (T30). The number next to it carries the meaning, in ink. */
+  --color-rating: oklch(0.7 0.15 70);
+
+  /* Redesign palette (markdown/design.md, 2026-10-19): forest green for trust, lime for the one
+     action, cream for calm. New names only; the names the redesign shares with T3b (canvas, ink,
+     border, ...) get their new values inside .theme-forest below. Contrast ratios: design.md. */
+  --color-primary: #1b3d2b; /* forest: primary buttons, selected cards; white on it 12.0:1 */
+  --color-primary-container: #22513a; /* CTA shell; cream on it 8.1:1 */
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #f3f2ea;
+  --color-lime: #d8ef6b; /* the one action per viewport; text colour only on the dark greens */
+  --color-on-lime: #14271c; /* 12.3:1 on lime */
+  --color-lime-wash: #e6edc8; /* icon wells, FAQ toggle */
+  --color-on-lime-wash: #1b3d2b; /* 9.9:1 on lime-wash */
+  --color-mint: #2f7a55; /* check icons, status graphics; white on it 5.2:1 */
+  --color-mint-bright: #3c8a64; /* the live dot only; never under text */
+  --color-card: #ffffff; /* cards, FAQ rows, panels on cream */
+  --color-field: #f7f6f0; /* input fill inside a white panel */
+  --color-sunken: #ecebe2; /* separators, sunken chips, table headers */
+  --color-frame: #dfe8df; /* a video frame before its picture arrives (admin live monitor, M1); ink on it 12.5:1, ink-muted 5.1:1 */
+  --color-band: #132a1f; /* dark bands, footer, utility bar */
+  --color-band-raised: #24443a; /* step cards on a dark band */
+  --color-on-band: #f3f2ea; /* 13.6:1 on band */
+  --color-on-band-muted: #b3c4b8; /* 8.3:1 on band, 5.9:1 on band-raised, 6.6:1 on primary */
+  --color-outline: #1b3d2b; /* outline buttons and circular icon buttons */
+  --color-wordmark-ghost: #24503a; /* the oversized footer wordmark; decorative, aria-hidden */
+
+  /* Type: Figtree for text, Bricolage Grotesque for display (h1, h2, wordmark, landing prices). */
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bricolage), var(--font-figtree), ui-sans-serif, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Redesign accent: Instrument Serif italic for the one to three benefit words in a headline. */
+  --font-accent: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.25rem;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.75rem;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.75rem;
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: 1.875rem;
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: 2.25rem;
+  --text-4xl: 2.25rem;
+  --text-4xl--line-height: 2.5rem;
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 3.25rem;
+  --text-6xl: 3.5rem;
+  --text-6xl--line-height: 3.75rem;
+  --tracking-display: -0.02em; /* display sizes (text-3xl and up) */
+
+  /* Redesign type scale (markdown/design.md, Typography). Each size carries its own leading and
+     tracking, so `text-display` alone sets the hero. Display and headline leading is at least 1.1
+     so the italic accent words never clip their descenders (the "g" in "langsung"). Phone, tablet
+     and desktop steps are separate tokens (display-sm / -md / display), chosen per breakpoint in
+     the component. */
+  --text-display: 4rem; /* 64 px hero h1 from 1280 px */
+  --text-display--line-height: 1.1;
+  --text-display--letter-spacing: -0.045em;
+  --text-display-md: 3.25rem; /* 52 px */
+  --text-display-md--line-height: 1.1;
+  --text-display-md--letter-spacing: -0.04em;
+  --text-display-sm: 2.5rem; /* 40 px, phones */
+  --text-display-sm--line-height: 1.1;
+  --text-display-sm--letter-spacing: -0.035em;
+  --text-headline: 3rem; /* 48 px landing h2 from 1280 px */
+  --text-headline--line-height: 1.1;
+  --text-headline--letter-spacing: -0.035em;
+  --text-headline-md: 2.5rem; /* 40 px */
+  --text-headline-md--line-height: 1.1;
+  --text-headline-md--letter-spacing: -0.03em;
+  --text-headline-sm: 1.875rem; /* 30 px, phones */
+  --text-headline-sm--line-height: 1.12;
+  --text-headline-sm--letter-spacing: -0.025em;
+  --text-fact: 2.5rem; /* fact chip figure */
+  --text-fact--line-height: 1;
+  --text-fact--letter-spacing: -0.03em;
+  --text-price: 1.5rem; /* prices on service cards: "Rp 250.000" and the duration share one line */
+  --text-price--line-height: 1;
+  --text-price--letter-spacing: -0.03em;
+  --text-title: 1.375rem; /* 22 px card titles */
+  --text-title--line-height: 1.25;
+  --text-title--letter-spacing: -0.015em;
+  --text-body-lg: 1.0625rem; /* 17 px landing lead */
+  --text-body-lg--line-height: 1.6;
+  --text-body: 0.9375rem; /* 15 px card and FAQ body */
+  --text-body--line-height: 1.55;
+  --text-eyebrow: 0.75rem; /* 12 px uppercase label, at most one per three sections */
+  --text-eyebrow--line-height: 1.2;
+  --text-eyebrow--letter-spacing: 0.1em;
+
+  /* Spacing: a 4 px base (Tailwind's numeric scale) plus named layout values. */
+  --spacing: 0.25rem;
+  --spacing-gutter: 1rem; /* phone side gutter */
+  --spacing-gutter-wide: 2rem; /* desktop side gutter */
+  --spacing-touch: 2.75rem; /* 44 px minimum touch target */
+  --spacing-bottom-nav: 4rem; /* bottom navigation height, before the safe-area inset */
+  --spacing-top-bar: 3.5rem; /* top bar height */
+  --spacing-sidebar: 16rem; /* back-office sidebar width */
+  --spacing-gutter-landing: 5rem; /* redesign landing side margin from 1280 px */
+  --spacing-utility-bar: 2.75rem; /* redesign landing utility bar (44 px, so its link is a full target) */
+
+  /* Content widths. Running text uses Tailwind's max-w-prose (65ch). */
+  --container-page: 76rem; /* landing page */
+  --container-content: 60rem; /* customer and cleaner pages */
+  --container-dashboard: 76rem; /* agency and admin pages */
+  --container-landing: 80rem; /* redesign landing: 1280 px, which leaves 80 px gutters at 1440 px */
+
+  /* Radii, one rule: interactive = pill (full), containers = xl (20 px), nested inside a
+     container = md (12 px). No other radius exists. */
+  --radius-md: 0.75rem;
+  --radius-xl: 1.25rem;
+  --radius-full: 9999px;
+  /* Redesign radii (markdown/design.md, Shapes): sm 8, md 14, lg 20, xl 28, full. sm and lg are new;
+     md and xl take their new sizes inside .theme-forest. */
+  --radius-sm: 0.5rem;
+  --radius-lg: 1.25rem;
+
+  /* Elevation: few, soft, tinted with the ink hue. Never black. */
+  --shadow-card: 0 1px 2px oklch(0.24 0.025 165 / 0.05), 0 2px 8px oklch(0.24 0.025 165 / 0.05);
+  --shadow-raised: 0 1px 3px oklch(0.24 0.025 165 / 0.06), 0 12px 32px oklch(0.24 0.025 165 / 0.12);
+  --shadow-nav: 0 -1px 12px oklch(0.24 0.025 165 / 0.06);
+  /* Redesign: the one floating fragment (the hero's sample job card) and a service card's hover lift. */
+  --shadow-float: 0 16px 40px rgb(20 39 28 / 0.1);
+  --shadow-card-hover: 0 10px 28px rgb(20 39 28 / 0.08);
+
+  /* Layering, lowest to highest. Use as z-(--z-nav). */
+  --z-sticky: 20;
+  --z-nav: 30;
+  --z-overlay: 40;
+  --z-drawer: 50;
+  --z-toast: 60;
+  --z-tooltip: 70;
+
+  /* Motion: CSS only. Colour changes 150 ms; one hero entry; the live dot breathes. */
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --animate-breathe: breathe 2.4s ease-in-out infinite;
+  --animate-rise: rise 500ms var(--ease-out-quart) both;
+
+  @keyframes breathe {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.4;
+    }
+  }
+
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* One visible focus style for every interactive element. */
+  :focus-visible {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+
+  /* Placeholders need 4.5:1 too; Tailwind's default is a 50% mix of the text colour. */
+  ::placeholder {
+    color: var(--color-ink-faint);
+    opacity: 1;
+  }
+}
+
+/*
+ * The redesign (markdown/design.md, 2026-10-19), scoped. A page opts in with class `theme-forest` on
+ * its outer wrapper, together with the redesign's fonts (src/app/fonts-forest.ts): the landing page
+ * does, in src/app/[locale]/(marketing)/layout.tsx, and so does the admin console (Phase 13), in
+ * src/app/[locale]/(admin)/layout.tsx. Inside it, the token names the redesign shares with T3b take
+ * their new values, so `bg-canvas` is cream and `rounded-xl` is 28 px there, while the customer,
+ * cleaner, agency and owner pages keep the T3b look until their own migration (design.md "Migration
+ * notes"). After that, these values move into @theme above.
+ */
+.theme-forest {
+  --color-canvas: #f3f2ea; /* warm cream page */
+  --color-ink: #14271c; /* 14.0:1 on canvas */
+  --color-ink-muted: #55625a; /* 5.7:1 on canvas, 5.35:1 on sunken */
+  --color-ink-faint: #55625a; /* merged with ink-muted in the redesign */
+  --color-border: #e2e2d8; /* decorative hairlines only */
+  --color-border-control: #7a877e; /* control edges: 3.7:1 on white */
+  --color-focus: var(--color-primary); /* 10.7:1 on canvas; dark bands set it to lime */
+  --color-success: #276b49;
+  --color-success-surface: #e4f3ea;
+  /* Feedback, design.md colors.error / warning / info and their -container: text 5:1 or better on
+     its own surface, so status pills and form errors pass on cream and white alike. */
+  --color-danger: #b5381f; /* 5.1:1 on danger-surface, 5.9:1 on white */
+  --color-danger-surface: #fbeae6;
+  --color-warning: #8a5a00; /* 5.4:1 on warning-surface */
+  --color-warning-surface: #fff3d6;
+  --color-info: #185a85; /* 6.4:1 on info-surface */
+  --color-info-surface: #e3f0f8;
+  --color-live: var(--color-success); /* 5.6:1 on live-surface */
+  --color-live-surface: var(--color-success-surface);
+  --color-live-dot: var(--color-mint-bright);
+  --radius-md: 0.875rem; /* 14 px: status card, fact chips, FAQ rows, nested photos */
+  --radius-xl: 1.75rem; /* 28 px: hero photo, CTA shell, section bands */
+  /* The next/font variables are set on this same wrapper, so the font tokens must be declared here
+     too: a custom property that refers to another resolves where it is declared, and on :root the
+     --font-inter* variables do not exist. */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-inter-tight), var(--font-inter), ui-sans-serif, sans-serif;
+  --font-accent: var(--font-instrument-serif), ui-serif, Georgia, serif;
+}
+
+/* Inside a dark band the focus ring turns lime, which keeps 3:1 or better against every dark green. */
+@utility on-dark-focus {
+  --color-focus: var(--color-lime);
+}
+
+/* The italic benefit words in a headline: Instrument Serif, about 10% larger so the x-heights match
+   the grotesk beside it. Always one to three words (design.md, Typography). */
+@utility serif-accent {
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.1em;
+  letter-spacing: -0.01em;
+}
+
+/* The oversized footer wordmark, cropped by the footer's bottom edge. Sized to the viewport so it
+   always spans the footer; decorative and aria-hidden. */
+@utility text-ghost {
+  font-size: clamp(5rem, 21vw, 19rem);
+  line-height: 0.78;
+  letter-spacing: -0.05em;
+}
+
+/* Stagger for the hero entry: animate-rise plus animate-delay-80, animate-delay-160 (ms). */
+@utility animate-delay-* {
+  animation-delay: calc(--value(integer) * 1ms);
+}
+
+/* Side gutters that also clear a phone's notch in landscape (needs viewport-fit=cover). */
+@utility px-safe {
+  padding-left: max(var(--spacing-gutter), env(safe-area-inset-left));
+  padding-right: max(var(--spacing-gutter), env(safe-area-inset-right));
+}
+
+/* Bottom padding for the home indicator area under a fixed bottom bar. */
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Keeps page content clear of the fixed bottom navigation. */
+@utility pb-clear-nav {
+  padding-bottom: calc(var(--spacing-bottom-nav) + env(safe-area-inset-bottom) + var(--spacing-gutter));
+}
+
+/* Keeps page content clear of the bottom bar and of the floating language switch above it. */
+@utility pb-clear-float {
+  padding-bottom: calc(
+    var(--spacing-bottom-nav) + env(safe-area-inset-bottom) + var(--spacing-gutter) + var(--spacing-touch) +
+      0.75rem
+  );
+}
+
+/*
+ * The floating language switch's place: fixed to the bottom-left, above the phone's bottom bar (the
+ * bar's height and the home indicator inset, plus 12 px); from 768 px, where the bar is gone, 16 px above
+ * the bottom edge (plus the inset). Its left edge keeps the side gutter or a landscape notch inset.
+ */
+@utility float-corner {
+  position: fixed;
+  left: max(var(--spacing-gutter), env(safe-area-inset-left));
+  bottom: calc(var(--spacing-bottom-nav) + env(safe-area-inset-bottom) + 0.75rem);
+  @media (width >= 48rem) {
+    bottom: calc(env(safe-area-inset-bottom) + 1rem);
+  }
+}
+
+/*
+ * The booking flow's place for the floating language switch: there is no bottom bar, so it sits 12 px
+ * above the bottom edge and the home indicator, and while the phone's booking bar shows it sits 12 px
+ * above that bar (booking-bar.tsx sets --booking-bar-height, the bar's height with its inset). From
+ * 768 px, where the booking bar is gone, as float-corner.
+ */
+@utility float-corner-flow {
+  position: fixed;
+  left: max(var(--spacing-gutter), env(safe-area-inset-left));
+  bottom: calc(var(--booking-bar-height, env(safe-area-inset-bottom)) + 0.75rem);
+  @media (width >= 48rem) {
+    bottom: calc(env(safe-area-inset-bottom) + 1rem);
+  }
+}
+
+/* Keeps the booking flow's content clear of the floating language switch (no bottom bar there). */
+@utility pb-clear-switch {
+  padding-bottom: calc(env(safe-area-inset-bottom) + var(--spacing-gutter) + var(--spacing-touch) + 0.75rem);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
