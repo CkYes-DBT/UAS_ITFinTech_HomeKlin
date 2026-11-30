@@ -1,0 +1,2699 @@
+{
+  "Metadata": {
+    "description": "A home cleaning service you can watch live."
+  },
+  "LanguageSwitch": {
+    "label": "Language",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  },
+  "SkipLink": {
+    "label": "Skip to main content"
+  },
+  "ErrorPage": {
+    "title": "This page cannot be shown yet",
+    "body": "Check your internet connection, then try again. Anything not sent yet has to be sent again.",
+    "retry": "Try again",
+    "home": "Go to the home page"
+  },
+  "Pagination": {
+    "label": "List pages",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {page, number} of {pages, number}"
+  },
+  "Offline": {
+    "stay": "There is no internet connection. You stay on this page; try again once you are connected."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "This address does not exist on HomeKlin. Check the link, or start again from the home page.",
+    "home": "Go to the home page"
+  },
+  "AppNavigation": {
+    "customer": {
+      "label": "Main navigation",
+      "home": "Home",
+      "services": "Services",
+      "orders": "Orders",
+      "support": "Help",
+      "account": "Account"
+    },
+    "cleaner": {
+      "label": "Cleaner navigation",
+      "home": "Home",
+      "jobs": "Jobs",
+      "account": "Account"
+    }
+  },
+  "AppShell": {
+    "homeLink": "HomeKlin, go to Home",
+    "cleanerRole": "Cleaner"
+  },
+  "BackOfficeNavigation": {
+    "agency": {
+      "label": "Agency navigation",
+      "summary": "Summary",
+      "incoming": "Incoming jobs",
+      "past": "Completed orders",
+      "cleaners": "Cleaners",
+      "videos": "Cleaner videos",
+      "services": "Services"
+    },
+    "admin": {
+      "label": "Admin navigation",
+      "monitor": "Live monitoring",
+      "services": "Services and prices",
+      "tickets": "Support chats",
+      "faq": "FAQ",
+      "recordings": "Recordings",
+      "risk": "Payment risk"
+    },
+    "owner": {
+      "label": "Owner navigation",
+      "numbers": "Overview",
+      "agencies": "Partner agencies",
+      "admins": "Admin accounts"
+    }
+  },
+  "BackOfficeShell": {
+    "menu": "Menu",
+    "agencyRole": "Agency",
+    "adminRole": "Admin",
+    "adminDashboard": "Admin Dashboard",
+    "adminOperations": "HomeKlin operations",
+    "adminHome": "HomeKlin, to Live monitoring",
+    "agencyDashboard": "Partner agency dashboard",
+    "agencyFallback": "HomeKlin partner agency",
+    "agencyHome": "HomeKlin, to Summary",
+    "ownerRole": "Owner",
+    "ownerDashboard": "Owner dashboard",
+    "ownerTitle": "HomeKlin owner",
+    "ownerHome": "HomeKlin, to Overview"
+  },
+  "AdminOrderSearch": {
+    "label": "Find an order number",
+    "placeholder": "HK-1170",
+    "submit": "Find",
+    "pending": "Finding…",
+    "errors": {
+      "empty": "Type an order number, such as HK-1170.",
+      "invalid": "That is not an order number. Write it like HK-1170 or 1170.",
+      "forbidden": "Only admins can search for orders."
+    }
+  },
+  "MarketingHeader": {
+    "nav": "Site navigation",
+    "cta": "Book now",
+    "promise": "Pay upfront. Full prices shown, no hidden fees.",
+    "help": "Help",
+    "links": {
+      "services": "Services",
+      "howItWorks": "How it works",
+      "safety": "Safety",
+      "questions": "Questions"
+    }
+  },
+  "Hero": {
+    "title": "A clean home you can <accent>watch live</accent>",
+    "lead": "Choose a service and a time in your area, pay upfront, then watch your HomeKlin cleaner work from your phone.",
+    "cta": "Book now",
+    "prices": "See prices",
+    "haveAccount": "Already have an account?",
+    "photoAlt": "A cleaner wiping a kitchen counter"
+  },
+  "HeroJobCard": {
+    "label": "Sample job in progress",
+    "sample": "Sample"
+  },
+  "JobStatus": {
+    "live": "In progress",
+    "checkedIn": "Your cleaner checked in at {time}",
+    "cleanerRole": "HomeKlin cleaner"
+  },
+  "TrustRow": {
+    "title": "With every order",
+    "facts": {
+      "stream": "The live stream is only for you and the HomeKlin monitoring team",
+      "checkIn": "Your cleaner checks in at your address before starting",
+      "recordings": "Recordings are kept for 7 days, then deleted",
+      "consent": "We ask for your consent before streaming the work"
+    }
+  },
+  "ServicesGrid": {
+    "eyebrow": "Price list",
+    "title": "HomeKlin <accent>cleaning services</accent>",
+    "note": "Prices are shown in full. There are no extra fees when you pay.",
+    "all": "See all services"
+  },
+  "Service": {
+    "durationHours": "About {hours, plural, one {# hour} other {# hours}}",
+    "durationMinutes": "About {minutes, plural, one {# minute} other {# minutes}}",
+    "durationHoursMinutes": "About {hours, plural, one {# hour} other {# hours}} {minutes, plural, one {# minute} other {# minutes}}"
+  },
+  "ServicePhotos": {
+    "regular": "A cleaner mopping the floor of a bright living room",
+    "deep": "A cleaner wiping a coffee machine on a kitchen counter",
+    "sofa-carpet": "A cleaner in gloves vacuuming a sofa seat",
+    "kitchen-bathroom": "A cleaner in rubber gloves next to a kitchen sink"
+  },
+  "Safety": {
+    "title": "Your home stays under <accent>your watch</accent>",
+    "body": "Watch the work live from your phone. The stream is only for you and the HomeKlin monitoring team, and we ask for your consent when you book.",
+    "replayFigure": "7 days",
+    "replayCaption": "You can replay the recording, then it is deleted automatically.",
+    "checkInFigure": "Check-in",
+    "checkInCaption": "Your HomeKlin cleaner checks in at your address before starting work.",
+    "photoAlt": "A cleaner arranging sofa cushions"
+  },
+  "HowItWorks": {
+    "title": "How it works, in <accent>five steps</accent>",
+    "lead": "From booking to replaying the recording, all from your phone.",
+    "steps": {
+      "book": {
+        "title": "Book",
+        "body": "Choose a service, your area and a free time slot."
+      },
+      "pay": {
+        "title": "Pay",
+        "body": "Pay upfront. You see the full price before you pay."
+      },
+      "checkIn": {
+        "title": "Cleaner checks in",
+        "body": "Your HomeKlin cleaner checks in at your address. The time and place are recorded."
+      },
+      "watch": {
+        "title": "Watch live",
+        "body": "While the work is in progress, you can watch it from your phone."
+      },
+      "replay": {
+        "title": "Replay for 7 days",
+        "body": "You can replay the recording for 7 days, then it is deleted."
+      }
+    }
+  },
+  "FaqTeaser": {
+    "eyebrow": "Common questions",
+    "title": "Have a question? Here are the <accent>answers.</accent>",
+    "all": "See all questions",
+    "questions": {
+      "cleaner": {
+        "question": "Who comes to my home?",
+        "answer": "A HomeKlin cleaner. Once a cleaner is assigned, their name and photo appear in your order."
+      },
+      "stream": {
+        "question": "Who can watch the live stream?",
+        "answer": "You, while the work is in progress, and the HomeKlin monitoring team. Other customers cannot watch it."
+      },
+      "recordings": {
+        "question": "How long are recordings kept?",
+        "answer": "7 days after the work is done. After that, the recording is deleted and cannot be opened again."
+      },
+      "payment": {
+        "question": "When do I pay?",
+        "answer": "When you book. Your order status changes as soon as the payment goes through."
+      }
+    }
+  },
+  "CtaShell": {
+    "title": "Choose a free time slot in <accent>your area</accent>",
+    "body": "You see the full price before you pay.",
+    "cta": "Book now"
+  },
+  "MarketingFooter": {
+    "tagline": "A home cleaning service you can watch live.",
+    "columns": {
+      "app": "App",
+      "help": "Help"
+    },
+    "links": {
+      "home": "Home",
+      "services": "Services",
+      "orders": "Orders",
+      "helpCenter": "Help center"
+    },
+    "preview": "A university project preview site. Payments are simulated, and the sample order on this site is not real data.",
+    "copyright": "© 2026 HomeKlin"
+  },
+  "HomePage": {
+    "metaTitle": "Home",
+    "title": "Book a home cleaning",
+    "services": "HomeKlin services",
+    "seeAll": "All services",
+    "areaSubmit": "See free slots",
+    "lead": "Choose where your home is to see the free times, or start from the service you need. Every price is the full price, with no extra fees.",
+    "areaTitle": "Where is your home?"
+  },
+  "ServicesPage": {
+    "title": "Choose a service and a time",
+    "description": "Every price is the full price, with no extra fees. Choose a service, then a free time in your area.",
+    "metaTitle": "Services"
+  },
+  "CatalogFilters": {
+    "searchLabel": "Search services",
+    "searchPlaceholder": "For example, sofa",
+    "searchSubmit": "Search",
+    "typeLabel": "Type of service",
+    "types": {
+      "all": "All",
+      "whole-home": "Whole home",
+      "rooms": "Specific rooms",
+      "fabrics": "Sofa, carpet & mattress"
+    },
+    "pending": "Updating the list…"
+  },
+  "CatalogResults": {
+    "title": "Services",
+    "count": "{count, plural, one {# service} other {# services}}",
+    "countForQuery": "{count, plural, one {# service} other {# services}} for “{query}”",
+    "clearSearch": "Clear search",
+    "noMatchTitle": "No matching services",
+    "noMatchBody": "Try another word or another type of service. The search reads service names and descriptions in Indonesian and English.",
+    "showAll": "See all services",
+    "unservedTitle": "No free slots in {area} yet",
+    "unservedBody": "HomeKlin does not serve this area yet, so nothing can be booked here. Choose another area to see its services, prices and free slots.",
+    "servedAreas": "Areas HomeKlin serves",
+    "errorTitle": "The service list could not be loaded",
+    "errorBody": "Something went wrong while reading the service list. Reload the page to try again.",
+    "retry": "Reload",
+    "loading": "Loading services…"
+  },
+  "FreeWindows": {
+    "title": "Free slots in {area}",
+    "nearest": "Earliest",
+    "today": "Today, {weekday} {date}",
+    "tomorrow": "Tomorrow, {weekday} {date}",
+    "day": "{weekday}, {date}",
+    "window": "{start}-{end}",
+    "inJakartaTime": "{time} WIB",
+    "showAll": "See all free slots",
+    "timeNote": "Times are in Jakarta time (WIB). Your cleaner arrives within the time shown.",
+    "fullBody": "Every slot in {area} for the next {days, plural, one {# day} other {# days}} is taken. Try again later, or choose another area.",
+    "errorBody": "The free slots could not be loaded right now. Reload the page to try again.",
+    "loading": "Loading free slots…"
+  },
+  "OrderStage": {
+    "pending_payment": "Awaiting payment",
+    "paid": "Paid",
+    "assigned": "Cleaner assigned",
+    "inProgress": "In progress",
+    "completed": "Done",
+    "missed": "Did not take place",
+    "failed": "Payment failed",
+    "cancelled": "Cancelled",
+    "awaitingCheckOut": "Awaiting completion"
+  },
+  "OrdersPage": {
+    "title": "Your orders",
+    "listLabel": "Your orders",
+    "backToList": "Back to your order history",
+    "emptyTitle": "No orders yet",
+    "emptyBody": "Your orders appear here with their status, from paid to done. While your cleaner works, you can watch the live stream from this page.",
+    "orderLine": "Order {code}",
+    "orderLineWithTime": "Order {code}, {arrival}",
+    "backToHome": "Back to Home"
+  },
+  "SupportPage": {
+    "title": "Help",
+    "description": "Find a quick answer, or write to the HomeKlin admin. You do not need to log in.",
+    "search": {
+      "formLabel": "Search Help",
+      "label": "Search the questions",
+      "placeholder": "For example: payment, recording, schedule",
+      "submit": "Search",
+      "clear": "Show all questions"
+    },
+    "faq": {
+      "allTitle": "Common questions",
+      "resultsTitle": "{count, plural, one {# answer} other {# answers}} for “{query}”",
+      "emptyTitle": "No answer for this search yet",
+      "emptyBody": "Try a broader word, or ask admin directly below.",
+      "noEntriesTitle": "No common questions yet",
+      "noEntriesBody": "Common questions and their answers appear here. Meanwhile, you can ask admin directly below.",
+      "errorTitle": "The common questions could not be loaded",
+      "errorBody": "Please reload the page. You can still contact admin below.",
+      "retry": "Reload"
+    },
+    "contact": {
+      "title": "Need help now? Contact admin",
+      "body": "Write to the HomeKlin admin. The reply appears in the chat on this page, and you do not need to log in.",
+      "loading": "Loading…",
+      "signedOutBody": "Sign in with your customer account to send a question. Admin’s reply appears on this page.",
+      "signIn": "Sign in to ask",
+      "staffTitle": "Help chat is for customer accounts",
+      "staffBody": "You are signed in with a staff account. Customer questions are answered from your work pages.",
+      "staffLink": "Go to your work pages",
+      "adminLink": "Open the ticket inbox",
+      "guestOpenBody": "You already have a chat with admin from this browser. Carry on there.",
+      "guestContinue": "Continue your chat",
+      "haveAccount": "Ordered before?"
+    },
+    "tickets": {
+      "title": "Your questions to admin",
+      "emptyTitle": "No questions to admin yet",
+      "emptyBody": "The questions you send appear here, with the HomeKlin team’s replies.",
+      "updated": "Updated {time}",
+      "errorTitle": "Your questions could not be loaded",
+      "errorBody": "Please reload the page."
+    },
+    "ticket": {
+      "back": "Back to Help",
+      "notFoundTitle": "Chat not found",
+      "notFoundBody": "This address does not match a question in your account. Your questions are on the Help page.",
+      "errorTitle": "The chat could not be loaded",
+      "errorBody": "Please reload the page.",
+      "retry": "Reload",
+      "signInTitle": "Sign in to read this chat",
+      "signInBody": "A help chat can only be read by the customer who sent it.",
+      "staffBody": "You are signed in with a staff account. Customer tickets are opened from the admin ticket inbox."
+    }
+  },
+  "SupportTicketForm": {
+    "offline": "There is no internet connection, so the message was not sent. What you typed is still here; try again once you are connected.",
+    "question": "Your question",
+    "questionHint": "Say briefly what you need, in 5 to 1,000 characters.",
+    "tooShort": "Write your question, at least 5 characters.",
+    "urgency": {
+      "legend": "How urgent is it?",
+      "normal": "Normal",
+      "normalHint": "A general question, for example about your next order.",
+      "urgent": "Urgent: about a job happening now",
+      "urgentHint": "Admin answers urgent questions first."
+    },
+    "order": {
+      "label": "Related order (optional)",
+      "none": "Not about an order"
+    },
+    "submit": "Send to admin",
+    "pending": "Sending…",
+    "errors": {
+      "notAllowed": "Sign in with a customer account to send a question.",
+      "questionInvalid": "Write your question in 5 to 1,000 characters.",
+      "messageInvalid": "A message has 1 to 2,000 characters.",
+      "notFound": "That order or chat was not found in your account.",
+      "closed": "This chat is closed, so it cannot be answered any more.",
+      "unavailable": "Your message was not sent because of a problem on our side. Please try again shortly."
+    }
+  },
+  "SupportChat": {
+    "titleCustomer": "Chat with the HomeKlin team",
+    "titleAdmin": "Chat with the customer",
+    "messagesLabel": "Messages",
+    "you": "You",
+    "team": "HomeKlin team",
+    "customerFallback": "Customer",
+    "opened": "Sent {time}",
+    "order": "Related order: {reference}",
+    "status": {
+      "open": "Waiting for a reply",
+      "answered": "Answered",
+      "closed": "Closed"
+    },
+    "urgent": "Urgent",
+    "live": {
+      "connected": "Connected",
+      "connectedHint": "New messages appear automatically.",
+      "connecting": "Connecting…",
+      "offline": "Disconnected. Reload the page to see new messages.",
+      "reload": "Reload"
+    },
+    "composer": {
+      "offline": "There is no internet connection, so the message was not sent. Try again once you are connected.",
+      "labelCustomer": "Write a message",
+      "labelAdmin": "Write a reply",
+      "sendCustomer": "Send",
+      "sendAdmin": "Send reply",
+      "pending": "Sending…",
+      "empty": "Write your message first."
+    },
+    "closedCustomer": "This chat is closed. If you have another question, send a new one from the Help page.",
+    "closedAdmin": "This ticket is closed. The customer cannot reply any more.",
+    "errors": {
+      "notAllowed": "Sign in with a customer account to send a question.",
+      "questionInvalid": "Write your question in 5 to 1,000 characters.",
+      "messageInvalid": "A message has 1 to 2,000 characters.",
+      "notFound": "That order or chat was not found in your account.",
+      "closed": "This chat is closed, so it cannot be answered any more.",
+      "unavailable": "Your message was not sent because of a problem on our side. Please try again shortly.",
+      "nameInvalid": "Write your name, up to 80 characters.",
+      "emailInvalid": "Check your email, for example name@domain.com.",
+      "tooMany": "Too many messages in a short time. Wait a few minutes, then try again.",
+      "noAddress": "We could not recognise your internet connection, so a chat without an account cannot be opened. Log in with your account, or try again from another network."
+    },
+    "openJob": "Open job",
+    "urgentBanner": "Urgent, sent {time}",
+    "guest": "Guest, no account",
+    "guestNoEmail": "No email given",
+    "read": "Read",
+    "sent": "Sent",
+    "guestPolling": "Updates by itself every 10 seconds"
+  },
+  "AreaPicker": {
+    "label": "Service area"
+  },
+  "OrderPage": {
+    "title": "Booking details",
+    "description": "Add your address and contact details. Everything about your order is sent to your email."
+  },
+  "Booking": {
+    "formLabel": "Book a cleaning",
+    "serviceTitle": "Service",
+    "areaLabel": "Area",
+    "priceLabel": "Price",
+    "changeService": "Change service",
+    "windowTitle": "Arrival time",
+    "windowValue": "{window} WIB",
+    "noWindow": "No time chosen yet",
+    "noWindowHint": "Choose one of the free slots below.",
+    "arrivalNote": "Your HomeKlin cleaner arrives within this time. Times are in Jakarta time (WIB).",
+    "windowsLegend": "Free slots in {area}",
+    "takenTitle": "This slot is no longer free",
+    "takenBody": "{day} at {time} WIB has been taken. Choose another slot below, or go back to the services.",
+    "justTakenTitle": "This slot was just taken",
+    "addressTitle": "Address",
+    "addressLabel": "Full address",
+    "addressHint": "Street, house number, RT/RW, neighbourhood and a landmark if needed. 10 to 300 characters.",
+    "streamTitle": "Live stream",
+    "streamFacts": {
+      "phone": "While working, your HomeKlin cleaner’s phone streams the job live.",
+      "viewers": "Only you and the HomeKlin monitoring team can watch it.",
+      "recording": "The recording is kept for 7 days, then deleted."
+    },
+    "consentLabel": "I agree to the work in my home being streamed live and recorded",
+    "totalLabel": "Total",
+    "totalNote": "Full price, no extra fees. You pay in the next step.",
+    "submit": "Continue to payment",
+    "pending": "Placing your order…",
+    "submitHint": "Turn on the <link>streaming consent</link> to carry on.",
+    "errorSummary": "{count, plural, one {Check the field that is marked.} other {Check the # fields that are marked.}}",
+    "errors": {
+      "serviceInvalid": "This service cannot be booked. Choose a service from the services list.",
+      "areaInvalid": "This area cannot be booked. Choose an area from the services list.",
+      "slotInvalid": "Choose an arrival time.",
+      "addressTooShort": "Write your full address, at least 10 characters.",
+      "addressTooLong": "The address is too long. Shorten it to 300 characters at most.",
+      "consentRequired": "Turn on the streaming consent to book.",
+      "phoneRequired": "Enter your mobile number.",
+      "phoneInvalid": "Check your mobile number, for example 0812 3456 7890.",
+      "emailRequired": "Enter your email.",
+      "emailInvalid": "Check your email, for example name@domain.com.",
+      "codeInvalid": "The code is wrong or has expired. Check your email or send a new code.",
+      "noteTooLong": "The note is too long. Shorten it to 300 characters at most."
+    },
+    "formErrors": {
+      "notCustomer": "Only customer accounts can book. Sign in with your customer account, then try again.",
+      "slotUnavailable": "Another customer booked the last place in this slot just before you. Choose another slot below. Your address and consent are kept.",
+      "serviceUnavailable": "This service is no longer offered. Choose another service from the services list.",
+      "tooManyUnpaid": "You still have 3 unpaid orders. Pay one, or wait until one is cancelled (2 hours after it was made), before ordering again.",
+      "unavailable": "The order could not be made because something went wrong. Try again in a moment.",
+      "rateLimited": "Too many attempts. Wait a few minutes, then try again."
+    },
+    "dayLabel": "Date"
+  },
+  "Order": {
+    "serviceTitle": "Service",
+    "serviceLabel": "Choose a service",
+    "servicePlaceholder": "Choose one of the services",
+    "serviceUnknown": "The service in this link cannot be booked. Choose another service below.",
+    "whereTitle": "Area and time",
+    "areaLabel": "Service area",
+    "unservedTitle": "HomeKlin does not serve {area} yet",
+    "unservedBody": "Choose another area above to see its free slots.",
+    "fullTitle": "Every slot in {area} is taken",
+    "fullBody": "There are no free slots for the next {days, plural, one {day} other {# days}}. Choose another area, or try again later.",
+    "slotsErrorTitle": "The slots in {area} could not be loaded",
+    "slotsErrorBody": "Something went wrong while reading the slots. Reload the page to try again.",
+    "retry": "Reload",
+    "contactTitle": "Your contact details",
+    "phoneLabel": "Mobile number",
+    "phoneHint": "Your HomeKlin cleaner calls this number on the day.",
+    "emailLabel": "Email",
+    "emailHint": "We send a code to this email. The code places your order; no account or password needed.",
+    "signedInTitle": "You are booking as",
+    "signedInNote": "The order confirmation goes to this account's email.",
+    "submitSend": "Send code",
+    "pendingSend": "Sending the code…",
+    "sendNote": "Your order is placed once you enter the code from the email.",
+    "codeTitle": "Enter the code from the email",
+    "codeSentTo": "We sent a 6-digit code to <strong>{email}</strong>.",
+    "recapTitle": "Summary",
+    "recapWindow": "Time",
+    "staffTitle": "Staff accounts cannot book",
+    "staffBody": "You are signed in with a HomeKlin staff account. Orders are made with a customer account. Log out first if you want to book as a customer.",
+    "staffLink": "Go to your work page",
+    "recapService": "Service",
+    "recapDuration": "Takes",
+    "recapArea": "Area",
+    "recapChange": "Change",
+    "recapChangeLabel": "Change the service and time",
+    "noteLabel": "Note for your cleaner (optional)",
+    "noteHint": "For example where the key is or which door to use. Up to 300 characters.",
+    "emailNoteTitle": "After paying, check your email.",
+    "emailNoteBody": "Your order details and your HomeKlin cleaner’s profile are sent to your email.",
+    "choiceTitle": "Service and time",
+    "recapPrice": "Price",
+    "recapDay": "Date",
+    "windowsLoading": "Loading the times for this service…"
+  },
+  "BookingUnavailable": {
+    "serviceTitle": "This service cannot be booked",
+    "serviceBody": "The service you chose does not exist or is not offered right now. Choose another service from the services list.",
+    "areaTitle": "This area cannot be booked yet",
+    "areaBody": "HomeKlin does not serve this area yet, or this page’s address is incomplete. Choose an area and a service from the services list.",
+    "fullTitle": "Every slot in {area} is taken",
+    "fullBody": "There are no free slots for the next {days, plural, one {# day} other {# days}}. Try again later, or choose another area.",
+    "errorTitle": "The booking page could not be loaded",
+    "errorBody": "Something went wrong while reading the services and free slots. Reload the page to try again.",
+    "retry": "Reload",
+    "back": "Back to the services"
+  },
+  "OrderConfirmation": {
+    "detailsTitle": "Order details",
+    "detailsLead": {
+      "pending_payment": "Pay for this order to keep this slot.",
+      "paid": "We are holding this slot for you.",
+      "failed": "The payment did not go through, so we are no longer holding this slot.",
+      "cancelled": "This order was cancelled, so we are no longer holding this slot."
+    },
+    "status": {
+      "pending_payment": "Awaiting payment",
+      "paid": "Paid",
+      "failed": "Payment failed",
+      "cancelled": "Cancelled"
+    },
+    "fields": {
+      "service": "Service",
+      "window": "Arrival time",
+      "area": "Area",
+      "address": "Address",
+      "total": "Total",
+      "code": "Order number",
+      "note": "Your note",
+      "payment": "Payment"
+    },
+    "windowValue": "{day}, {window} WIB",
+    "serviceFallback": "HomeKlin service",
+    "errorTitle": "Your order could not be shown",
+    "errorBody": "Something went wrong while reading your order. Reload the page to try again.",
+    "retry": "Reload",
+    "detailsLeadAwaiting": "The job's time has passed and the cleaner has not checked out. Contact support if something needs checking.",
+    "detailsLeadMissed": "The booked time passed without a cleaner checking in, so this job did not take place.",
+    "detailsLeadCompleted": "This job is done.",
+    "paidWith": "{method}, {price}",
+    "helpLabel": "Help",
+    "helpTitle": "Need a hand?",
+    "helpBody": "Send a message to the HomeKlin admin, or read the quick answers.",
+    "helpLink": "Contact support"
+  },
+  "Recording": {
+    "title": "Recording",
+    "availableUntil": "Available until {day}, {time} WIB",
+    "left": {
+      "days": "{days, plural, one {# day} other {# days}}{hours, plural, =0 {} one { # hour} other { # hours}} left",
+      "hours": "{hours, plural, one {# hour} other {# hours}}{minutes, plural, =0 {} one { # minute} other { # minutes}} left",
+      "minutes": "{minutes, plural, one {# minute} other {# minutes}} left",
+      "ended": "The 7 days are over"
+    },
+    "privacy": "Only you and the HomeKlin team can play this recording. It is deleted automatically 7 days after the job ends.",
+    "playerLabel": "Recording of the job at your home",
+    "unsupported": "Your browser cannot play this video.",
+    "loading": "Loading the recording…",
+    "unplayable": "The video cannot be played right now.",
+    "failed": "The video could not be loaded. Check your connection, then try again.",
+    "reload": "Reload video",
+    "reloading": "Reloading the video…",
+    "expiredTitle": "The recording has been deleted",
+    "expiredBody": "For your privacy, recordings are deleted automatically 7 days after the job ends.",
+    "noneTitle": "No recording available",
+    "noneBody": "This job has no recording.",
+    "errorBody": "The recording could not be loaded. Reload the page to try again.",
+    "retry": "Reload page",
+    "listAvailable": "Recording available until {day}, {time} WIB",
+    "listExpired": "Recording deleted",
+    "listNone": "No recording"
+  },
+  "LiveStream": {
+    "title": "Watch live",
+    "liveBadge": "Live",
+    "cleanerRole": "HomeKlin cleaner",
+    "startedAt": "Started at {time} WIB",
+    "statusLabel": "Stream status:",
+    "status": {
+      "active": "Active",
+      "weak": "Weak signal",
+      "disconnected": "Disconnected"
+    },
+    "playerLabel": "Live view of the job at your home",
+    "unsupported": "Your browser cannot play this video.",
+    "loading": "Loading the live view…",
+    "weakTitle": "The cleaner’s signal is weak",
+    "weakBody": "The picture may stutter for a moment. The stream keeps running.",
+    "disconnectedTitle": "Stream disconnected, reconnecting…",
+    "disconnectedBody": "The picture comes back as soon as the cleaner’s signal recovers.",
+    "pause": "Pause",
+    "play": "Play",
+    "privacy": "Only you and the HomeKlin monitoring team can watch this stream.",
+    "videoProblem": "The video could not be loaded. Check your connection, then try again.",
+    "reload": "Reload video",
+    "reloading": "Reloading the video…",
+    "waitingTitle": "The cleaner has not started the stream yet",
+    "waitingBody": "The stream appears here as soon as the cleaner starts it. This page checks by itself, so there is no need to reload.",
+    "endedTitle": "The stream has ended",
+    "endedBody": "If the cleaner has checked out, reload the page to play the recording. Recordings are kept for 7 days.",
+    "completedTitle": "The job is finished",
+    "completedBody": "The stream ended when the cleaner checked out. You can replay the recording for 7 days.",
+    "seeRecording": "See the recording",
+    "signedOutTitle": "Your session has ended",
+    "signedOutBody": "Log in again to keep watching.",
+    "signIn": "Log in",
+    "unavailableTitle": "Live view not available",
+    "unavailableBody": "A live view can only be watched by the person who placed the order, while the job is in progress.",
+    "toOrders": "See your orders",
+    "errorTitle": "The live view could not be loaded",
+    "errorBody": "Something went wrong while opening the stream. Reload the page to try again.",
+    "retry": "Reload page",
+    "backToOrder": "Order details",
+    "listLine": "In progress. Open to watch live.",
+    "pageTitle": "Live stream",
+    "backToCode": "Order {code}",
+    "lead": "{service} at {address}",
+    "serviceFallback": "HomeKlin service",
+    "asideLabel": "Cleaner and job status",
+    "privacyTitle": "Only you and the HomeKlin monitoring team can watch this stream.",
+    "privacyBody": "The stream stops when your cleaner checks out, and the recording is then kept for 7 days on the Recording page."
+  },
+  "CleanerStream": {
+    "title": "Live stream",
+    "intro": "The customer can watch this job while you stream. The stream stops by itself when you check out.",
+    "start": "Start stream",
+    "starting": "Starting the stream…",
+    "live": "LIVE",
+    "statusLabel": "Stream status:",
+    "status": {
+      "active": "Active",
+      "weak": "Weak signal",
+      "disconnected": "Disconnected"
+    },
+    "runningTitle": "The stream is running",
+    "runningBody": "The customer can watch this job. Keep this page open until you check out.",
+    "simulateTitle": "Simulate the signal",
+    "simulate": {
+      "weak": "Weak signal",
+      "disconnected": "Disconnected",
+      "active": "Reconnect the stream"
+    },
+    "stop": "Stop stream",
+    "saving": "Saving…",
+    "stopped": "Stream stopped. You can start it again.",
+    "errors": {
+      "notAllowed": "Only cleaners can stream. Log in again with your cleaner account.",
+      "notFound": "This job was not found or is no longer assigned to you. Reload the page.",
+      "notCheckedIn": "Check in before you start the stream.",
+      "completed": "This job is finished, so the stream cannot start. Reload the page.",
+      "consentMissing": "The customer did not agree to streaming for this job, so the stream did not start.",
+      "unavailable": "Could not connect. Check your connection, then try again.",
+      "streamGone": "This stream has already ended. Tap Start stream to start it again."
+    },
+    "watching": "The customer can watch."
+  },
+  "Payment": {
+    "sandboxNote": "Simulated payment, no real money.",
+    "submit": "Pay now",
+    "pending": "Opening the payment…",
+    "returnedTitle": "Your payment is being confirmed",
+    "returnedBody": "The status of this order will change shortly. Reload the page to see it. Not finished paying? Carry on with Pay now.",
+    "errors": {
+      "notCustomer": "Your session has ended. Log in again to pay for this order.",
+      "notFound": "This order was not found in your account.",
+      "notPayable": "This order is no longer awaiting payment. Reload the page to see its status.",
+      "paymentUnavailable": "The payment could not be started. Please try again in a moment.",
+      "tooManyAttempts": "Too many attempts for this order. Contact our support to pay for it.",
+      "paymentChecking": "Your payment is being checked for your security. We will let you know when it is done; please try again later.",
+      "paymentBlocked": "We cannot process this payment. Contact our support if you think this is a mistake.",
+      "invalidChoice": "This way to pay is not available. Choose another."
+    }
+  },
+  "PreviewData": {
+    "jobService": "Regular Cleaning",
+    "cleanerPhotoAlt": "Photo of {name}",
+    "jobScheduled": "Today, 09.00"
+  },
+  "CleanerHomePage": {
+    "title": "Home",
+    "welcome": "Welcome, <accent>{name}</accent>",
+    "summary": "Summary",
+    "hours": "{hours, plural, one {# hour} other {# hours}}",
+    "hoursLabel": "Active hours this week",
+    "todayLabel": "Jobs today",
+    "monthLabel": "Finished this month",
+    "statsErrorTitle": "The summary could not be loaded",
+    "statsErrorBody": "This week’s and this month’s numbers cannot be loaded right now. Your jobs are still on the Jobs page.",
+    "errorTitle": "Home could not be loaded",
+    "errorBody": "Your account details cannot be loaded right now. Check your connection, then try again.",
+    "retry": "Reload",
+    "nextTitle": "Next job",
+    "nowTitle": "In progress",
+    "openNext": "Open to check in",
+    "openNow": "Continue the job",
+    "noneToday": "No more jobs today.",
+    "allJobs": "See all jobs",
+    "serviceFallback": "HomeKlin service"
+  },
+  "CleanerProfile": {
+    "role": "HomeKlin cleaner",
+    "noName": "HomeKlin cleaner",
+    "photoAlt": "Photo of {name}",
+    "noDetails": "Your agency adds your phone number and work area."
+  },
+  "CleanerJobsPage": {
+    "title": "Jobs",
+    "description": "Today’s jobs and the ones coming up.",
+    "emptyTitle": "No jobs yet",
+    "emptyBody": "Jobs your agency assigns to you appear here, with the address and working hours. When you arrive, open the job and check in.",
+    "sections": {
+      "today": "Today, {date}",
+      "upcoming": "Upcoming",
+      "finished": "Just finished"
+    },
+    "todayNone": "No more jobs today. Your next jobs are below.",
+    "next": "Next",
+    "customerLine": "Customer: {name}",
+    "serviceFallback": "HomeKlin service",
+    "customerFallback": "HomeKlin customer",
+    "errorTitle": "Your jobs could not be loaded",
+    "errorBody": "The job list cannot be loaded right now. Check your connection, then try again.",
+    "retry": "Reload",
+    "now": "Now"
+  },
+  "CleanerJobPage": {
+    "title": "Job",
+    "back": "Jobs",
+    "when": "{day}, {window} WIB",
+    "detailsLabel": "Job details",
+    "fields": {
+      "address": "Address",
+      "customer": "Customer",
+      "note": "Customer’s note",
+      "stream": "Streaming",
+      "order": "Order number"
+    },
+    "consentYes": "The customer agreed to have this job streamed.",
+    "consentNo": "The customer did not agree to streaming, so this job is not streamed.",
+    "call": "Call",
+    "maps": "Open in Maps",
+    "newTab": "(opens in a new tab)",
+    "serviceFallback": "HomeKlin service",
+    "customerFallback": "HomeKlin customer",
+    "notFoundTitle": "Job not found",
+    "notFoundBody": "This job is not on your list. Jobs finished more than a day ago are no longer shown either.",
+    "errorTitle": "This job could not be loaded",
+    "errorBody": "This job cannot be loaded right now. Check your connection, then try again.",
+    "retry": "Reload"
+  },
+  "CleanerJobActions": {
+    "status": {
+      "early": "Not open yet",
+      "open": "Ready to check in",
+      "late": "Check-in time has passed",
+      "checkedIn": "In progress",
+      "completed": "Finished"
+    },
+    "opensAt": "Check-in opens at {time} WIB, 15 minutes before the arrival time.",
+    "lateBody": "The arrival time ended at {time} WIB, so you can no longer check in. Contact your agency.",
+    "checkIn": "Check-in",
+    "checkInNote": "Your location is recorded once, when you check in.",
+    "locating": "Finding your location…",
+    "checkingIn": "Recording check-in…",
+    "checkedInAt": "Checked in at {time} WIB",
+    "checkOut": "Check-out",
+    "checkOutNote": "Check out when the job is done.",
+    "confirmTitle": "Finish this job?",
+    "confirmBody": "After check-out, the job is recorded as finished and cannot be reopened.",
+    "confirm": "Yes, check out",
+    "cancel": "Cancel",
+    "checkingOut": "Finishing…",
+    "completedAt": "Finished at {time} WIB",
+    "doneNote": "The job is recorded as finished. Thank you.",
+    "recordingMissing": "The job is recorded as finished. Its recording could not be attached yet, and you do not need to do anything.",
+    "location": {
+      "denied": "Location access was refused. Allow location for this site in your browser settings (tap the icon next to the site address), then tap Check-in again.",
+      "unavailable": "Your location could not be found yet. Make sure GPS or phone location is on, then tap Check-in again."
+    },
+    "errors": {
+      "notAllowed": "Only cleaners can check in. Sign in again with your cleaner account.",
+      "notFound": "This job was not found or is no longer assigned to you. Reload the page.",
+      "tooEarly": "Check-in has not opened for this job yet. Try again when it is time.",
+      "tooLate": "The arrival time has ended, so you can no longer check in. Contact your agency.",
+      "alreadyCheckedIn": "You have already checked in for this job. Reload the page.",
+      "notCheckedIn": "Check in before you check out.",
+      "completed": "This job is already finished. Reload the page.",
+      "locationInvalid": "Your location could not be read correctly. Tap Check-in again.",
+      "cleanerNotFound": "The cleaner was not found. Reload the page.",
+      "started": "This job has already started. Reload the page.",
+      "unavailable": "Could not connect. Check your connection, then try again."
+    },
+    "checkOutLocked": "Check-out is available after check-in."
+  },
+  "BackOfficeJobs": {
+    "table": {
+      "window": "Time",
+      "service": "Service",
+      "agency": "Agency",
+      "cleaner": "Cleaner",
+      "status": "Status"
+    },
+    "windowValue": "{day}, {window} WIB",
+    "timeValue": "{window} WIB",
+    "status": {
+      "unassigned": "No cleaner yet",
+      "assigned": "Assigned",
+      "inProgress": "Checked in at {time}",
+      "completed": "Finished at {time}",
+      "overdue": "Not checked out"
+    },
+    "noCleaner": "Not assigned",
+    "serviceFallback": "Service switched off"
+  },
+  "CleanerAccountPage": {
+    "title": "My account",
+    "settings": "Settings",
+    "language": "Language",
+    "languageValue": "English",
+    "location": "Location permission",
+    "errorTitle": "Your account could not be loaded",
+    "errorBody": "Your account details cannot be loaded right now. Check your connection, then try again.",
+    "retry": "Reload"
+  },
+  "CleanerPermission": {
+    "granted": "Allowed",
+    "prompt": "Asked at check-in",
+    "denied": "Refused",
+    "deniedHint": "Allow location for this site in your browser settings before you check in."
+  },
+  "AgencySummaryPage": {
+    "title": "Summary",
+    "description": "Fees, jobs and payouts for your agency.",
+    "rangeLabel": "Time range",
+    "range": "{days, number} days",
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask a HomeKlin admin to link your account to your agency.",
+    "errorTitle": "The fee summary could not be loaded.",
+    "errorBody": "Reload the page to try again. If it still fails, contact a HomeKlin admin.",
+    "statsLabel": "Key numbers, last {days, number} days",
+    "stats": {
+      "total": "Agency fees",
+      "totalHint": "from jobs completed in the last {days, number} days",
+      "jobs": "Completed jobs",
+      "jobsHint": "jobs with a fee",
+      "average": "Average fee",
+      "averageHint": "fees divided by jobs",
+      "pending": "Waiting to be paid",
+      "pendingHint": "already paid {paid}"
+    },
+    "byCleanerTitle": "Fees per cleaner",
+    "byCleanerEmpty": "No fees in this range yet.",
+    "byServiceTitle": "Fees per service",
+    "byServiceEmpty": "No fees in this range yet.",
+    "shareDescription": "Last {days, number} days, total {total}",
+    "daily": {
+      "title": "Daily fees",
+      "description": "Last {count, number} days, {from} to {to}",
+      "sentence": "Fees in the last {count, number} days add up to {total}. The highest was {high} on {highDay}.",
+      "noneSentence": "No fees in the last {count, number} days.",
+      "showTable": "See the numbers per day",
+      "day": "Day",
+      "fee": "Fee",
+      "titleWeekly": "Weekly fees",
+      "descriptionWeekly": "Last {count, number} days by week, {from} to {to}",
+      "sentenceWeekly": "Fees in the last {count, number} days add up to {total}. The highest week was {high}, {highDay}.",
+      "showTableWeekly": "See the numbers per week",
+      "week": "Week",
+      "weekRange": "{from} to {to}"
+    },
+    "payouts": {
+      "title": "Payouts from HomeKlin",
+      "description": "Fees are paid to your agency every week.",
+      "emptyTitle": "No payouts yet",
+      "emptyBody": "Every week HomeKlin adds up the fees of completed jobs into one payout. The first payout appears here.",
+      "date": "Date",
+      "amount": "Amount",
+      "status": "Status",
+      "period": "Week of {from} to {to}, {count, plural, one {# job} other {# jobs}}",
+      "paid": "Paid",
+      "pending": "Pending"
+    }
+  },
+  "AgencySchedulePage": {
+    "title": "Schedule",
+    "description": "Your agency’s arrival slots per area. Customers are only offered slots that still have room, never with an agency name. All times are in WIB.",
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask a HomeKlin admin to link your account to your agency.",
+    "errorTitle": "The schedule could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "areaFilter": "Show area",
+    "allAreas": "All areas",
+    "weekLabel": "{from} to {to}",
+    "weekNav": "Choose a week",
+    "previousWeek": "Previous week",
+    "nextWeek": "Next week",
+    "thisWeek": "This week, {from} to {to}",
+    "daySummary": "{windows, plural, one {# slot} other {# slots}}, {booked, number} of {capacity, number} places booked",
+    "weekSummary": "{count, plural, =0 {No slots yet} one {# slot} other {# slots}}",
+    "emptyTitle": "No slots this week yet",
+    "emptyBody": "Add a slot with the form beside this list. Customers see it straight away as an arrival time they can choose.",
+    "window": "{start}-{end} WIB",
+    "places": "{booked, number} of {capacity, number} booked",
+    "full": "Full",
+    "bookedLock": "Cannot be removed, already booked",
+    "capacity": "Capacity",
+    "capacityFor": "Capacity of {window}, {area}",
+    "save": "Save",
+    "saving": "Saving…",
+    "saved": "Capacity saved.",
+    "remove": "Remove",
+    "removeFor": "Remove slot {window}, {area}",
+    "removeConfirm": "Remove this slot?",
+    "removeYes": "Yes, remove",
+    "removeNo": "Cancel",
+    "removing": "Removing…",
+    "removed": "Slot removed.",
+    "form": {
+      "title": "Add a time slot",
+      "description": "A slot is an arrival time range in one area, with how many cleaners you can send.",
+      "area": "Area",
+      "areaPlaceholder": "Choose an area",
+      "date": "Date",
+      "start": "Start",
+      "end": "End",
+      "timeHint": "Jakarta time (WIB). At most 12 hours long and at most 60 days ahead.",
+      "capacity": "Capacity",
+      "capacityHint": "How many cleaners you can send, 1 to 20.",
+      "submit": "Add slot",
+      "pending": "Adding…",
+      "added": "Slot added: {weekday} {date}, {start}-{end} WIB, {area}.",
+      "areaMissing": "Choose an area first."
+    },
+    "back": "Cleaners"
+  },
+  "AgencyCleanersPage": {
+    "title": "Cleaners and availability",
+    "description": "Your agency’s cleaners and the hours that can take jobs from HomeKlin. Customers see a cleaner’s name and photo as a HomeKlin cleaner, never with the agency name.",
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask a HomeKlin admin to link your account to your agency.",
+    "errorTitle": "The cleaners could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "listTitle": "Your cleaners",
+    "count": "{count, plural, one {# cleaner} other {# cleaners}}",
+    "photoAlt": "Photo of {name}",
+    "emptyTitle": "No cleaners yet",
+    "emptyBody": "Add your first cleaner with the form below. You can then assign them to jobs.",
+    "form": {
+      "title": "Add a cleaner",
+      "name": "Full name",
+      "email": "Email",
+      "emailHint": "The cleaner signs in on the Sign in page with a 6-digit code we send to this email. No password needed.",
+      "photo": "Photo (optional)",
+      "photoHint": "JPG, PNG or WebP, at most 2 MB. Customers see this photo with the cleaner’s name.",
+      "removePhoto": "Remove photo",
+      "previewAlt": "Preview of the cleaner’s photo",
+      "submit": "Add cleaner",
+      "pending": "Adding…",
+      "added": "{name} was added. They can sign in with the code sent to {email}.",
+      "choosePhoto": "Choose a photo",
+      "changePhoto": "Change photo",
+      "close": "Close"
+    },
+    "atWork": "At a job now",
+    "upcoming": "{count, plural, =0 {No upcoming jobs} one {# upcoming job} other {# upcoming jobs}}",
+    "table": {
+      "cleaner": "Cleaner",
+      "status": "Status",
+      "week": "Jobs this week",
+      "phone": "Phone",
+      "area": "Area",
+      "edit": "Edit"
+    },
+    "notAtWork": "Not at a job",
+    "availability": {
+      "title": "Availability",
+      "thisWeek": "This week, {from} to {to}",
+      "week": "Week of {from} to {to}",
+      "weekNav": "Choose a week",
+      "previous": "Previous week",
+      "next": "Next week",
+      "emptyTitle": "No time slots this week",
+      "emptyBody": "Add arrival time slots on the Schedule page. Customers are only offered hours that still have room.",
+      "caption": "Arrival time slots {from} to {to}, free places per hour",
+      "closed": "Closed",
+      "full": "Full",
+      "free": "{free, number} of {capacity, number} free",
+      "note": "Each box shows the free places of the time slots starting at that hour, across all your areas. Hours marked Closed take no jobs.",
+      "manage": "Manage schedule"
+    },
+    "noPhone": "No phone yet",
+    "noArea": "No area yet",
+    "details": {
+      "edit": "Edit",
+      "editFor": "Edit the phone and area of {name}",
+      "formLabel": "Phone and area of {name}",
+      "phone": "Phone number",
+      "phoneHint": "For example 0812 3456 7890. Leave it empty to remove it.",
+      "area": "Area",
+      "areaHint": "Only the areas your agency serves.",
+      "noArea": "Not chosen",
+      "save": "Save",
+      "saving": "Saving…",
+      "cancel": "Cancel",
+      "saved": "Details of {name} saved."
+    },
+    "weekJobsValue": "{count, plural, =0 {No jobs this week} one {# job this week} other {# jobs this week}}"
+  },
+  "AgencyOrdersPage": {
+    "title": "Incoming jobs",
+    "description": "Jobs HomeKlin routes to your agency. Assign one of your own cleaners to each job, until the cleaner checks in.",
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask a HomeKlin admin to link your account to your agency.",
+    "errorTitle": "The jobs could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "countsLabel": "Job counts",
+    "counts": {
+      "unassigned": "Need a cleaner",
+      "assigned": "Assigned",
+      "inProgress": "In progress",
+      "completedThisWeek": "Completed this week"
+    },
+    "listTitle": "Job list",
+    "filterLabel": "Status filter",
+    "filter": {
+      "all": "All",
+      "unassigned": "Needs a cleaner",
+      "assigned": "Assigned",
+      "inProgress": "In progress"
+    },
+    "searchLabel": "Search jobs",
+    "searchPlaceholder": "Order number, service, address, cleaner",
+    "searchSubmit": "Search",
+    "count": "{count, plural, =0 {No jobs} one {# job} other {# jobs}}, earliest first",
+    "countSearch": "{count, plural, =0 {No jobs} one {# job} other {# jobs}} for “{query}”",
+    "searchEmptyTitle": "No matching jobs",
+    "searchEmptyBody": "Try other words, or clear the search to see every job.",
+    "emptyTitle": "No incoming jobs yet",
+    "emptyBody": "Paid jobs routed to your agency appear here. From this page you assign a cleaner.",
+    "filterEmptyTitle": "No jobs with this status",
+    "filterEmptyBody": "Choose All to see every job that is not finished.",
+    "caption": "Your agency’s incoming jobs",
+    "table": {
+      "order": "Order",
+      "when": "Schedule",
+      "status": "Status",
+      "cleaner": "Cleaner",
+      "detail": "Details",
+      "fee": "Agency fee"
+    },
+    "serviceFallback": "Service no longer offered",
+    "change": "Change",
+    "changeFor": "Change cleaner {name}",
+    "whenValue": "{day}, {window} WIB",
+    "windowValue": "{window} WIB",
+    "status": {
+      "unassigned": "Needs a cleaner",
+      "assigned": "Assigned",
+      "inProgress": "In progress",
+      "completed": "Completed",
+      "overdue": "Not checked out"
+    },
+    "detailFor": "See details of {service}, {day}",
+    "assign": {
+      "label": "Cleaner for this order",
+      "placeholder": "Choose a cleaner",
+      "submit": "Assign",
+      "pending": "Assigning…",
+      "done": "Assigned to {name}.",
+      "noCleaners": "No cleaners yet.",
+      "addCleaners": "Add cleaners",
+      "errors": {
+        "notAllowed": "Only an agency account can assign cleaners.",
+        "notFound": "This order can no longer be found. Reload the page.",
+        "cleanerNotFound": "Choose one of your agency’s cleaners.",
+        "started": "The cleaner has checked in, so the cleaner can no longer be changed.",
+        "unavailable": "The assignment could not be saved. Try again in a moment."
+      }
+    },
+    "estimate": "estimate",
+    "feeEstimate": "{fee} (estimate)",
+    "feeValue": "Agency fee {fee}"
+  },
+  "AgencyPastPage": {
+    "title": "Completed orders",
+    "description": "Jobs your agency’s cleaners have finished, with their fees and recordings.",
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask a HomeKlin admin to link your account to your agency.",
+    "errorTitle": "The completed orders could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "listTitle": "Completed order list",
+    "filterLabel": "Recording filter",
+    "filter": {
+      "all": "All",
+      "available": "Recording available",
+      "deleted": "Recording deleted"
+    },
+    "searchLabel": "Search orders",
+    "searchPlaceholder": "Order number, service, address, cleaner",
+    "searchSubmit": "Search",
+    "count": "{count, plural, =0 {No orders} one {# order} other {# orders}}, newest first",
+    "countSearch": "{count, plural, =0 {No orders} one {# order} other {# orders}} for “{query}”",
+    "searchEmptyTitle": "No matching orders",
+    "searchEmptyBody": "Try other words, or clear the search to see every completed order.",
+    "filterEmptyTitle": "No orders with a recording like this",
+    "filterEmptyBody": "Choose All to see every completed order.",
+    "emptyTitle": "No completed orders yet",
+    "emptyBody": "After your cleaner checks out, the job appears here with its fee and recording.",
+    "caption": "Your agency’s completed orders",
+    "table": {
+      "order": "Order",
+      "finished": "Completed",
+      "cleaner": "Cleaner",
+      "recording": "Recording",
+      "fee": "Agency fee",
+      "detail": "Details"
+    },
+    "serviceFallback": "Service no longer offered",
+    "finishedValue": "Completed {day}, {window} WIB",
+    "windowValue": "{window} WIB",
+    "feeValue": "Agency fee {fee}",
+    "noCleaner": "No cleaner",
+    "detailFor": "See details of {service}, {day}",
+    "recording": {
+      "available": "Available until {day}",
+      "expired": "Deleted after 7 days",
+      "none": "No recording"
+    },
+    "estimate": "estimate",
+    "feeEstimate": "{fee} (estimate)"
+  },
+  "AgencyJobPage": {
+    "title": "Order details",
+    "back": {
+      "incoming": "Back to incoming jobs",
+      "past": "Back to completed orders"
+    },
+    "errorTitle": "The order could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask a HomeKlin admin to link your account to your agency.",
+    "notFoundTitle": "Order not found",
+    "notFoundBody": "This order does not belong to your agency, or no longer exists. Open orders from the job lists.",
+    "serviceFallback": "Service no longer offered",
+    "whenValue": "{date}, {window} WIB",
+    "subtitleCode": "Order {code}, {when}",
+    "durationValue": "About {hours, plural, =0 {{minutes, number} minutes} one {# hour{minutes, plural, =0 {} other { {minutes, number} minutes}}} other {# hours{minutes, plural, =0 {} other { {minutes, number} minutes}}}}",
+    "facts": {
+      "service": "Service",
+      "when": "Full schedule",
+      "duration": "Duration",
+      "area": "Area",
+      "address": "Address",
+      "fee": "Agency fee",
+      "note": "Customer note"
+    },
+    "factsTitle": "Order details",
+    "asideLabel": "Cleaner and status",
+    "cleanerTitle": "Cleaner",
+    "ownCleaner": "Your agency’s cleaner",
+    "noCleaner": "No cleaner yet",
+    "stepsTitle": "Job status",
+    "steps": {
+      "assigned": "Assigned",
+      "checkedIn": "Checked in at the address",
+      "completed": "Completed",
+      "yes": "Done",
+      "notYet": "Not yet"
+    },
+    "status": {
+      "unassigned": "Needs a cleaner",
+      "assigned": "Assigned",
+      "inProgress": "In progress",
+      "completed": "Completed",
+      "overdue": "Not checked out"
+    },
+    "recordingTitle": "Job recording",
+    "loading": "Loading the video…",
+    "recordingLabel": "Recording of {service}, {day}",
+    "recordingExpired": "The recording was deleted automatically 7 days after the job finished.",
+    "recordingNone": "This job has no recording.",
+    "recordingKept": "Recordings are kept for 7 days after the job is finished, then deleted automatically.",
+    "liveTitle": "Live view",
+    "liveLabel": "Live view of {name}",
+    "liveSince": "Checked in at {time} WIB.",
+    "recordingAfter": "The recording is available for 7 days once the job is finished.",
+    "liveNone": "There is no live view for this job yet.",
+    "liveLater": "The live view starts when the cleaner checks in at the address.",
+    "noNote": "No note.",
+    "feeEstimate": "{fee} (estimate, final after the cleaner checks out)"
+  },
+  "AgencyServicesPage": {
+    "title": "Services",
+    "description": "Choose the HomeKlin services your agency can do. HomeKlin sets the list and the prices; agencies cannot add services or change prices.",
+    "errorTitle": "The service list could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "emptyTitle": "No active services yet",
+    "emptyBody": "Services appear here once a HomeKlin admin makes them active.",
+    "listTitle": "HomeKlin services",
+    "caption": "HomeKlin services and their prices",
+    "table": {
+      "service": "Service",
+      "duration": "Duration",
+      "price": "Customer price",
+      "offered": "Offered"
+    },
+    "durationValue": "About {hours, plural, =0 {{minutes, number} minutes} one {# hour{minutes, plural, =0 {} other { {minutes, number} minutes}}} other {# hours{minutes, plural, =0 {} other { {minutes, number} minutes}}}}",
+    "offered": "Offered",
+    "type": "Type: {type}",
+    "categories": {
+      "whole-home": "Whole home",
+      "rooms": "Single rooms",
+      "fabrics": "Fabrics & mattresses"
+    },
+    "noAgencyTitle": "This account is not linked to an agency yet.",
+    "noAgencyBody": "Ask HomeKlin's admin to link your account to your agency.",
+    "noteAll": "Your agency offers every active HomeKlin service, including new ones once admin activates them. Customers can only book services that an agency in their area offers.",
+    "noteRestricted": "New HomeKlin services appear in this list once they are active, but are not offered until you tick them. Customers can only book services that an agency in their area offers.",
+    "notOffered": "Not offered",
+    "offerService": "Offer {name}",
+    "offerAll": "Offer every service, including new ones from HomeKlin",
+    "edit": "Change choice",
+    "cancel": "Cancel",
+    "save": "Save choice",
+    "saving": "Saving…",
+    "saved": "Service choice saved.",
+    "editing": "Edit mode: tick the services you want to offer, then choose Save choice."
+  },
+  "AgencyRecordingsPage": {
+    "title": "Cleaner videos",
+    "description": "Live views and recordings of your cleaners’ jobs. Recordings are kept for 7 days after the job is finished, then deleted automatically.",
+    "errorTitle": "The video could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "liveTitle": "Live now",
+    "liveCount": "{count, plural, one {# stream} other {# streams}}",
+    "liveEmptyTitle": "No live streams right now",
+    "liveEmptyBody": "A stream appears here when one of your cleaners checks in and starts the job. Reload the page to see new streams.",
+    "recordingsTitle": "Completed job recordings",
+    "recordingsDescription": "Finished jobs, newest first.",
+    "recordingsCaption": "Recordings of your cleaners’ jobs",
+    "recordingsEmptyTitle": "No finished jobs yet",
+    "recordingsEmptyBody": "After one of your cleaners checks out, the recording appears here for 7 days, then it is deleted automatically.",
+    "table": {
+      "finished": "Finished",
+      "service": "Service",
+      "cleaner": "Cleaner",
+      "recording": "Recording"
+    },
+    "finishedAt": "{day}, {time} WIB",
+    "available": "Available until {day}, {time} WIB",
+    "expired": "Deleted after 7 days",
+    "none": "No recording",
+    "play": "Play",
+    "playFor": "Play the recording of {service}, {day}",
+    "playing": "Playing",
+    "playerTitle": "Recording of {service}, {day}",
+    "close": "Close the player",
+    "serviceFallback": "Service switched off",
+    "noCleaner": "No cleaner",
+    "expiredTitle": "The recording was deleted",
+    "expiredBody": "Recordings are deleted automatically 7 days after the job is done, so this one can no longer be played.",
+    "notFoundTitle": "Recording not found",
+    "notFoundBody": "This recording does not belong to one of your agency’s jobs, or it no longer exists.",
+    "linkErrorTitle": "The recording could not be loaded.",
+    "linkErrorBody": "Reload the page to try again.",
+    "playerFallbackTitle": "Selected recording",
+    "loading": "Loading the recording…"
+  },
+  "AgencyErrors": {
+    "notAllowed": "Only an agency account can make this change.",
+    "areaNotServed": "Your agency does not serve this area.",
+    "windowInvalid": "Check the times: a slot must be in the future, end after it starts, last at most 12 hours and start at most 60 days ahead.",
+    "capacityInvalid": "Capacity must be a number from 1 to 20.",
+    "slotExists": "There is already a slot in this area that starts at that time.",
+    "slotNotFound": "This slot can no longer be found. Reload the page.",
+    "capacityBelowBooked": "Capacity cannot be lower than the places already booked.",
+    "slotBooked": "This slot has bookings, so it cannot be removed.",
+    "nameInvalid": "Enter the cleaner’s full name, 2 to 120 characters.",
+    "emailInvalid": "Enter a valid email address.",
+    "emailTaken": "This email is already used by another account.",
+    "photoInvalid": "The photo must be a JPG, PNG or WebP file of at most 2 MB.",
+    "phoneInvalid": "Check the mobile number, for example 0812 3456 7890.",
+    "cleanerNotFound": "This cleaner is not one of your agency’s cleaners. Reload the page.",
+    "serviceInvalid": "Choose services from the list.",
+    "unavailable": "The change could not be saved. Try again in a moment."
+  },
+  "AgencyLiveStream": {
+    "videoLabel": "Live stream of {name}",
+    "region": "Stream of {name}, {service}",
+    "started": "Started at {time} WIB",
+    "status": {
+      "active": "Live",
+      "weak": "Weak signal",
+      "disconnected": "Disconnected, waiting to reconnect",
+      "ended": "Stream ended"
+    },
+    "unsupported": "Your browser cannot play this video.",
+    "failed": "The video could not be loaded.",
+    "reload": "Reload video",
+    "reloading": "Reloading video…",
+    "ended": "This stream has ended.",
+    "loading": "Loading the stream…",
+    "cleanerFallback": "Cleaner not recorded",
+    "serviceFallback": "Service switched off"
+  },
+  "AgencyRecordingPlayer": {
+    "unsupported": "Your browser cannot play this video.",
+    "unplayable": "The video cannot be played right now.",
+    "failed": "The video could not be loaded. Check your connection, then try again.",
+    "reload": "Reload video",
+    "reloading": "Reloading video…",
+    "expiredTitle": "The recording was deleted",
+    "expiredBody": "Recordings are deleted automatically 7 days after the job is done, so this one can no longer be played."
+  },
+  "AdminMonitorPage": {
+    "title": "Live monitoring",
+    "summary": "{live, plural, one {# job} other {# jobs}} in progress. {troubled, plural, other {# having trouble}}.",
+    "summaryWaiting": "{waiting, plural, other {# not checked in yet}}.",
+    "emptyTitle": "No jobs in progress",
+    "emptyBody": "Live streams of all jobs in progress appear here in one view.",
+    "gridLabel": "Monitored jobs",
+    "refresh": "Refresh list",
+    "errorTitle": "Live streams could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "jobsErrorTitle": "The jobs not checked in yet could not be loaded.",
+    "jobsErrorBody": "Live streams still show. Reload the page to try again.",
+    "status": {
+      "active": "In progress",
+      "weak": "Weak signal",
+      "disconnected": "Disconnected",
+      "ended": "Ended"
+    },
+    "waiting": "Not checked in",
+    "startsAt": "Starts at {time} WIB",
+    "orderCode": "Order number",
+    "agency": "Agency",
+    "open": "Open",
+    "openLabel": "Open {name}'s stream in full screen",
+    "videoLabel": "Live stream of {name}",
+    "cleanerFallback": "Cleaner not recorded",
+    "serviceFallback": "Service switched off",
+    "loading": "Loading the stream…",
+    "unsupported": "Your browser cannot play this video.",
+    "failed": "The stream cannot be played yet.",
+    "disconnected": "Stream disconnected",
+    "ended": "This stream has ended.",
+    "retry": "Try again",
+    "retrying": "Reloading the stream…",
+    "filters": {
+      "label": "Monitoring filters",
+      "viewLabel": "Show",
+      "views": {
+        "all": "All",
+        "troubled": "Having trouble"
+      },
+      "areaLabel": "Service area",
+      "allAreas": "All areas",
+      "apply": "Apply",
+      "showAll": "Show all jobs"
+    },
+    "filteredEmptyTitle": "No matching jobs",
+    "filteredEmptyBody": "No jobs match these filters right now.",
+    "orderLink": "View order {code} details",
+    "openOrder": "Open order {code} details",
+    "playLabel": "Play {name}",
+    "summaryOverdue": "{count, plural, other {# not checked out}}.",
+    "overdue": {
+      "title": "Not checked out ({count, number})",
+      "body": "The cleaner checked in but has not checked out, more than 3 hours after the window ended. Open the order to contact the cleaner.",
+      "ended": "Window ended {day}, {time} WIB"
+    }
+  },
+  "AdminTicketsPage": {
+    "title": "Support chats",
+    "description": "Customer questions from the Help page: waiting ones at the top, urgent ones first, then the oldest.",
+    "emptyTitle": "No tickets yet",
+    "emptyBody": "Customer questions passed on from the Help page appear here, most urgent first.",
+    "listLabel": "Ticket list",
+    "summary": "{waiting, plural, =0 {Nothing waiting for a reply} other {# waiting for a reply}}",
+    "messageCount": "{count, plural, one {# message} other {# messages}}",
+    "customerFallback": "Customer",
+    "opened": "Opened {time}",
+    "live": {
+      "connected": "New tickets appear automatically",
+      "connecting": "Connecting…",
+      "offline": "Disconnected. Reload the page to see new tickets.",
+      "reload": "Reload"
+    },
+    "pickTitle": "Choose a ticket",
+    "pickBody": "Choose a ticket in the list to read the chat and reply.",
+    "notFoundTitle": "Ticket not found",
+    "notFoundBody": "This ticket does not exist or was deleted. Choose another ticket in the list.",
+    "back": "Back to the ticket list",
+    "errorTitle": "The tickets could not be loaded",
+    "errorBody": "Please reload the page.",
+    "close": {
+      "button": "Close ticket",
+      "question": "Close this ticket? The customer cannot reply any more.",
+      "confirm": "Yes, close ticket",
+      "cancel": "Cancel",
+      "pending": "Closing…",
+      "error": "The ticket could not be closed. Please try again shortly."
+    },
+    "inboxTitle": "Inbox",
+    "search": {
+      "label": "Search chats",
+      "placeholder": "Search a name or order number",
+      "none": "No matching chats.",
+      "clear": "Show all"
+    },
+    "show": {
+      "label": "Show",
+      "all": "All",
+      "waiting": "Needs an answer",
+      "closed": "Closed",
+      "withCount": "{view} ({count, number})",
+      "apply": "Apply"
+    },
+    "orderLine": "Order {code}, {service}, {when}",
+    "orderLineShort": "Order {code}, {when}",
+    "guest": "Guest"
+  },
+  "AdminRecordingsPage": {
+    "title": "Recordings",
+    "description": "Jobs finished in the last 30 days. Recordings are kept for 7 days after the job ends, then deleted automatically. Times in WIB.",
+    "emptyTitle": "No finished jobs yet",
+    "emptyBody": "Jobs finished in the last 30 days appear here, with their recording while it is kept.",
+    "summary": "{count, plural, one {# finished job} other {# finished jobs}}",
+    "tableCaption": "Finished jobs",
+    "table": {
+      "finished": "Finished",
+      "service": "Service",
+      "agency": "Agency",
+      "cleaner": "Cleaner",
+      "recording": "Recording"
+    },
+    "finishedAt": "{day}, {time} WIB",
+    "state": {
+      "available": "Available until {day}, {time} WIB",
+      "expired": "Deleted",
+      "none": "No recording"
+    },
+    "play": "Play",
+    "playing": "Playing",
+    "noCleaner": "Not assigned",
+    "serviceFallback": "Service switched off",
+    "listErrorTitle": "The job list could not be loaded.",
+    "errorBody": "Reload the page to try again.",
+    "playerTitle": "Job recording",
+    "playerLabel": "Recording of {service} by {cleaner}",
+    "close": "Close recording",
+    "availableUntil": "Available until {day}, {time} WIB",
+    "privacy": "Only this job’s customer, its agency and HomeKlin admins can play this recording.",
+    "loading": "Loading the recording…",
+    "expiredTitle": "The recording has been deleted",
+    "expiredBody": "Recordings are deleted automatically 7 days after the job ends and cannot be played again.",
+    "noneTitle": "Recording not found",
+    "noneBody": "Choose a recording that is still available from the list below.",
+    "unavailableTitle": "The recording could not be loaded.",
+    "retryPage": "Reload page",
+    "unsupported": "Your browser cannot play this video.",
+    "unplayable": "The video cannot be played right now.",
+    "failed": "The video could not be loaded. Check your connection, then try again.",
+    "reload": "Reload video",
+    "reloading": "Reloading the video…"
+  },
+  "AdminServicesPage": {
+    "title": "Services and prices",
+    "description": "One price list for every customer. Prices appear in full on the HomeKlin site and the landing page. Choose a service to open its details and make changes.",
+    "add": "Add service",
+    "emptyTitle": "No services yet",
+    "emptyBody": "Add HomeKlin’s first service with the Add service button. Customers see these prices as they are, with no extra fees.",
+    "loadErrorTitle": "The list of services could not be loaded",
+    "loadErrorBody": "Reload this page. If it still fails, try again in a few minutes.",
+    "list": {
+      "label": "HomeKlin’s services and their prices",
+      "photo": "Photo",
+      "service": "Service",
+      "duration": "Duration",
+      "price": "Price",
+      "status": "Status",
+      "order": "Order"
+    },
+    "row": {
+      "open": "Edit service",
+      "category": "Type: {category}",
+      "active": "Active",
+      "draft": "Draft",
+      "order": "Order"
+    },
+    "categories": {
+      "whole-home": "Whole home",
+      "rooms": "Single rooms",
+      "fabrics": "Fabrics & mattresses"
+    },
+    "duration": {
+      "hours": "About {hours, plural, one {# hour} other {# hours}}",
+      "minutes": "About {minutes, plural, one {# minute} other {# minutes}}",
+      "hoursMinutes": "About {hours, plural, one {# hour} other {# hours}} {minutes, plural, one {# minute} other {# minutes}}"
+    },
+    "notice": {
+      "created": "{name} added.",
+      "saved": "Changes to {name} saved.",
+      "live": "Customers see this service in the catalog at {price}.",
+      "hidden": "This service is still a draft, so it does not appear in the customer catalog yet."
+    },
+    "create": {
+      "title": "New service",
+      "description": "Fill in both languages. A new service is saved as a Draft until you tick Show on the customer site."
+    }
+  },
+  "AdminServiceForm": {
+    "fields": {
+      "id": "Service ID",
+      "idHint": "Lowercase letters, numbers and hyphens, for example mattress-wash. It cannot be changed once saved.",
+      "idFixed": "The ID cannot be changed.",
+      "category": "Type",
+      "categoryPlaceholder": "Choose a type",
+      "sortOrder": "Display order",
+      "sortOrderHint": "Lower numbers come first in the catalog.",
+      "nameId": "Service name (Indonesian)",
+      "nameEn": "Service name (English)",
+      "descriptionId": "Short description (Indonesian)",
+      "descriptionEn": "Short description (English)",
+      "descriptionHint": "One or two sentences, at most 300 characters.",
+      "price": "Full price (Rp)",
+      "priceHint": "The full price the customer pays, with no other fees. For example 85000 or 85.000.",
+      "duration": "Duration (minutes)",
+      "durationHint": "About how long the job takes, 30 to 720 minutes.",
+      "active": "Show on the customer site",
+      "activeHint": "Customers see this service at once, at the price above. Unticked, it becomes a Draft and stays saved for past orders."
+    },
+    "submitCreate": "Save service",
+    "submitEdit": "Save changes",
+    "pending": "Saving…",
+    "cancel": "Cancel",
+    "errorSummary": "{count, plural, one {Check the field marked above.} other {Check the # fields marked above.}}",
+    "errors": {
+      "idRequired": "Enter a service ID.",
+      "idInvalid": "Use only lowercase letters, numbers and hyphens, for example mattress-wash.",
+      "idTooLong": "The ID can be at most 40 characters.",
+      "idTaken": "Another service already uses this ID. Choose another one.",
+      "categoryRequired": "Choose a service type.",
+      "nameRequired": "Enter the service name.",
+      "nameTooLong": "The name can be at most 80 characters.",
+      "descriptionRequired": "Enter a short description.",
+      "descriptionTooLong": "The description can be at most 300 characters.",
+      "priceRequired": "Enter a price.",
+      "priceInvalid": "Write the price in whole rupiah, for example 85000 or 85.000.",
+      "priceTooLow": "The price must be more than Rp 0.",
+      "priceTooHigh": "The price can be at most Rp 100.000.000.",
+      "durationRequired": "Enter the duration in minutes.",
+      "durationInvalid": "Write the duration as a number of minutes, for example 120.",
+      "durationRange": "The duration must be between 30 and 720 minutes.",
+      "sortOrderInvalid": "Write the order as a whole number from 0 to 9999.",
+      "photoInvalid": "The photo must be a JPG, PNG or WebP file of at most 2 MB."
+    },
+    "formErrors": {
+      "forbidden": "Only an admin can change services. Log in with an admin account, then try again.",
+      "notFound": "This service could not be found any more. Open the list of services, then try again.",
+      "unavailable": "The changes could not be saved. Try again in a moment."
+    },
+    "photo": {
+      "title": "Service photo",
+      "own": "This photo shows on the customers' service card.",
+      "fallback": "The service card uses HomeKlin's own photo or its type's icon. Add a photo to replace it.",
+      "chosen": "New photo chosen. It is stored when you save the service.",
+      "removing": "The photo will be removed when you save the service.",
+      "add": "Add photo",
+      "change": "Change photo",
+      "takeBack": "Undo photo",
+      "remove": "Remove this service's photo",
+      "previewAlt": "Preview of the service photo",
+      "hint": "JPG, PNG or WebP, at most 2 MB. The photo is cropped to 3:2 on the service card.",
+      "invalid": "The photo must be JPG, PNG or WebP and at most 2 MB."
+    }
+  },
+  "AdminRiskPage": {
+    "title": "Payment risk",
+    "description": "Every payment is assessed before it is charged. Payments held for review wait here for your decision: approve if it looks normal, reject if it looks suspicious. Times in WIB.",
+    "loadErrorTitle": "The risk data could not be read.",
+    "loadErrorBody": "Reload the page in a moment. If it keeps happening, check the database service.",
+    "decided": {
+      "approved": "Payment approved.",
+      "approvedBody": "The customer can now pay for the order.",
+      "rejected": "Payment rejected.",
+      "rejectedBody": "The order is cancelled and its place is released."
+    },
+    "kpi": {
+      "label": "Summary of the last 30 days",
+      "period": "last 30 days",
+      "assessed": "Assessed",
+      "assessedHint": "payments assessed",
+      "held": "Held",
+      "heldHint": "held for review",
+      "blocked": "Blocked",
+      "blockedHint": "refused automatically",
+      "loss": "Loss prevented",
+      "lossHint": "estimated, from blocked or rejected",
+      "precision": "Review precision",
+      "precisionHint": "of those reviewed, the share rejected",
+      "median": "Median time to decide",
+      "medianHint": "from held to decided",
+      "latency": "Latency p95",
+      "latencyHint": "95% of assessments finish within",
+      "none": "No data yet"
+    },
+    "duration": {
+      "seconds": "{value} s",
+      "minutes": "{value} min",
+      "hours": "{hours} h {minutes} min",
+      "ms": "{value} ms"
+    },
+    "queue": {
+      "title": "Waiting for a decision",
+      "count": "{count, plural, =0 {Nothing waiting} other {# waiting}}",
+      "emptyTitle": "No payments are waiting",
+      "emptyBody": "Payments that are held appear here with their reasons, the oldest on top. The customer sees that their payment is being checked.",
+      "order": "Order",
+      "openOrder": "Open order {code}",
+      "amount": "Amount",
+      "score": "Risk score",
+      "scoreValue": "{score} of 100",
+      "loss": "Expected loss",
+      "waiting": "Waiting {age}",
+      "channel": "Payment method",
+      "model": "Scored by: {model}",
+      "reasonsTitle": "Why it was held",
+      "noReasons": "No reasons were reported.",
+      "contextTitle": "Customer context",
+      "approve": "Approve",
+      "reject": "Reject",
+      "approveHelp": "Approve: the customer may pay, also for their next attempts.",
+      "rejectHelp": "Reject: the order is cancelled and its place is released.",
+      "noteLabel": "Note (optional)",
+      "notePlaceholder": "Why you decided this",
+      "pending": "Saving…",
+      "regionLabel": "Payments waiting for a decision"
+    },
+    "context": {
+      "age": "Account age",
+      "ageValue": "{value} days",
+      "device": "Device",
+      "deviceNew": "New",
+      "deviceKnown": "Used before",
+      "address": "Service address",
+      "addressNew": "New",
+      "addressKnown": "Used before",
+      "attempts1h": "Payment attempts, 1 h",
+      "attempts24h": "Payment attempts, 24 h",
+      "failedLogins": "Failed sign-ins, 24 h",
+      "distance": "Distance from usual area",
+      "distanceValue": "{value} km",
+      "hour": "Hour of payment",
+      "hourValue": "{value}:00",
+      "vsAvg": "Compared with customer average",
+      "vsAvgValue": "{value}×"
+    },
+    "reasons": {
+      "amount_vs_avg": "The amount is {value}× the customer's usual order",
+      "new_beneficiary": "A service address that is new for this customer",
+      "new_device": "Paid from a device not seen before",
+      "txn_count_1h": "{value} payment attempts in the last hour",
+      "txn_count_24h": "{value} payment attempts in the last 24 hours",
+      "failed_login_24h": "{value} failed sign-ins in the last 24 hours",
+      "geo_distance_km": "The order's area is {value} km from the customer's usual area",
+      "acct_age_days": "New account: {value} days old",
+      "hour": "Paid at {value}:00 WIB",
+      "amount": "Large amount: {value}",
+      "channel": "Payment method {value}",
+      "other": "Factor {feature}: {value}"
+    },
+    "recent": {
+      "title": "Recent decisions",
+      "caption": "The latest payment assessments, newest first",
+      "filterLabel": "Show",
+      "apply": "Apply",
+      "filters": {
+        "all": "All",
+        "allow": "Passed",
+        "review": "Held",
+        "block": "Blocked",
+        "approved": "Approved",
+        "rejected": "Rejected"
+      },
+      "table": {
+        "time": "Time",
+        "order": "Order",
+        "amount": "Amount",
+        "score": "Score",
+        "decision": "Decision",
+        "outcome": "Review result",
+        "reasons": "Reasons"
+      },
+      "decision": {
+        "allow": "Passed",
+        "review": "Held",
+        "block": "Blocked"
+      },
+      "outcome": {
+        "pending": "Waiting",
+        "approved": "Approved",
+        "rejected": "Rejected",
+        "none": "Not reviewed"
+      },
+      "noteLabel": "Note: {note}",
+      "empty": "No assessments for this choice yet."
+    },
+    "errors": {
+      "forbidden": "Only an admin can decide.",
+      "notFound": "This assessment was not found.",
+      "notPending": "Another admin has decided already. Reload the page.",
+      "invalid": "The decision is not valid. Reload the page and try again.",
+      "unavailable": "The decision could not be saved. Please try again in a moment."
+    }
+  },
+  "AdminFaqPage": {
+    "title": "FAQ",
+    "emptyTitle": "No questions yet",
+    "emptyBody": "The questions shown on the customer Help page appear here. Add the first one with Add question.",
+    "description": "Questions and answers shown on the customer help page. Write them in Indonesian and English.",
+    "counts": "{published, plural, other {# published}}, {drafts, plural, one {# draft} other {# drafts}}.",
+    "add": "Add question",
+    "loadErrorTitle": "The FAQ could not be loaded.",
+    "loadErrorBody": "Reload this page in a moment.",
+    "list": {
+      "label": "FAQ list",
+      "order": "Order",
+      "question": "Question",
+      "status": "Status",
+      "edit": "Edit"
+    },
+    "row": {
+      "open": "Edit question",
+      "order": "Order",
+      "keywords": "Keywords: {keywords}",
+      "published": "Published",
+      "draft": "Draft"
+    },
+    "create": {
+      "title": "New question",
+      "description": "Write the question and answer in both languages."
+    },
+    "notice": {
+      "created": "{question} added.",
+      "saved": "{question} saved.",
+      "live": "Customers see it on the Help page now.",
+      "hidden": "Still a draft, so customers do not see it yet."
+    }
+  },
+  "OwnerDashboardPage": {
+    "title": "Overview",
+    "description": "Revenue, orders and payouts to partner agencies. No customer personal data.",
+    "errorTitle": "The overview could not be loaded.",
+    "errorBody": "Reload this page in a moment.",
+    "rangeLabel": "Time range",
+    "range": "{days, number} days",
+    "statsLabel": "Key numbers, last {days, number} days",
+    "stats": {
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "ordersHint": "paid orders",
+      "average": "Average order value",
+      "averageHint": "revenue divided by orders",
+      "paidOut": "Paid out to partner agencies",
+      "paidOutHint": "HomeKlin keeps {amount}"
+    },
+    "growth": {
+      "up": "up {percent, number}% from the previous {days, number} days",
+      "down": "down {percent, number}% from the previous {days, number} days",
+      "same": "the same as the previous {days, number} days",
+      "none": "nothing to compare with in the previous {days, number} days"
+    },
+    "daily": {
+      "title": "Daily revenue",
+      "description": "Last {days, number} days, {from} to {to}",
+      "sentence": "Revenue over the last {count, number} days: {total}. Highest {high} on {highDay}.",
+      "noneSentence": "No revenue in the last {count, number} days.",
+      "showTable": "See the numbers per day",
+      "tableCaption": "Revenue per day, last {days, number} days",
+      "day": "Date",
+      "revenue": "Revenue",
+      "titleWeekly": "Weekly revenue",
+      "descriptionWeekly": "Last {days, number} days by week, {from} to {to}",
+      "sentenceWeekly": "Revenue over the last {count, number} days: {total}. Highest week {high}, {highDay}.",
+      "showTableWeekly": "See the numbers per week",
+      "tableCaptionWeekly": "Revenue per week, last {days, number} days",
+      "week": "Week",
+      "weekRange": "{from} to {to}"
+    },
+    "payouts": {
+      "title": "Payouts per agency",
+      "description": "Last {days, number} days, total {total}",
+      "empty": "No partner agency fees in this range yet.",
+      "allPartners": "See all partners"
+    },
+    "status": {
+      "title": "Orders by status",
+      "description": "Orders in the last {days, number} days by the date of their payment; those still waiting by the date they were made.",
+      "total": "{count, plural, one {# order} other {# orders}} in this period",
+      "share": "{percent, number}%",
+      "paid": "Paid",
+      "pending_payment": "Waiting for payment",
+      "failed": "Failed",
+      "cancelled": "Cancelled"
+    }
+  },
+  "OwnerAgenciesPage": {
+    "title": "Partner agencies",
+    "description": "The agencies that supply the cleaners. Customers never see an agency's name.",
+    "summary": "{total, plural, one {# partner} other {# partners}}, {active, plural, other {# active}}",
+    "addLink": "Add a partner",
+    "errorTitle": "The partner list could not be loaded.",
+    "errorBody": "Reload this page in a moment.",
+    "list": {
+      "title": "Partner list",
+      "description": "Numbers for the last 30 days. On time means the cleaner checked in by the start time."
+    },
+    "table": {
+      "caption": "Partner agency list",
+      "name": "Agency",
+      "status": "Status",
+      "areas": "Areas",
+      "cleaners": "Cleaners",
+      "completed": "Completed",
+      "onTime": "On time",
+      "cancelled": "Cancelled",
+      "paidOut": "Paid out",
+      "noOnTime": "None yet",
+      "signIn": "Agency account",
+      "actions": "Actions",
+      "since": "Since {date}",
+      "noAreas": "No areas yet"
+    },
+    "signIn": {
+      "yes": "Created",
+      "no": "Not created yet"
+    },
+    "status": {
+      "active": "Active",
+      "suspended": "Suspended"
+    },
+    "suspend": {
+      "button": "Suspend",
+      "label": "Suspend {name}",
+      "question": "Suspend {name}?",
+      "body": "While suspended, this partner gets no new bookings and its free windows are not offered to customers. Jobs already booked go ahead.",
+      "confirm": "Yes, suspend",
+      "pending": "Suspending…",
+      "done": "{name} is suspended."
+    },
+    "reactivate": {
+      "button": "Reactivate",
+      "label": "Reactivate {name}",
+      "question": "Reactivate {name}?",
+      "body": "This partner gets new bookings again and its free windows are offered to customers again.",
+      "confirm": "Yes, reactivate",
+      "pending": "Reactivating…",
+      "done": "{name} is active again."
+    },
+    "cancel": "Cancel",
+    "empty": {
+      "title": "No partner agencies yet",
+      "body": "Add the first partner with the Add a partner button."
+    },
+    "form": {
+      "name": "Partner name",
+      "nameHint": "The partner's business name, 2 to 120 characters.",
+      "areas": "Areas served",
+      "areasHint": "You can choose more than one, or choose later.",
+      "submit": "Add partner",
+      "pending": "Adding…",
+      "done": "{name} added.",
+      "cancel": "Cancel",
+      "toList": "See the partner list"
+    },
+    "errors": {
+      "notAllowed": "Only the owner can change partners.",
+      "nameInvalid": "The partner name needs 2 to 120 characters.",
+      "areaNotFound": "One of the areas is unknown. Reload the page and choose again.",
+      "agencyNotFound": "This partner was not found. Reload the page.",
+      "statusInvalid": "This status is unknown. Reload the page.",
+      "unavailable": "The change was not saved. Try again in a moment."
+    }
+  },
+  "OwnerPartnerNewPage": {
+    "title": "Add a partner agency",
+    "description": "A new partner is active at once, but gets bookings only after its free windows are filled in.",
+    "back": "Back to partner agencies"
+  },
+  "OwnerAdminsPage": {
+    "title": "Admin accounts",
+    "description": "Only the owner can create or remove admin accounts.",
+    "summary": "{count, plural, one {# admin account} other {# admin accounts}}",
+    "addLink": "Add an admin account",
+    "errorTitle": "The admin list could not be loaded.",
+    "errorBody": "Reload this page in a moment.",
+    "list": {
+      "label": "Admin account list",
+      "nameEmail": "Name and email",
+      "role": "Role",
+      "created": "Created",
+      "detail": "Details",
+      "roleAdmin": "Admin",
+      "open": "Account details for {name}",
+      "email": "Email",
+      "access": "Access",
+      "accessValue": "Live monitoring, services and prices, support chats, FAQ and recordings",
+      "lastSignIn": "Last sign-in",
+      "status": "Status",
+      "today": "Today, {time}",
+      "yesterday": "Yesterday, {time}",
+      "never": "Never signed in",
+      "active": "Active",
+      "notYet": "Not signed in yet",
+      "manage": "Manage"
+    },
+    "empty": {
+      "title": "No admin accounts yet",
+      "body": "Create the first admin account with the Add an admin account button."
+    },
+    "remove": {
+      "button": "Remove admin",
+      "label": "Remove admin {name}",
+      "question": "Remove admin access for {name}?",
+      "body": "{name} can no longer open the admin console. The account stays as an ordinary account, without admin access.",
+      "confirm": "Yes, remove",
+      "pending": "Removing…",
+      "cancel": "Cancel",
+      "done": "{name} is no longer an admin."
+    },
+    "form": {
+      "fullName": "Full name",
+      "email": "Email",
+      "emailHint": "The admin signs in with this email.",
+      "password": "Initial password",
+      "passwordHint": "At least 8 characters.",
+      "showPassword": "Show password",
+      "shareTitle": "Share the password privately",
+      "shareBody": "Give this password to the admin directly, for example by phone, not in a group chat or a shared mailbox. The admin can also sign in with a code sent to their email.",
+      "submit": "Create admin account",
+      "pending": "Creating account…",
+      "done": "The admin account for {email} is created. The admin can sign in now.",
+      "cancel": "Cancel",
+      "toList": "See the admin list"
+    },
+    "errors": {
+      "notAllowed": "Only the owner can manage admin accounts.",
+      "nameInvalid": "The name needs 2 to 120 characters.",
+      "emailInvalid": "Check this email address.",
+      "emailTaken": "This email is already used by another account.",
+      "passwordInvalid": "The password needs at least 8 characters.",
+      "adminNotFound": "This admin account was not found. Reload the page.",
+      "unavailable": "The change was not saved. Try again in a moment."
+    }
+  },
+  "OwnerAdminNewPage": {
+    "title": "Create an admin account",
+    "description": "Admins run the services, prices, live monitoring and support chats.",
+    "back": "Back to admin accounts"
+  },
+  "Reviews": {
+    "title": "Review",
+    "lead": "How did this job go? Your rating helps HomeKlin keep the service good.",
+    "serviceGroup": "HomeKlin service",
+    "cleanerGroup": "HomeKlin cleaner, {name}",
+    "cleanerLabel": "HomeKlin cleaner",
+    "stars": "{count, number} out of 5 stars",
+    "chosen": "{count, number} out of 5",
+    "notChosen": "Not chosen yet",
+    "comment": "Comment (optional)",
+    "commentHint": "Up to 500 characters. Reviews are shown without your name.",
+    "submit": "Send review",
+    "pending": "Sending…",
+    "missingService": "Choose a rating for the HomeKlin service first.",
+    "errors": {
+      "notAllowed": "Only the customer who booked this job can review it.",
+      "notFound": "This job is not finished or was not found.",
+      "exists": "You have already reviewed this job.",
+      "ratingInvalid": "Choose 1 to 5 stars.",
+      "commentInvalid": "The comment can be up to 500 characters.",
+      "unavailable": "The review was not sent. Try again in a moment."
+    },
+    "given": {
+      "thanks": "Thank you, your review is saved.",
+      "date": "Sent {date}"
+    },
+    "loadError": "The review could not be loaded. Reload this page in a moment.",
+    "summary": {
+      "label": "Rated {average} out of 5, {count, plural, one {# review} other {# reviews}}",
+      "count": "({count, plural, one {# review} other {# reviews}})",
+      "show": "See reviews",
+      "listLabel": "Latest reviews of {service}",
+      "cleaner": "Cleaner {name}"
+    }
+  },
+  "AuthShell": {
+    "homeLink": "HomeKlin, home page",
+    "back": "Back to the home page",
+    "panelLabel": "About HomeKlin",
+    "tagline": "One door to <accent>every</accent> HomeKlin account",
+    "lead": "Customers, cleaners and the HomeKlin team log in here. Once you are in, you go straight to your own pages.",
+    "featureLive": "Watch the cleaning live",
+    "featureRecordings": "Recordings kept for 7 days",
+    "featureHelp": "Help from the HomeKlin team"
+  },
+  "LoginPage": {
+    "metaTitle": "Log in",
+    "title": "Log in",
+    "leadCode": "Enter your account's email and we send you a 6-digit code to log in.",
+    "leadPassword": "Log in with your account's email and password.",
+    "linkExpired": "The link in this email no longer works. Sign in with the code we email you to see your order.",
+    "helpPrompt": "Need help logging in?",
+    "helpLink": "Contact the HomeKlin team"
+  },
+  "SignupPage": {
+    "metaTitle": "Sign up",
+    "title": "Sign up",
+    "lead": "Create an account to book, pay, and watch the work in your home live."
+  },
+  "Auth": {
+    "fields": {
+      "email": "Email",
+      "password": "Password",
+      "showPassword": "Show password",
+      "fullName": "Full name",
+      "passwordHint": "At least 8 characters."
+    },
+    "login": {
+      "submit": "Log in",
+      "pending": "Logging in…"
+    },
+    "errors": {
+      "emailRequired": "Enter your email.",
+      "emailInvalid": "Check your email address, for example name@domain.com.",
+      "passwordRequired": "Enter your password.",
+      "passwordTooShort": "Use at least 8 characters for your password.",
+      "passwordTooLong": "This password is too long. Use at most 72 characters.",
+      "nameRequired": "Enter your full name.",
+      "nameTooLong": "This name is too long. Use at most 120 characters.",
+      "invalidCredentials": "The email or password is not correct. Check them and try again.",
+      "emailTaken": "This email already has an account. Log in with it instead.",
+      "rateLimited": "Too many attempts. Wait a few minutes, then try again.",
+      "weakPassword": "This password is too easy to guess. Choose another one.",
+      "emailRejected": "This email address cannot be used. Use another one.",
+      "confirmEmail": "Your email is not confirmed yet. Choose Email code above, enter your email, then type the 6-digit code we send.",
+      "unavailable": "We could not process this right now. Try again in a moment.",
+      "codeInvalid": "The code is wrong or has expired. Check your email or send a new code."
+    },
+    "signup": {
+      "submit": "Create account",
+      "pending": "Creating your account…",
+      "codeTitle": "Enter the code from the email",
+      "codeSentTo": "We sent a 6-digit code to <strong>{email}</strong>. Enter it to activate your account.",
+      "verify": "Activate account",
+      "verifying": "Activating…",
+      "switchPrompt": "Already have an account?",
+      "switchLink": "Log in"
+    }
+  },
+  "AuthLogin": {
+    "submitCode": "Send code",
+    "pendingCode": "Sending the code…",
+    "verify": "Log in",
+    "verifying": "Logging in…",
+    "codeTitle": "Enter the code from the email",
+    "codeSentTo": "If <strong>{email}</strong> has a HomeKlin account, we sent a 6-digit code to that email.",
+    "forgotPassword": "Forgot your password? Use an email code",
+    "modeLabel": "How to log in",
+    "modes": {
+      "code": {
+        "title": "Email code",
+        "hint": "No password"
+      },
+      "password": {
+        "title": "Password",
+        "hint": "Email + password"
+      }
+    },
+    "signupPrompt": "No account yet?",
+    "signupLink": "Sign up"
+  },
+  "CodeEntry": {
+    "codeLabel": "6-digit code",
+    "codeHint": "No email yet? Check your spam folder too.",
+    "resend": "Send the code again",
+    "resendIn": "Send the code again in {seconds} seconds",
+    "changeEmail": "Change email",
+    "resent": "A new code is on its way. Use the newest code."
+  },
+  "AccountChip": {
+    "signIn": "Log in",
+    "account": "{name}, your account",
+    "accountNoName": "Your account",
+    "dashboard": "{name}, your dashboard",
+    "dashboardNoName": "Your dashboard"
+  },
+  "AccountSummary": {
+    "signedInAs": "Signed in as",
+    "noName": "HomeKlin account"
+  },
+  "SignOut": {
+    "submit": "Log out",
+    "pending": "Logging out…"
+  },
+  "GateFallback": {
+    "loading": "Loading…"
+  },
+  "AdminOrderPage": {
+    "title": "Order details",
+    "back": "Back to live monitoring",
+    "subtitle": "Order {code}, {day}, {window}",
+    "openChat": "Open customer chat",
+    "asideLabel": "Customer, cleaner, payment, status",
+    "notFoundTitle": "Order not found",
+    "notFoundBody": "This order number does not exist or is not paid yet. Choose a job from live monitoring.",
+    "errorTitle": "The order could not be loaded.",
+    "errorBody": "Reload this page in a moment.",
+    "state": {
+      "unassigned": "No cleaner yet",
+      "assigned": "Not checked in",
+      "active": "In progress",
+      "weak": "Weak signal",
+      "disconnected": "Disconnected",
+      "inProgress": "Being cleaned",
+      "completed": "Finished"
+    },
+    "video": {
+      "title": "Live stream",
+      "activeNote": "Live stream on, checked in at {time}.",
+      "activeNoteNoTime": "Live stream on.",
+      "weakNote": "Weak stream signal, reported at {time}.",
+      "disconnectedNote": "The stream dropped at {time}. The cleaner has not reconnected yet.",
+      "waitingNote": "The stream starts once the cleaner checks in at the address.",
+      "unassignedNote": "The agency has not assigned a cleaner yet, so there is no stream.",
+      "noStreamFrame": "No stream yet",
+      "noStreamNote": "The cleaner checked in at {time} but has not started the stream.",
+      "endedFrame": "Stream ended",
+      "completedNote": "The job finished at {time}.",
+      "playRecording": "Play recording",
+      "recordingExpired": "The recording was deleted after 7 days.",
+      "recordingNone": "This job has no recording.",
+      "retention": "Recordings are kept for 7 days after the job, then deleted automatically.",
+      "callCleaner": "Call the cleaner"
+    },
+    "details": {
+      "title": "Order details",
+      "service": "Service",
+      "schedule": "Schedule",
+      "scheduleValue": "{day}, {window}",
+      "duration": "Estimated duration",
+      "area": "Area",
+      "address": "Address",
+      "note": "Customer note",
+      "noNote": "No note."
+    },
+    "customer": {
+      "title": "Customer",
+      "fallback": "Customer",
+      "noPhone": "No phone number on record",
+      "call": "Call"
+    },
+    "cleaner": {
+      "title": "Cleaner and agency",
+      "role": "Cleaner at {agency}",
+      "none": "The agency has not assigned a cleaner yet.",
+      "agency": "Agency",
+      "area": "Service area",
+      "call": "Call",
+      "noPhone": "The agency has not added this cleaner's mobile number yet."
+    },
+    "payment": {
+      "title": "Payment",
+      "paid": "Paid",
+      "price": "Customer price",
+      "agencyFee": "Agency fee",
+      "agencyFeePercent": "Agency fee ({percent}%)",
+      "income": "HomeKlin income",
+      "estimate": "estimate",
+      "estimateNote": "The final fee is recorded when the cleaner checks out.",
+      "method": "Paid with {method}",
+      "status": {
+        "pending_payment": "Waiting for payment",
+        "failed": "Payment failed",
+        "cancelled": "Cancelled",
+        "paid": "Paid"
+      },
+      "methods": {
+        "gopay": "GoPay",
+        "shopeepay": "ShopeePay",
+        "qris": "QRIS",
+        "bank_transfer": "bank transfer",
+        "credit_card": "credit or debit card",
+        "cstore": "a retail store",
+        "other": "another method"
+      }
+    },
+    "timeline": {
+      "title": "Job status",
+      "steps": {
+        "assigned": "Assigned",
+        "checkedIn": "Checked in at the address",
+        "weak": "Weak signal",
+        "disconnected": "Stream dropped",
+        "completed": "Finished",
+        "created": "Booked",
+        "paid": "Paid"
+      },
+      "states": {
+        "done": "done",
+        "problem": "having trouble",
+        "pending": "not yet"
+      },
+      "notYet": "Not yet",
+      "dated": "{date}, {time}"
+    }
+  },
+  "AdminFaqForm": {
+    "fields": {
+      "questionId": "Question (Indonesian)",
+      "questionIdPlaceholder": "Tulis pertanyaan",
+      "questionEn": "Question (English)",
+      "questionEnPlaceholder": "Write the question",
+      "answerId": "Answer (Indonesian)",
+      "answerIdPlaceholder": "Tulis jawaban",
+      "answerEn": "Answer (English)",
+      "answerEnPlaceholder": "Write the answer",
+      "keywords": "Keywords (separate with commas)",
+      "keywordsHint": "Other words customers search for, in either language.",
+      "keywordsPlaceholder": "For example: book, schedule, payment",
+      "sortOrder": "Order",
+      "sortOrderHint": "Lower numbers show first.",
+      "published": "Show on the help page",
+      "publishedHint": "Unticked, the question is a draft and customers do not see it."
+    },
+    "submitCreate": "Save question",
+    "submitEdit": "Save changes",
+    "pending": "Saving…",
+    "cancel": "Cancel",
+    "errorSummary": "{count, plural, one {Check the marked field.} other {Check the # marked fields.}}",
+    "errors": {
+      "questionRequired": "Enter the question.",
+      "questionTooShort": "A question needs at least 5 characters.",
+      "questionTooLong": "A question can have at most 200 characters.",
+      "answerRequired": "Enter the answer.",
+      "answerTooShort": "An answer needs at least 5 characters.",
+      "answerTooLong": "An answer can have at most 2,000 characters.",
+      "keywordsTooLong": "Keywords can have at most 300 characters.",
+      "sortOrderInvalid": "Write the order as a whole number from 0 to 9999."
+    },
+    "formErrors": {
+      "forbidden": "Only admins can change the FAQ. Sign in with an admin account and try again.",
+      "notFound": "This question no longer exists. Reload the list and try again.",
+      "unavailable": "The change could not be saved yet. Try again in a moment."
+    }
+  },
+  "BookingSteps": {
+    "label": "Booking steps",
+    "steps": {
+      "service": "Service",
+      "details": "Details",
+      "payment": "Payment"
+    },
+    "doneSuffix": ", done",
+    "progress": "Step {step} of 3",
+    "allDone": "All steps done"
+  },
+  "BookingHeader": {
+    "back": "Back",
+    "toOrders": "To your orders"
+  },
+  "ServiceStep": {
+    "areaTitle": "Your area",
+    "areaLead": "Free times depend on where your home is.",
+    "windowsTitle": "Free times in {area}",
+    "windowsLead": "Time needed: {duration}. Your cleaner arrives within the time you choose.",
+    "windowsLeadNoService": "Choose a service above to see the times that suit it.",
+    "dayLabel": "Date",
+    "dayFull": "{day} (full)",
+    "windowsError": "The free times could not be loaded right now. Reload the page to try again.",
+    "windowsEmpty": "Every time in {area} for the next {days, plural, one {# day} other {# days}} is taken. Try again later, or choose another area.",
+    "chipsLegend": "Arrival time, {day}",
+    "timeNote": "Times are in Jakarta time (WIB). Full times cannot be chosen.",
+    "summaryTitle": "Summary",
+    "summaryService": "Service",
+    "summaryNoService": "Not chosen yet",
+    "summaryArea": "Area",
+    "summarySchedule": "Time",
+    "summaryWindow": "{start}-{end} WIB",
+    "summaryNoWindow": "Not chosen yet",
+    "total": "Total",
+    "totalNote": "Full price, no extra fees.",
+    "submit": "Book now",
+    "chooseServiceFirst": "Choose a service first to carry on.",
+    "nextNote": "To book, log in or create an account first. You add your address and phone number in the next step.",
+    "asideLabel": "Order summary",
+    "servicesLegend": "Choose one service",
+    "serviceMissing": "Choose one of the services to carry on.",
+    "nextNoteSignedIn": "You add your address and phone number in the next step.",
+    "barNoService": "No service yet",
+    "barNoTime": "No time chosen yet",
+    "barWindow": "{start}-{end} WIB"
+  },
+  "PaymentMethod": {
+    "qris": "QRIS",
+    "bankTransfer": "Virtual account",
+    "card": "Credit or debit card",
+    "ewallet": "E-wallet",
+    "store": "Retail store",
+    "other": "Another method"
+  },
+  "OrderHero": {
+    "region": "HomeKlin cleaner",
+    "eyebrow": "Your HomeKlin cleaner",
+    "role": "HomeKlin cleaner",
+    "photoAlt": "Photo of {name}",
+    "unassignedName": "We are assigning your cleaner",
+    "headlineAwaiting": "Waiting to be confirmed as done",
+    "headlineMissed": "This order did not take place",
+    "missedName": "No cleaner",
+    "missedBody": "The booked time has passed. Contact support if you need a new time.",
+    "unassignedBody": "Their name and photo appear here once assigned.",
+    "checkedInFact": "Checked in at your address at {time} WIB",
+    "liveFact": "You can watch it live from this page",
+    "livePill": "In progress",
+    "headlineUnassigned": "Your order is paid",
+    "headlineAssigned": "Your HomeKlin cleaner comes at the booked time",
+    "headlineCheckedIn": "Your cleaner checked in at {time} WIB",
+    "headlineDone": "The job finished at {time} WIB",
+    "orderLine": "Order {code}, {service}, {arrival}",
+    "privacy": "Only you and the HomeKlin monitoring team can watch.",
+    "watch": "Watch live"
+  },
+  "OrderTimeline": {
+    "title": "Job status",
+    "listLabel": "Job progress",
+    "when": "{day}, {time} WIB",
+    "estimate": "Expected at {time} WIB. The recording link is sent to your email.",
+    "state": {
+      "done": "Done:",
+      "current": "Now:",
+      "upcoming": "Next:"
+    },
+    "steps": {
+      "awaiting": "Awaiting completion",
+      "ordered": {
+        "done": "Ordered",
+        "current": "Ordered",
+        "upcoming": "Ordered"
+      },
+      "paid": {
+        "done": "Paid",
+        "current": "Awaiting payment",
+        "upcoming": "Paid"
+      },
+      "assigned": {
+        "done": "Cleaner assigned",
+        "current": "Assigning a cleaner",
+        "upcoming": "Cleaner assigned"
+      },
+      "checkedIn": {
+        "done": "Checked in at your address at {time} WIB",
+        "current": "Checking in at your address",
+        "upcoming": "Cleaner checks in at your address"
+      },
+      "inProgress": {
+        "done": "Worked on",
+        "current": "In progress",
+        "upcoming": "In progress"
+      },
+      "completed": {
+        "done": "Finished at {time} WIB",
+        "current": "Finished",
+        "upcoming": "Finished"
+      }
+    }
+  },
+  "PaymentStep": {
+    "title": "Payment",
+    "lead": "Choose how to pay. You pay exactly the price of the service.",
+    "closedLead": {
+      "pending_payment": "Pay for this order to keep its time.",
+      "paid": "This order is paid.",
+      "failed": "The payment did not go through, so this time is no longer held for you.",
+      "cancelled": "This order was cancelled, so this time is no longer held for you."
+    },
+    "closedBody": "This order can no longer be paid. Choose a new time to book.",
+    "bookAgain": "Book again",
+    "sandboxBodyNoCard": "Finish it with the Midtrans simulator.",
+    "sandboxBody": "Finish it with the Midtrans simulator or a test card.",
+    "orderLabel": "Your order",
+    "orderTitle": "Your order",
+    "fields": {
+      "code": "Order number",
+      "service": "Service",
+      "window": "Arrival time",
+      "area": "Area",
+      "address": "Address"
+    },
+    "total": "Total",
+    "seeOrder": "See the order details",
+    "emailNoteTitle": "After payment, we send you an email.",
+    "emailNoteBody": "It has your order details and a link to your order page. Your cleaner’s profile follows once assigned."
+  },
+  "PaymentChooser": {
+    "methodsTitle": "Payment method",
+    "methods": {
+      "qris": {
+        "title": "QRIS",
+        "body": "Scan the QR code from any bank or e-wallet app."
+      },
+      "bank": {
+        "title": "Virtual account",
+        "body": "Transfer to a virtual account number from your bank."
+      },
+      "card": {
+        "title": "Credit or debit card",
+        "body": "Visa and Mastercard."
+      }
+    },
+    "bankLegend": "Bank",
+    "banks": {
+      "bca": "BCA",
+      "mandiri": "Mandiri",
+      "bni": "BNI",
+      "bri": "BRI"
+    },
+    "card": {
+      "number": "Card number",
+      "expiry": "Expires (MM/YY)",
+      "cvv": "CVV",
+      "secure": "The card number goes straight to Midtrans and never reaches HomeKlin.",
+      "test": "Test card: 4811 1111 1111 1114, any future month and year, CVV 123. 3-D Secure password: 112233."
+    },
+    "pending": "Processing the payment",
+    "errors": {
+      "offline": "There is no internet connection, so the payment has not started. Try again once you are connected.",
+      "cardFields": "Fill in the card number, expiry date and CVV correctly.",
+      "cardInvalid": "The card was not accepted. Check the number, expiry date and CVV.",
+      "cardUnavailable": "Paying by card is not available right now. Choose another way or try again later.",
+      "cardDeclined": "The bank declined the card. This order can no longer be paid; choose a new time to book.",
+      "cardNotVerified": "The card could not be verified. Choose Change payment method to try again."
+    },
+    "waiting": {
+      "title": "Waiting for your payment",
+      "auto": "This page changes by itself once we receive the payment.",
+      "change": "Change payment method",
+      "changing": "Working",
+      "expires": "Pay before {time} WIB",
+      "amount": "Amount to pay",
+      "copy": "Copy",
+      "copied": "Copied",
+      "qris": {
+        "title": "Scan the QR code to pay",
+        "body": "Open any bank or e-wallet app, choose scan QR, and point it at this code.",
+        "alt": "QRIS code to pay for this order"
+      },
+      "va": {
+        "title": "Transfer to a {bank} virtual account",
+        "body": "In the {bank} app or at an ATM, choose transfer to a virtual account and enter this number. The amount fills in by itself.",
+        "number": "Virtual account number"
+      },
+      "mandiri": {
+        "title": "Pay through Mandiri",
+        "body": "In Livin’ by Mandiri or at a Mandiri ATM, choose Pay, then Multipayment. Enter this company code and payment code.",
+        "biller": "Company code",
+        "key": "Payment code"
+      },
+      "card": {
+        "title": "Your card payment is being processed",
+        "body": "We are waiting to hear from the bank. If the 3-D Secure check closed before it finished, choose Change payment method to try again."
+      },
+      "sandbox": {
+        "title": "Midtrans test mode",
+        "body": "No money moves. To complete this payment, open the Midtrans simulator and enter the number or code above.",
+        "link": "Open the Midtrans simulator"
+      }
+    },
+    "threeDs": {
+      "title": "Card check by your bank",
+      "close": "Close"
+    }
+  },
+  "PaymentConfirmed": {
+    "title": "Payment successful",
+    "body": "Order {code} is paid. The order details are on their way to your email, and your HomeKlin cleaner’s name and photo follow once assigned.",
+    "spam": "Nothing yet? Check your spam folder, or <link>contact support</link>.",
+    "nextTitle": "What happens next",
+    "next": {
+      "email": {
+        "title": "Open the email from HomeKlin",
+        "body": "It has your order details, your cleaner’s profile and a link to your order page."
+      },
+      "dayOf": {
+        "title": "Open that page on the day",
+        "body": "There you see the status and watch the live stream once your cleaner checks in."
+      },
+      "recording": {
+        "title": "The recording comes in a separate email",
+        "body": "After the job, the recording link arrives at the same email. It is kept for 7 days."
+      }
+    },
+    "summaryTitle": "Order summary",
+    "method": "Payment",
+    "totalPaid": "Total paid",
+    "seeOrder": "See the order",
+    "privacyTitle": "Only you and the HomeKlin monitoring team can watch.",
+    "privacyBody": "The live stream and the recording open from your order page."
+  },
+  "ResendEmail": {
+    "submit": "Send the email again",
+    "pending": "Sending…",
+    "sent": "We sent the email again.",
+    "errors": {
+      "notCustomer": "Your session has ended. Log in again to ask for the email.",
+      "notFound": "This order was not found in your account.",
+      "tooSoon": "The email was just sent. Try again in 5 minutes.",
+      "unavailable": "The email could not be sent yet. Please try again in a moment.",
+      "notResendable": "The email can only be sent again for an order that is waiting for payment or has been paid."
+    }
+  },
+  "OrderEmails": {
+    "title": "Order emails",
+    "body": "The link in the order emails signs you straight in to this account. If an email reached someone else, cancel its links. The next email carries a new link.",
+    "revoke": {
+      "submit": "Cancel email links",
+      "pending": "Cancelling…",
+      "done": "The links in earlier emails no longer open.",
+      "errors": {
+        "notCustomer": "Your session has ended. Log in again to cancel the links.",
+        "notFound": "This order was not found in your account.",
+        "unavailable": "The links could not be cancelled yet. Please try again in a moment."
+      }
+    }
+  },
+  "OrdersOverview": {
+    "title": "Your orders",
+    "lead": "Here you see your orders in progress and coming up. Finished orders are in your order history.",
+    "leadNamed": "Hello, {name}. Here you see your orders in progress and coming up. Finished orders are in your order history.",
+    "bookAgain": "Book another service",
+    "ongoingTitle": "In progress",
+    "livePill": "In progress",
+    "orderLine": "Order {code}, {arrival}",
+    "photoAlt": "Photo of {name}",
+    "cleanerRole": "HomeKlin cleaner",
+    "cleanerCheckedIn": "HomeKlin cleaner, checked in at {time} WIB",
+    "recordingLater": "The recording is available once the job is done.",
+    "watch": "Watch live",
+    "seeOrder": "See the order",
+    "upcomingTitle": "Upcoming",
+    "ongoingEmptyTitle": "No ongoing orders",
+    "ongoingEmptyBody": "Orders waiting for payment, waiting for their time or being done appear here. Finished orders are in your order history.",
+    "emptyTitle": "No orders yet",
+    "emptyBody": "Your orders appear here with their status, from paid to done. While your cleaner works, you can watch the live stream from this page.",
+    "asideLabel": "Account and help",
+    "accountTitle": "Your account",
+    "accountBody": "You log in with the email you gave when you ordered. Order and recording links are sent to this email.",
+    "recordingTitle": "About recordings",
+    "recordingFacts": {
+      "replay": "You can replay it once the order is done.",
+      "kept": "Kept for 7 days, then deleted automatically.",
+      "private": "Only you and the HomeKlin team can see it."
+    },
+    "seeRecordings": "See all recordings",
+    "historyLinkTitle": "Order history",
+    "historyLinkBody": "{count, plural, one {# order} other {# orders}} done or not taken place, with their recordings"
+  },
+  "OrdersHistory": {
+    "title": "Order history",
+    "lead": "Every order that is done or did not go ahead, newest first. Open an order to see its details or replay its recording.",
+    "ongoingNote": "{count, plural, one {# order is} other {# orders are}} still ongoing.",
+    "ongoingLink": "See them on Home",
+    "summaryLabel": "History summary",
+    "stats": {
+      "done": "Jobs done",
+      "recordings": "Recordings to watch",
+      "paid": "Total paid"
+    },
+    "filterLabel": "Filter the history",
+    "filters": {
+      "all": "All",
+      "done": "Done",
+      "notDone": "Did not take place"
+    },
+    "rowLine": "{code} · {start}-{end} WIB",
+    "emptyTitle": "No order history yet",
+    "emptyBody": "Orders that are done, cancelled or whose payment failed appear here, with their recordings.",
+    "filterEmptyTitle": "No orders here",
+    "filterEmptyBody": "There are no orders with this status yet. Choose All to see the whole history.",
+    "monthSelect": "Choose a month",
+    "monthOption": "{month} ({count})",
+    "olderMonth": "Previous month",
+    "newerMonth": "Next month"
+  },
+  "SupportGuestForm": {
+    "offline": "There is no internet connection, so the message was not sent. What you typed is still here; try again once you are connected.",
+    "name": "Your name",
+    "email": "Email (optional)",
+    "emailHint": "Add it if you would like to hear back by email too.",
+    "question": "Your question",
+    "tooShort": "Write your question, at least 5 characters.",
+    "submit": "Chat with admin",
+    "pending": "Opening the chat…"
+  },
+  "Replay": {
+    "title": "Job recording",
+    "backToCode": "Order {code}",
+    "lead": "{service}, {day}, {start} to {end} WIB",
+    "asideLabel": "Your recordings and help",
+    "listTitle": "Your recordings",
+    "listNote": "Recordings older than 7 days are deleted automatically and cannot be restored.",
+    "rowLine": "{code}, {day}, {detail}",
+    "rowSelected": "playing here",
+    "rowDeleted": "deleted",
+    "rowDaysLeft": "{days, plural, one {# day} other {# days}} left",
+    "rowSoon": "less than a day left",
+    "emptyTitle": "No recordings yet",
+    "emptyBody": "Recordings appear here once your HomeKlin cleaner checks out of a streamed job, and are kept for 7 days.",
+    "toOrders": "To your orders",
+    "errorTitle": "The recordings cannot be shown yet",
+    "errorBody": "Something went wrong while reading your orders. Reload the page to try again.",
+    "retry": "Reload",
+    "open": "Open the recording page"
+  },
+  "TimeChip": {
+    "label": "{start} to {end} WIB",
+    "fullLabel": "{start} to {end} WIB, full",
+    "range": "{start}-{end}",
+    "full": "full"
+  },
+  "BookingTrust": {
+    "line": "Your HomeKlin cleaner checks in at your address, and only you and the HomeKlin monitoring team can watch the stream."
+  },
+  "BookingBar": {
+    "label": "Your choice"
+  }
+}

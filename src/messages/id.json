@@ -1,0 +1,2699 @@
+{
+  "Metadata": {
+    "description": "Jasa kebersihan rumah yang bisa Anda tonton langsung."
+  },
+  "LanguageSwitch": {
+    "label": "Bahasa",
+    "id": "Bahasa Indonesia",
+    "en": "English"
+  },
+  "SkipLink": {
+    "label": "Langsung ke konten utama"
+  },
+  "ErrorPage": {
+    "title": "Halaman belum bisa ditampilkan",
+    "body": "Periksa koneksi internet Anda, lalu coba lagi. Yang belum terkirim perlu dikirim ulang.",
+    "retry": "Coba lagi",
+    "home": "Ke halaman utama"
+  },
+  "Pagination": {
+    "label": "Halaman daftar",
+    "previous": "Sebelumnya",
+    "next": "Berikutnya",
+    "page": "Halaman {page, number} dari {pages, number}"
+  },
+  "Offline": {
+    "stay": "Tidak ada koneksi internet. Anda tetap di halaman ini; coba lagi setelah tersambung."
+  },
+  "NotFound": {
+    "title": "Halaman tidak ditemukan",
+    "body": "Alamat ini tidak ada di HomeKlin. Periksa kembali tautannya, atau mulai lagi dari halaman utama.",
+    "home": "Ke halaman utama"
+  },
+  "AppNavigation": {
+    "customer": {
+      "label": "Navigasi utama",
+      "home": "Beranda",
+      "services": "Layanan",
+      "orders": "Pesanan",
+      "support": "Bantuan",
+      "account": "Akun"
+    },
+    "cleaner": {
+      "label": "Navigasi petugas",
+      "home": "Beranda",
+      "jobs": "Pekerjaan",
+      "account": "Akun"
+    }
+  },
+  "AppShell": {
+    "homeLink": "HomeKlin, ke beranda",
+    "cleanerRole": "Petugas"
+  },
+  "BackOfficeNavigation": {
+    "agency": {
+      "label": "Navigasi agensi",
+      "summary": "Ringkasan",
+      "incoming": "Pekerjaan masuk",
+      "past": "Pesanan selesai",
+      "cleaners": "Petugas",
+      "videos": "Video petugas",
+      "services": "Layanan"
+    },
+    "admin": {
+      "label": "Navigasi admin",
+      "monitor": "Pemantauan langsung",
+      "services": "Layanan dan harga",
+      "tickets": "Obrolan bantuan",
+      "faq": "Pertanyaan umum",
+      "recordings": "Rekaman",
+      "risk": "Risiko pembayaran"
+    },
+    "owner": {
+      "label": "Navigasi pemilik",
+      "numbers": "Ringkasan",
+      "agencies": "Mitra agensi",
+      "admins": "Akun admin"
+    }
+  },
+  "BackOfficeShell": {
+    "menu": "Menu",
+    "agencyRole": "Agensi",
+    "adminRole": "Admin",
+    "adminDashboard": "Admin Dashboard",
+    "adminOperations": "Operasional HomeKlin",
+    "adminHome": "HomeKlin, ke Pemantauan langsung",
+    "agencyDashboard": "Dasbor mitra agensi",
+    "agencyFallback": "Agensi mitra HomeKlin",
+    "agencyHome": "HomeKlin, ke Ringkasan",
+    "ownerRole": "Pemilik",
+    "ownerDashboard": "Dasbor pemilik",
+    "ownerTitle": "Pemilik HomeKlin",
+    "ownerHome": "HomeKlin, ke Ringkasan"
+  },
+  "AdminOrderSearch": {
+    "label": "Cari nomor pesanan",
+    "placeholder": "HK-1170",
+    "submit": "Cari",
+    "pending": "Mencari…",
+    "errors": {
+      "empty": "Ketik nomor pesanan, misalnya HK-1170.",
+      "invalid": "Itu bukan nomor pesanan. Tulis seperti HK-1170 atau 1170.",
+      "forbidden": "Hanya admin yang dapat mencari pesanan."
+    }
+  },
+  "MarketingHeader": {
+    "nav": "Navigasi situs",
+    "cta": "Pesan sekarang",
+    "promise": "Bayar di muka. Harga tampil penuh, tanpa biaya tersembunyi.",
+    "help": "Bantuan",
+    "links": {
+      "services": "Layanan",
+      "howItWorks": "Cara kerja",
+      "safety": "Keamanan",
+      "questions": "Pertanyaan"
+    }
+  },
+  "Hero": {
+    "title": "Rumah bersih yang bisa Anda <accent>tonton langsung</accent>",
+    "lead": "Pilih layanan dan jam di area Anda, bayar di muka, lalu tonton Petugas HomeKlin bekerja dari ponsel Anda.",
+    "cta": "Pesan sekarang",
+    "prices": "Lihat harga",
+    "haveAccount": "Sudah punya akun?",
+    "photoAlt": "Petugas kebersihan mengelap meja dapur"
+  },
+  "HeroJobCard": {
+    "label": "Contoh pesanan berjalan",
+    "sample": "Contoh"
+  },
+  "JobStatus": {
+    "live": "Sedang berlangsung",
+    "checkedIn": "Petugas sudah check-in pukul {time}",
+    "cleanerRole": "Petugas HomeKlin"
+  },
+  "TrustRow": {
+    "title": "Di setiap pesanan",
+    "facts": {
+      "stream": "Siaran hanya untuk Anda dan tim pemantau HomeKlin",
+      "checkIn": "Petugas check-in di alamat Anda sebelum bekerja",
+      "recordings": "Rekaman disimpan 7 hari, lalu dihapus",
+      "consent": "Kami meminta persetujuan Anda untuk menyiarkan pekerjaan"
+    }
+  },
+  "ServicesGrid": {
+    "eyebrow": "Daftar harga",
+    "title": "Layanan Kebersihan <accent>HomeKlin</accent>",
+    "note": "Harga ditampilkan penuh. Tidak ada biaya tambahan saat Anda membayar.",
+    "all": "Lihat semua layanan"
+  },
+  "Service": {
+    "durationHours": "± {hours, plural, other {# jam}}",
+    "durationMinutes": "± {minutes, plural, other {# menit}}",
+    "durationHoursMinutes": "± {hours, plural, other {# jam}} {minutes, plural, other {# menit}}"
+  },
+  "ServicePhotos": {
+    "regular": "Petugas kebersihan mengepel lantai ruang tamu yang terang",
+    "deep": "Petugas kebersihan mengelap mesin kopi di meja dapur",
+    "sofa-carpet": "Petugas kebersihan bersarung tangan menyedot debu dudukan sofa",
+    "kitchen-bathroom": "Petugas kebersihan memakai sarung tangan karet di dekat wastafel dapur"
+  },
+  "Safety": {
+    "title": "Rumah Anda tetap dalam <accent>pantauan Anda</accent>",
+    "body": "Tonton pekerjaan secara langsung dari ponsel Anda. Siaran hanya untuk Anda dan tim pemantau HomeKlin, dan persetujuan Anda ditanyakan saat memesan.",
+    "replayFigure": "7 hari",
+    "replayCaption": "Rekaman dapat Anda putar ulang, lalu dihapus otomatis.",
+    "checkInFigure": "Check-in",
+    "checkInCaption": "Petugas HomeKlin check-in di alamat Anda sebelum mulai bekerja.",
+    "photoAlt": "Petugas kebersihan merapikan bantal sofa"
+  },
+  "HowItWorks": {
+    "title": "Cara kerja, dalam <accent>lima langkah</accent>",
+    "lead": "Dari pemesanan sampai memutar ulang rekaman, semuanya dari ponsel Anda.",
+    "steps": {
+      "book": {
+        "title": "Pesan",
+        "body": "Pilih layanan, area, dan jadwal yang masih kosong."
+      },
+      "pay": {
+        "title": "Bayar",
+        "body": "Bayar di muka. Harga tampil penuh sebelum Anda membayar."
+      },
+      "checkIn": {
+        "title": "Petugas check-in",
+        "body": "Petugas HomeKlin check-in di alamat Anda. Waktu dan lokasinya tercatat."
+      },
+      "watch": {
+        "title": "Tonton langsung",
+        "body": "Saat pekerjaan berjalan, Anda dapat menontonnya dari ponsel."
+      },
+      "replay": {
+        "title": "Putar ulang 7 hari",
+        "body": "Rekaman dapat Anda putar ulang selama 7 hari, lalu dihapus."
+      }
+    }
+  },
+  "FaqTeaser": {
+    "eyebrow": "Pertanyaan umum",
+    "title": "Ada pertanyaan? Ini <accent>jawabannya.</accent>",
+    "all": "Lihat semua pertanyaan",
+    "questions": {
+      "cleaner": {
+        "question": "Siapa yang datang ke rumah saya?",
+        "answer": "Petugas HomeKlin. Setelah petugas ditugaskan, nama dan fotonya tampil di pesanan Anda."
+      },
+      "stream": {
+        "question": "Siapa yang dapat menonton siaran langsungnya?",
+        "answer": "Anda, selama pekerjaan berlangsung, dan tim pemantau HomeKlin. Pelanggan lain tidak dapat menontonnya."
+      },
+      "recordings": {
+        "question": "Berapa lama rekaman disimpan?",
+        "answer": "7 hari setelah pekerjaan selesai. Setelah itu rekaman dihapus dan tidak dapat dibuka lagi."
+      },
+      "payment": {
+        "question": "Kapan saya membayar?",
+        "answer": "Saat memesan. Status pesanan Anda berubah begitu pembayaran berhasil."
+      }
+    }
+  },
+  "CtaShell": {
+    "title": "Pilih jadwal yang masih kosong di area <accent>Anda</accent>",
+    "body": "Anda melihat harga penuh sebelum membayar.",
+    "cta": "Pesan sekarang"
+  },
+  "MarketingFooter": {
+    "tagline": "Jasa kebersihan rumah yang bisa Anda tonton langsung.",
+    "columns": {
+      "app": "Aplikasi",
+      "help": "Bantuan"
+    },
+    "links": {
+      "home": "Beranda",
+      "services": "Layanan",
+      "orders": "Pesanan",
+      "helpCenter": "Pusat bantuan"
+    },
+    "preview": "Situs pratinjau proyek universitas. Pembayaran hanya simulasi, dan pesanan contoh di situs ini bukan data nyata.",
+    "copyright": "© 2026 HomeKlin"
+  },
+  "HomePage": {
+    "metaTitle": "Beranda",
+    "title": "Pesan kebersihan rumah",
+    "services": "Layanan HomeKlin",
+    "seeAll": "Semua layanan",
+    "areaSubmit": "Lihat jadwal",
+    "lead": "Pilih area rumah Anda untuk melihat jam yang masih kosong, atau mulai dari layanan yang Anda butuhkan. Harga sudah penuh, tanpa biaya tambahan.",
+    "areaTitle": "Di mana rumah Anda?"
+  },
+  "ServicesPage": {
+    "title": "Pilih layanan dan jam",
+    "description": "Semua harga sudah penuh, tanpa biaya tambahan. Pilih layanan, lalu jam yang masih kosong di area Anda.",
+    "metaTitle": "Layanan"
+  },
+  "CatalogFilters": {
+    "searchLabel": "Cari layanan",
+    "searchPlaceholder": "Misalnya sofa",
+    "searchSubmit": "Cari",
+    "typeLabel": "Jenis layanan",
+    "types": {
+      "all": "Semua",
+      "whole-home": "Seluruh rumah",
+      "rooms": "Ruangan tertentu",
+      "fabrics": "Sofa, karpet & kasur"
+    },
+    "pending": "Memperbarui daftar…"
+  },
+  "CatalogResults": {
+    "title": "Layanan",
+    "count": "{count, plural, other {# layanan}}",
+    "countForQuery": "{count, plural, other {# layanan}} untuk “{query}”",
+    "clearSearch": "Hapus pencarian",
+    "noMatchTitle": "Tidak ada layanan yang cocok",
+    "noMatchBody": "Coba kata lain atau jenis layanan lain. Pencarian membaca nama dan keterangan layanan dalam bahasa Indonesia dan Inggris.",
+    "showAll": "Lihat semua layanan",
+    "unservedTitle": "Belum ada jadwal kosong di {area}",
+    "unservedBody": "HomeKlin belum melayani area ini, jadi belum ada layanan yang dapat dipesan di sini. Pilih area lain untuk melihat layanan, harga, dan jadwal kosongnya.",
+    "servedAreas": "Area yang sudah dilayani HomeKlin",
+    "errorTitle": "Daftar layanan tidak dapat dimuat",
+    "errorBody": "Ada gangguan saat membaca daftar layanan. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang",
+    "loading": "Memuat layanan…"
+  },
+  "FreeWindows": {
+    "title": "Jadwal kosong di {area}",
+    "nearest": "Paling cepat",
+    "today": "Hari ini, {weekday} {date}",
+    "tomorrow": "Besok, {weekday} {date}",
+    "day": "{weekday}, {date}",
+    "window": "{start}-{end}",
+    "inJakartaTime": "{time} WIB",
+    "showAll": "Lihat semua jadwal kosong",
+    "timeNote": "Waktu dalam WIB (waktu Jakarta). Petugas tiba dalam rentang waktu yang tertulis.",
+    "fullBody": "Semua jadwal di {area} untuk {days, plural, other {# hari}} ke depan sudah terisi. Coba lagi nanti, atau pilih area lain.",
+    "errorBody": "Jadwal kosong tidak dapat dimuat saat ini. Muat ulang halaman untuk mencoba lagi.",
+    "loading": "Memuat jadwal kosong…"
+  },
+  "OrderStage": {
+    "pending_payment": "Menunggu pembayaran",
+    "paid": "Sudah dibayar",
+    "assigned": "Petugas ditugaskan",
+    "inProgress": "Sedang dikerjakan",
+    "completed": "Selesai",
+    "missed": "Tidak terlaksana",
+    "failed": "Pembayaran gagal",
+    "cancelled": "Dibatalkan",
+    "awaitingCheckOut": "Menunggu konfirmasi selesai"
+  },
+  "OrdersPage": {
+    "title": "Pesanan Anda",
+    "listLabel": "Daftar pesanan",
+    "backToList": "Kembali ke riwayat pesanan",
+    "emptyTitle": "Belum ada pesanan",
+    "emptyBody": "Pesanan Anda muncul di sini dengan statusnya, dari dibayar sampai selesai. Saat petugas bekerja, Anda dapat menonton siaran langsung dari halaman ini.",
+    "orderLine": "Pesanan {code}",
+    "orderLineWithTime": "Pesanan {code}, {arrival}",
+    "backToHome": "Kembali ke Beranda"
+  },
+  "SupportPage": {
+    "title": "Bantuan",
+    "description": "Cari jawaban cepat, atau tulis pesan ke admin HomeKlin. Anda tidak perlu masuk akun.",
+    "search": {
+      "formLabel": "Cari di Bantuan",
+      "label": "Cari pertanyaan",
+      "placeholder": "Contoh: bayar, rekaman, jadwal",
+      "submit": "Cari",
+      "clear": "Tampilkan semua pertanyaan"
+    },
+    "faq": {
+      "allTitle": "Pertanyaan umum",
+      "resultsTitle": "{count, plural, other {# jawaban}} untuk “{query}”",
+      "emptyTitle": "Belum ada jawaban untuk pencarian ini",
+      "emptyBody": "Coba kata lain yang lebih umum, atau tanyakan langsung ke admin di bawah.",
+      "noEntriesTitle": "Belum ada pertanyaan umum",
+      "noEntriesBody": "Pertanyaan umum dan jawabannya muncul di sini. Sementara itu, Anda bisa bertanya langsung ke admin di bawah.",
+      "errorTitle": "Pertanyaan umum belum bisa dimuat",
+      "errorBody": "Coba muat ulang halaman. Anda tetap bisa menghubungi admin di bawah.",
+      "retry": "Muat ulang"
+    },
+    "contact": {
+      "title": "Perlu bantuan langsung? Hubungi admin",
+      "body": "Tulis pesan ke admin HomeKlin. Balasannya muncul di chat di halaman ini, dan Anda tidak perlu masuk akun.",
+      "loading": "Memuat…",
+      "signedOutBody": "Masuk dengan akun pelanggan Anda untuk mengirim pertanyaan. Balasan admin muncul di halaman ini.",
+      "signIn": "Masuk untuk bertanya",
+      "staffTitle": "Chat bantuan untuk akun pelanggan",
+      "staffBody": "Anda masuk dengan akun staf. Pertanyaan pelanggan dijawab dari halaman kerja Anda.",
+      "staffLink": "Ke halaman kerja Anda",
+      "adminLink": "Buka kotak tiket",
+      "guestOpenBody": "Anda sudah punya chat dengan admin dari browser ini. Lanjutkan di sana.",
+      "guestContinue": "Lanjutkan chat Anda",
+      "haveAccount": "Sudah pernah memesan?"
+    },
+    "tickets": {
+      "title": "Pertanyaan Anda ke admin",
+      "emptyTitle": "Belum ada pertanyaan ke admin",
+      "emptyBody": "Pertanyaan yang Anda kirim muncul di sini, bersama balasan dari Tim HomeKlin.",
+      "updated": "Diperbarui {time}",
+      "errorTitle": "Daftar pertanyaan Anda belum bisa dimuat",
+      "errorBody": "Coba muat ulang halaman."
+    },
+    "ticket": {
+      "back": "Kembali ke Bantuan",
+      "notFoundTitle": "Percakapan tidak ditemukan",
+      "notFoundBody": "Alamat ini tidak cocok dengan pertanyaan di akun Anda. Pertanyaan Anda ada di halaman Bantuan.",
+      "errorTitle": "Percakapan belum bisa dimuat",
+      "errorBody": "Coba muat ulang halaman.",
+      "retry": "Muat ulang",
+      "signInTitle": "Masuk untuk membaca percakapan ini",
+      "signInBody": "Percakapan bantuan hanya bisa dibaca oleh pelanggan yang mengirimnya.",
+      "staffBody": "Anda masuk dengan akun staf. Tiket pelanggan dibuka dari kotak tiket admin."
+    }
+  },
+  "SupportTicketForm": {
+    "offline": "Tidak ada koneksi internet, jadi pesan belum terkirim. Isian Anda masih ada; coba lagi setelah tersambung.",
+    "question": "Pertanyaan Anda",
+    "questionHint": "Jelaskan singkat apa yang Anda butuhkan, 5 sampai 1.000 karakter.",
+    "tooShort": "Tulis pertanyaan Anda, paling sedikit 5 karakter.",
+    "urgency": {
+      "legend": "Seberapa mendesak?",
+      "normal": "Biasa",
+      "normalHint": "Pertanyaan umum, misalnya tentang pesanan berikutnya.",
+      "urgent": "Mendesak: tentang pekerjaan yang sedang berlangsung",
+      "urgentHint": "Admin menjawab pertanyaan mendesak lebih dulu."
+    },
+    "order": {
+      "label": "Pesanan terkait (opsional)",
+      "none": "Tidak terkait pesanan"
+    },
+    "submit": "Kirim ke admin",
+    "pending": "Mengirim…",
+    "errors": {
+      "notAllowed": "Masuk dengan akun pelanggan untuk mengirim pertanyaan.",
+      "questionInvalid": "Tulis pertanyaan Anda dalam 5 sampai 1.000 karakter.",
+      "messageInvalid": "Pesan berisi 1 sampai 2.000 karakter.",
+      "notFound": "Pesanan atau percakapan itu tidak ditemukan di akun Anda.",
+      "closed": "Percakapan ini sudah ditutup, jadi tidak bisa dibalas lagi.",
+      "unavailable": "Pesan belum terkirim karena ada gangguan. Coba lagi sebentar lagi."
+    }
+  },
+  "SupportChat": {
+    "titleCustomer": "Percakapan dengan Tim HomeKlin",
+    "titleAdmin": "Percakapan dengan pelanggan",
+    "messagesLabel": "Pesan",
+    "you": "Anda",
+    "team": "Tim HomeKlin",
+    "customerFallback": "Pelanggan",
+    "opened": "Dikirim {time}",
+    "order": "Pesanan terkait: {reference}",
+    "status": {
+      "open": "Menunggu jawaban",
+      "answered": "Sudah dijawab",
+      "closed": "Ditutup"
+    },
+    "urgent": "Mendesak",
+    "live": {
+      "connected": "Tersambung",
+      "connectedHint": "Pesan baru muncul otomatis.",
+      "connecting": "Menyambungkan…",
+      "offline": "Terputus. Muat ulang halaman untuk melihat pesan baru.",
+      "reload": "Muat ulang"
+    },
+    "composer": {
+      "offline": "Tidak ada koneksi internet, jadi pesan belum terkirim. Coba lagi setelah tersambung.",
+      "labelCustomer": "Tulis pesan",
+      "labelAdmin": "Tulis balasan",
+      "sendCustomer": "Kirim",
+      "sendAdmin": "Kirim balasan",
+      "pending": "Mengirim…",
+      "empty": "Tulis pesan Anda dulu."
+    },
+    "closedCustomer": "Percakapan ini sudah ditutup. Jika masih ada pertanyaan, kirim pertanyaan baru dari halaman Bantuan.",
+    "closedAdmin": "Tiket ini sudah ditutup. Pelanggan tidak bisa membalas lagi.",
+    "errors": {
+      "notAllowed": "Masuk dengan akun pelanggan untuk mengirim pertanyaan.",
+      "questionInvalid": "Tulis pertanyaan Anda dalam 5 sampai 1.000 karakter.",
+      "messageInvalid": "Pesan berisi 1 sampai 2.000 karakter.",
+      "notFound": "Pesanan atau percakapan itu tidak ditemukan di akun Anda.",
+      "closed": "Percakapan ini sudah ditutup, jadi tidak bisa dibalas lagi.",
+      "unavailable": "Pesan belum terkirim karena ada gangguan. Coba lagi sebentar lagi.",
+      "nameInvalid": "Tulis nama Anda, paling banyak 80 karakter.",
+      "emailInvalid": "Periksa penulisan email Anda, misalnya nama@domain.com.",
+      "tooMany": "Terlalu banyak pesan dalam waktu singkat. Tunggu beberapa menit, lalu coba lagi.",
+      "noAddress": "Kami tidak dapat mengenali sambungan internet Anda, jadi percakapan tanpa akun belum bisa dibuka. Masuk dengan akun Anda, atau coba lagi dari jaringan lain."
+    },
+    "openJob": "Buka pekerjaan",
+    "urgentBanner": "Mendesak, dikirim {time}",
+    "guest": "Tamu, tanpa akun",
+    "guestNoEmail": "Tidak memberi email",
+    "read": "Terbaca",
+    "sent": "Terkirim",
+    "guestPolling": "Diperbarui otomatis setiap 10 detik"
+  },
+  "AreaPicker": {
+    "label": "Area layanan"
+  },
+  "OrderPage": {
+    "title": "Detail pemesanan",
+    "description": "Isi alamat dan kontak Anda. Semua informasi pesanan dikirim ke email Anda."
+  },
+  "Booking": {
+    "formLabel": "Pesan layanan",
+    "serviceTitle": "Layanan",
+    "areaLabel": "Area",
+    "priceLabel": "Harga",
+    "changeService": "Ganti layanan",
+    "windowTitle": "Jadwal kedatangan",
+    "windowValue": "{window} WIB",
+    "noWindow": "Belum ada jadwal yang dipilih",
+    "noWindowHint": "Pilih salah satu jadwal kosong di bawah.",
+    "arrivalNote": "Petugas HomeKlin tiba dalam rentang waktu ini. Waktu dalam WIB (waktu Jakarta).",
+    "windowsLegend": "Jadwal kosong di {area}",
+    "takenTitle": "Jadwal ini sudah tidak kosong",
+    "takenBody": "{day} pukul {time} WIB sudah terisi. Pilih jadwal lain di bawah, atau kembali ke daftar layanan.",
+    "justTakenTitle": "Jadwal ini baru saja terisi",
+    "addressTitle": "Alamat",
+    "addressLabel": "Alamat lengkap",
+    "addressHint": "Jalan, nomor rumah, RT/RW, kelurahan, dan patokan bila perlu. 10 sampai 300 karakter.",
+    "streamTitle": "Siaran langsung",
+    "streamFacts": {
+      "phone": "Selama bekerja, ponsel Petugas HomeKlin menyiarkan pekerjaannya secara langsung.",
+      "viewers": "Hanya Anda dan tim pemantau HomeKlin yang dapat menontonnya.",
+      "recording": "Rekamannya disimpan 7 hari, lalu dihapus."
+    },
+    "consentLabel": "Saya setuju pekerjaan di rumah saya disiarkan langsung dan direkam",
+    "totalLabel": "Total",
+    "totalNote": "Harga penuh, tanpa biaya tambahan. Anda membayar di langkah berikutnya.",
+    "submit": "Lanjut ke pembayaran",
+    "pending": "Membuat pesanan…",
+    "submitHint": "Nyalakan <link>persetujuan siaran</link> untuk melanjutkan.",
+    "errorSummary": "{count, plural, other {Periksa # isian yang ditandai.}}",
+    "errors": {
+      "serviceInvalid": "Layanan ini tidak dapat dipesan. Pilih layanan dari daftar layanan.",
+      "areaInvalid": "Area ini tidak dapat dipesan. Pilih area dari daftar layanan.",
+      "slotInvalid": "Pilih jadwal kedatangan.",
+      "addressTooShort": "Tulis alamat lengkap, paling sedikit 10 karakter.",
+      "addressTooLong": "Alamat terlalu panjang. Persingkat menjadi paling banyak 300 karakter.",
+      "consentRequired": "Nyalakan persetujuan siaran untuk memesan.",
+      "phoneRequired": "Masukkan nomor HP Anda.",
+      "phoneInvalid": "Periksa nomor HP Anda, misalnya 0812 3456 7890.",
+      "emailRequired": "Masukkan email Anda.",
+      "emailInvalid": "Periksa penulisan email Anda, misalnya nama@domain.com.",
+      "codeInvalid": "Kode salah atau sudah tidak berlaku. Periksa email Anda atau kirim kode baru.",
+      "noteTooLong": "Catatan terlalu panjang. Persingkat menjadi paling banyak 300 karakter."
+    },
+    "formErrors": {
+      "notCustomer": "Hanya akun pelanggan yang dapat memesan. Masuk dengan akun pelanggan Anda, lalu coba lagi.",
+      "slotUnavailable": "Pelanggan lain memesan tempat terakhir pada jadwal ini sesaat sebelum Anda. Pilih jadwal lain di bawah. Alamat dan persetujuan Anda tetap tersimpan.",
+      "serviceUnavailable": "Layanan ini sudah tidak ditawarkan. Pilih layanan lain dari daftar layanan.",
+      "tooManyUnpaid": "Anda masih punya 3 pesanan yang belum dibayar. Bayar atau tunggu salah satunya batal (2 jam setelah dibuat) sebelum memesan lagi.",
+      "unavailable": "Pesanan belum dapat dibuat karena ada gangguan. Coba lagi sebentar lagi.",
+      "rateLimited": "Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi."
+    },
+    "dayLabel": "Tanggal"
+  },
+  "Order": {
+    "serviceTitle": "Layanan",
+    "serviceLabel": "Pilih layanan",
+    "servicePlaceholder": "Pilih salah satu layanan",
+    "serviceUnknown": "Layanan dari tautan ini tidak dapat dipesan. Pilih layanan lain di bawah.",
+    "whereTitle": "Area dan jadwal",
+    "areaLabel": "Area layanan",
+    "unservedTitle": "HomeKlin belum melayani {area}",
+    "unservedBody": "Pilih area lain di atas untuk melihat jadwal kosongnya.",
+    "fullTitle": "Semua jadwal di {area} sudah terisi",
+    "fullBody": "Belum ada jadwal kosong untuk {days, plural, other {# hari}} ke depan. Pilih area lain, atau coba lagi nanti.",
+    "slotsErrorTitle": "Jadwal di {area} tidak dapat dimuat",
+    "slotsErrorBody": "Ada gangguan saat membaca jadwal. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang",
+    "contactTitle": "Kontak Anda",
+    "phoneLabel": "Nomor HP",
+    "phoneHint": "Petugas HomeKlin menghubungi nomor ini pada hari kedatangan.",
+    "emailLabel": "Email",
+    "emailHint": "Kami kirim kode ke email ini. Kode itu membuat pesanan Anda; tidak perlu membuat akun atau kata sandi.",
+    "signedInTitle": "Anda memesan sebagai",
+    "signedInNote": "Konfirmasi pesanan dikirim ke email akun ini.",
+    "submitSend": "Kirim kode",
+    "pendingSend": "Mengirim kode…",
+    "sendNote": "Pesanan dibuat setelah Anda memasukkan kode dari email.",
+    "codeTitle": "Masukkan kode dari email",
+    "codeSentTo": "Kami mengirim kode 6 angka ke <strong>{email}</strong>.",
+    "recapTitle": "Ringkasan",
+    "recapWindow": "Jadwal",
+    "staffTitle": "Akun staf tidak dapat memesan",
+    "staffBody": "Anda sedang masuk dengan akun staf HomeKlin. Pesanan dibuat dengan akun pelanggan. Keluar dulu bila ingin memesan sebagai pelanggan.",
+    "staffLink": "Ke halaman kerja Anda",
+    "recapService": "Layanan",
+    "recapDuration": "Durasi",
+    "recapArea": "Area",
+    "recapChange": "Ubah",
+    "recapChangeLabel": "Ubah layanan dan jadwal",
+    "noteLabel": "Catatan untuk Petugas (opsional)",
+    "noteHint": "Misalnya letak kunci atau pintu yang dipakai. Paling banyak 300 karakter.",
+    "emailNoteTitle": "Setelah membayar, cek email Anda.",
+    "emailNoteBody": "Detail pesanan dan profil Petugas HomeKlin dikirim ke email Anda.",
+    "choiceTitle": "Layanan dan jadwal",
+    "recapPrice": "Harga",
+    "recapDay": "Tanggal",
+    "windowsLoading": "Memuat jadwal untuk layanan ini…"
+  },
+  "BookingUnavailable": {
+    "serviceTitle": "Layanan ini tidak dapat dipesan",
+    "serviceBody": "Layanan yang Anda pilih tidak ada atau sedang tidak ditawarkan. Pilih layanan lain dari daftar layanan.",
+    "areaTitle": "Area ini belum dapat dipesan",
+    "areaBody": "HomeKlin belum melayani area ini, atau alamat halaman ini tidak lengkap. Pilih area dan layanan dari daftar layanan.",
+    "fullTitle": "Semua jadwal di {area} sudah terisi",
+    "fullBody": "Belum ada jadwal kosong untuk {days, plural, other {# hari}} ke depan. Coba lagi nanti, atau pilih area lain.",
+    "errorTitle": "Halaman pemesanan tidak dapat dimuat",
+    "errorBody": "Ada gangguan saat membaca layanan dan jadwal. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang",
+    "back": "Kembali ke daftar layanan"
+  },
+  "OrderConfirmation": {
+    "detailsTitle": "Detail pesanan",
+    "detailsLead": {
+      "pending_payment": "Bayar pesanan ini agar jadwalnya tetap untuk Anda.",
+      "paid": "Jadwal ini sudah kami simpan untuk Anda.",
+      "failed": "Pembayaran tidak berhasil, jadi jadwal ini tidak lagi kami simpan.",
+      "cancelled": "Pesanan ini dibatalkan, jadi jadwal ini tidak lagi kami simpan."
+    },
+    "status": {
+      "pending_payment": "Menunggu pembayaran",
+      "paid": "Sudah dibayar",
+      "failed": "Pembayaran gagal",
+      "cancelled": "Dibatalkan"
+    },
+    "fields": {
+      "service": "Layanan",
+      "window": "Jadwal kedatangan",
+      "area": "Area",
+      "address": "Alamat",
+      "total": "Total",
+      "code": "Nomor pesanan",
+      "note": "Catatan Anda",
+      "payment": "Pembayaran"
+    },
+    "windowValue": "{day}, {window} WIB",
+    "serviceFallback": "Layanan HomeKlin",
+    "errorTitle": "Pesanan tidak dapat ditampilkan",
+    "errorBody": "Ada gangguan saat membaca pesanan Anda. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang",
+    "detailsLeadAwaiting": "Waktu pekerjaan sudah lewat dan Petugas belum check-out. Hubungi bantuan bila ada yang perlu dicek.",
+    "detailsLeadMissed": "Jadwal sudah lewat tanpa Petugas check-in, jadi pekerjaan ini tidak terlaksana.",
+    "detailsLeadCompleted": "Pekerjaan ini sudah selesai.",
+    "paidWith": "{method}, {price}",
+    "helpLabel": "Bantuan",
+    "helpTitle": "Ada yang perlu dibantu?",
+    "helpBody": "Tulis pesan ke admin HomeKlin, atau lihat jawaban cepat.",
+    "helpLink": "Hubungi bantuan"
+  },
+  "Recording": {
+    "title": "Rekaman",
+    "availableUntil": "Tersedia sampai {day}, {time} WIB",
+    "left": {
+      "days": "{days, plural, other {# hari}}{hours, plural, =0 {} other { # jam}} lagi",
+      "hours": "{hours, plural, other {# jam}}{minutes, plural, =0 {} other { # menit}} lagi",
+      "minutes": "{minutes, plural, other {# menit}} lagi",
+      "ended": "Masa simpan sudah berakhir"
+    },
+    "privacy": "Hanya Anda dan tim HomeKlin yang dapat memutar rekaman ini. Rekaman dihapus otomatis 7 hari setelah pekerjaan selesai.",
+    "playerLabel": "Rekaman pekerjaan di rumah Anda",
+    "unsupported": "Browser Anda tidak dapat memutar video ini.",
+    "loading": "Memuat rekaman…",
+    "unplayable": "Video tidak dapat diputar saat ini.",
+    "failed": "Video belum dapat dimuat. Periksa koneksi Anda, lalu coba lagi.",
+    "reload": "Muat ulang video",
+    "reloading": "Memuat ulang video…",
+    "expiredTitle": "Rekaman sudah dihapus",
+    "expiredBody": "Demi privasi Anda, rekaman dihapus otomatis 7 hari setelah pekerjaan selesai.",
+    "noneTitle": "Rekaman tidak tersedia",
+    "noneBody": "Pekerjaan ini tidak memiliki rekaman.",
+    "errorBody": "Rekaman belum dapat dimuat. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang halaman",
+    "listAvailable": "Rekaman tersedia sampai {day}, {time} WIB",
+    "listExpired": "Rekaman sudah dihapus",
+    "listNone": "Rekaman tidak tersedia"
+  },
+  "LiveStream": {
+    "title": "Tonton langsung",
+    "liveBadge": "Siaran langsung",
+    "cleanerRole": "Petugas HomeKlin",
+    "startedAt": "Mulai pukul {time} WIB",
+    "statusLabel": "Status siaran:",
+    "status": {
+      "active": "Aktif",
+      "weak": "Sinyal lemah",
+      "disconnected": "Terputus"
+    },
+    "playerLabel": "Siaran langsung pekerjaan di rumah Anda",
+    "unsupported": "Browser Anda tidak dapat memutar video ini.",
+    "loading": "Memuat siaran…",
+    "weakTitle": "Sinyal petugas sedang lemah",
+    "weakBody": "Gambar bisa tersendat sebentar. Siaran tetap berjalan.",
+    "disconnectedTitle": "Siaran terputus, menyambung kembali…",
+    "disconnectedBody": "Gambar muncul lagi begitu sinyal petugas pulih.",
+    "pause": "Jeda",
+    "play": "Putar",
+    "privacy": "Hanya Anda dan tim pemantau HomeKlin yang dapat menonton siaran ini.",
+    "videoProblem": "Video belum dapat dimuat. Periksa koneksi Anda, lalu coba lagi.",
+    "reload": "Muat ulang video",
+    "reloading": "Memuat ulang video…",
+    "waitingTitle": "Petugas belum memulai siaran",
+    "waitingBody": "Siaran tampil di sini begitu petugas memulainya. Halaman ini memeriksanya sendiri, jadi Anda tidak perlu memuat ulang.",
+    "endedTitle": "Siaran sudah berakhir",
+    "endedBody": "Jika petugas sudah check-out, muat ulang halaman untuk memutar rekamannya. Rekaman disimpan 7 hari.",
+    "completedTitle": "Pekerjaan sudah selesai",
+    "completedBody": "Siaran berakhir saat petugas check-out. Rekamannya bisa Anda putar selama 7 hari.",
+    "seeRecording": "Lihat rekaman",
+    "signedOutTitle": "Sesi Anda sudah berakhir",
+    "signedOutBody": "Masuk lagi untuk melanjutkan menonton.",
+    "signIn": "Masuk",
+    "unavailableTitle": "Siaran tidak tersedia",
+    "unavailableBody": "Siaran hanya dapat ditonton oleh pemilik pesanan, selama pekerjaannya berlangsung.",
+    "toOrders": "Lihat pesanan Anda",
+    "errorTitle": "Siaran belum dapat dimuat",
+    "errorBody": "Ada gangguan saat membuka siaran. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang halaman",
+    "backToOrder": "Detail pesanan",
+    "listLine": "Sedang dikerjakan. Buka untuk menonton langsung.",
+    "pageTitle": "Siaran langsung",
+    "backToCode": "Pesanan {code}",
+    "lead": "{service} di {address}",
+    "serviceFallback": "Layanan HomeKlin",
+    "asideLabel": "Petugas dan status pekerjaan",
+    "privacyTitle": "Hanya Anda dan tim pemantau HomeKlin yang dapat menonton siaran ini.",
+    "privacyBody": "Siaran berhenti saat Petugas check-out, lalu rekamannya tersedia 7 hari di halaman Rekaman."
+  },
+  "CleanerStream": {
+    "title": "Siaran langsung",
+    "intro": "Pelanggan dapat menonton pekerjaan ini selama Anda bersiaran. Siaran berhenti sendiri saat check-out.",
+    "start": "Mulai siaran",
+    "starting": "Memulai siaran…",
+    "live": "LIVE",
+    "statusLabel": "Status siaran:",
+    "status": {
+      "active": "Aktif",
+      "weak": "Sinyal lemah",
+      "disconnected": "Terputus"
+    },
+    "runningTitle": "Siaran sedang berjalan",
+    "runningBody": "Pelanggan dapat menonton pekerjaan ini. Biarkan halaman ini terbuka sampai Anda check-out.",
+    "simulateTitle": "Simulasi kondisi sinyal",
+    "simulate": {
+      "weak": "Sinyal lemah",
+      "disconnected": "Terputus",
+      "active": "Sambungkan ulang siaran"
+    },
+    "stop": "Hentikan siaran",
+    "saving": "Menyimpan…",
+    "stopped": "Siaran dihentikan. Anda dapat memulainya lagi.",
+    "errors": {
+      "notAllowed": "Hanya petugas yang dapat bersiaran. Masuk lagi dengan akun petugas Anda.",
+      "notFound": "Pekerjaan ini tidak ditemukan atau tidak lagi ditugaskan kepada Anda. Muat ulang halaman.",
+      "notCheckedIn": "Check-in dulu sebelum memulai siaran.",
+      "completed": "Pekerjaan ini sudah selesai, jadi siaran tidak bisa dimulai. Muat ulang halaman.",
+      "consentMissing": "Pelanggan tidak menyetujui siaran untuk pekerjaan ini, jadi siaran tidak dimulai.",
+      "unavailable": "Belum bisa terhubung. Periksa koneksi Anda, lalu coba lagi.",
+      "streamGone": "Siaran ini sudah berakhir. Ketuk Mulai siaran untuk memulainya lagi."
+    },
+    "watching": "Pelanggan dapat menonton."
+  },
+  "Payment": {
+    "sandboxNote": "Pembayaran simulasi, tidak ada uang sungguhan.",
+    "submit": "Bayar sekarang",
+    "pending": "Membuka pembayaran…",
+    "returnedTitle": "Pembayaran sedang dikonfirmasi",
+    "returnedBody": "Status pesanan ini akan berubah dalam beberapa saat. Muat ulang halaman untuk melihatnya. Belum selesai membayar? Lanjutkan dengan tombol Bayar sekarang.",
+    "errors": {
+      "notCustomer": "Sesi Anda sudah berakhir. Masuk lagi untuk membayar pesanan ini.",
+      "notFound": "Pesanan ini tidak ditemukan di akun Anda.",
+      "notPayable": "Pesanan ini tidak lagi menunggu pembayaran. Muat ulang halaman untuk melihat statusnya.",
+      "paymentUnavailable": "Pembayaran belum dapat dimulai. Coba lagi dalam beberapa saat.",
+      "tooManyAttempts": "Terlalu banyak percobaan untuk pesanan ini. Hubungi bantuan kami untuk membayarnya.",
+      "paymentChecking": "Pembayaran Anda sedang kami periksa demi keamanan. Kami akan mengabari setelah selesai; coba lagi nanti.",
+      "paymentBlocked": "Pembayaran ini tidak dapat kami proses. Hubungi bantuan kami bila Anda merasa ini keliru.",
+      "invalidChoice": "Cara membayar ini tidak tersedia. Pilih cara lain."
+    }
+  },
+  "PreviewData": {
+    "jobService": "Pembersihan Rutin",
+    "cleanerPhotoAlt": "Foto {name}",
+    "jobScheduled": "Hari ini, 09.00"
+  },
+  "CleanerHomePage": {
+    "title": "Beranda",
+    "welcome": "Selamat datang, <accent>{name}</accent>",
+    "summary": "Ringkasan",
+    "hours": "{hours, number} jam",
+    "hoursLabel": "Jam aktif minggu ini",
+    "todayLabel": "Pekerjaan hari ini",
+    "monthLabel": "Selesai bulan ini",
+    "statsErrorTitle": "Ringkasan belum bisa dimuat",
+    "statsErrorBody": "Angka minggu dan bulan ini tidak dapat dimuat saat ini. Pekerjaan Anda tetap ada di halaman Pekerjaan.",
+    "errorTitle": "Beranda belum bisa dimuat",
+    "errorBody": "Data akun Anda tidak dapat dimuat saat ini. Periksa koneksi Anda, lalu coba lagi.",
+    "retry": "Muat ulang",
+    "nextTitle": "Pekerjaan berikutnya",
+    "nowTitle": "Sedang dikerjakan",
+    "openNext": "Buka untuk check-in",
+    "openNow": "Lanjutkan pekerjaan",
+    "noneToday": "Tidak ada pekerjaan lagi hari ini.",
+    "allJobs": "Lihat semua pekerjaan",
+    "serviceFallback": "Layanan HomeKlin"
+  },
+  "CleanerProfile": {
+    "role": "Petugas HomeKlin",
+    "noName": "Petugas HomeKlin",
+    "photoAlt": "Foto {name}",
+    "noDetails": "Nomor telepon dan area kerja Anda diisi oleh agensi Anda."
+  },
+  "CleanerJobsPage": {
+    "title": "Pekerjaan",
+    "description": "Pekerjaan hari ini dan yang akan datang.",
+    "emptyTitle": "Belum ada pekerjaan",
+    "emptyBody": "Pekerjaan yang ditugaskan agensi Anda muncul di sini, lengkap dengan alamat dan jam kerja. Saat tiba di lokasi, buka pekerjaannya lalu check-in.",
+    "sections": {
+      "today": "Hari ini, {date}",
+      "upcoming": "Akan datang",
+      "finished": "Baru selesai"
+    },
+    "todayNone": "Tidak ada pekerjaan lagi hari ini. Pekerjaan berikutnya ada di bawah.",
+    "next": "Berikutnya",
+    "customerLine": "Pelanggan: {name}",
+    "serviceFallback": "Layanan HomeKlin",
+    "customerFallback": "Pelanggan HomeKlin",
+    "errorTitle": "Pekerjaan belum bisa dimuat",
+    "errorBody": "Daftar pekerjaan tidak dapat dimuat saat ini. Periksa koneksi Anda, lalu coba lagi.",
+    "retry": "Muat ulang",
+    "now": "Sekarang"
+  },
+  "CleanerJobPage": {
+    "title": "Pekerjaan",
+    "back": "Pekerjaan",
+    "when": "{day}, {window} WIB",
+    "detailsLabel": "Rincian pekerjaan",
+    "fields": {
+      "address": "Alamat",
+      "customer": "Pelanggan",
+      "note": "Catatan pelanggan",
+      "stream": "Siaran",
+      "order": "Nomor pesanan"
+    },
+    "consentYes": "Pelanggan sudah setuju pekerjaan ini disiarkan.",
+    "consentNo": "Pelanggan tidak menyetujui siaran, jadi pekerjaan ini tidak disiarkan.",
+    "call": "Telepon",
+    "maps": "Buka di Maps",
+    "newTab": "(membuka tab baru)",
+    "serviceFallback": "Layanan HomeKlin",
+    "customerFallback": "Pelanggan HomeKlin",
+    "notFoundTitle": "Pekerjaan tidak ditemukan",
+    "notFoundBody": "Pekerjaan ini tidak ada di daftar Anda. Pekerjaan yang selesai lebih dari sehari lalu juga tidak tampil lagi.",
+    "errorTitle": "Pekerjaan belum bisa dimuat",
+    "errorBody": "Pekerjaan ini tidak dapat dimuat saat ini. Periksa koneksi Anda, lalu coba lagi.",
+    "retry": "Muat ulang"
+  },
+  "CleanerJobActions": {
+    "status": {
+      "early": "Belum dibuka",
+      "open": "Siap check-in",
+      "late": "Waktu check-in lewat",
+      "checkedIn": "Sedang dikerjakan",
+      "completed": "Selesai"
+    },
+    "opensAt": "Check-in dibuka pukul {time} WIB, 15 menit sebelum jam kedatangan.",
+    "lateBody": "Jam kedatangan berakhir pukul {time} WIB, jadi check-in tidak bisa lagi. Hubungi agensi Anda.",
+    "checkIn": "Check-in",
+    "checkInNote": "Lokasi Anda dicatat sekali, saat check-in.",
+    "locating": "Mencari lokasi…",
+    "checkingIn": "Mencatat check-in…",
+    "checkedInAt": "Check-in pukul {time} WIB",
+    "checkOut": "Check-out",
+    "checkOutNote": "Check-out setelah pekerjaan selesai.",
+    "confirmTitle": "Selesaikan pekerjaan ini?",
+    "confirmBody": "Setelah check-out, pekerjaan tercatat selesai dan tidak bisa dibuka lagi.",
+    "confirm": "Ya, check-out",
+    "cancel": "Batal",
+    "checkingOut": "Menyelesaikan…",
+    "completedAt": "Selesai pukul {time} WIB",
+    "doneNote": "Pekerjaan tercatat selesai. Terima kasih.",
+    "recordingMissing": "Pekerjaan tercatat selesai. Rekamannya belum bisa dilampirkan, dan Anda tidak perlu melakukan apa pun.",
+    "location": {
+      "denied": "Akses lokasi ditolak. Izinkan lokasi untuk situs ini di pengaturan browser (ketuk ikon di samping alamat situs), lalu ketuk Check-in lagi.",
+      "unavailable": "Lokasi Anda belum ditemukan. Pastikan GPS atau lokasi ponsel aktif, lalu ketuk Check-in lagi."
+    },
+    "errors": {
+      "notAllowed": "Hanya petugas yang dapat check-in. Masuk lagi dengan akun petugas Anda.",
+      "notFound": "Pekerjaan ini tidak ditemukan atau tidak lagi ditugaskan kepada Anda. Muat ulang halaman.",
+      "tooEarly": "Check-in belum dibuka untuk pekerjaan ini. Coba lagi saat waktunya tiba.",
+      "tooLate": "Jam kedatangan sudah berakhir, jadi check-in tidak bisa lagi. Hubungi agensi Anda.",
+      "alreadyCheckedIn": "Anda sudah check-in untuk pekerjaan ini. Muat ulang halaman.",
+      "notCheckedIn": "Check-in dulu sebelum check-out.",
+      "completed": "Pekerjaan ini sudah selesai. Muat ulang halaman.",
+      "locationInvalid": "Lokasi Anda tidak terbaca dengan benar. Ketuk Check-in lagi.",
+      "cleanerNotFound": "Petugas tidak ditemukan. Muat ulang halaman.",
+      "started": "Pekerjaan ini sudah dimulai. Muat ulang halaman.",
+      "unavailable": "Belum bisa terhubung. Periksa koneksi Anda, lalu coba lagi."
+    },
+    "checkOutLocked": "Check-out tersedia setelah check-in."
+  },
+  "BackOfficeJobs": {
+    "table": {
+      "window": "Jadwal",
+      "service": "Layanan",
+      "agency": "Agensi",
+      "cleaner": "Petugas",
+      "status": "Status"
+    },
+    "windowValue": "{day}, {window} WIB",
+    "timeValue": "{window} WIB",
+    "status": {
+      "unassigned": "Belum ada petugas",
+      "assigned": "Ditugaskan",
+      "inProgress": "Check-in pukul {time}",
+      "completed": "Selesai pukul {time}",
+      "overdue": "Belum check-out"
+    },
+    "noCleaner": "Belum ditugaskan",
+    "serviceFallback": "Layanan tidak aktif"
+  },
+  "CleanerAccountPage": {
+    "title": "Akun saya",
+    "settings": "Pengaturan",
+    "language": "Bahasa",
+    "languageValue": "Bahasa Indonesia",
+    "location": "Izin lokasi",
+    "errorTitle": "Akun belum bisa dimuat",
+    "errorBody": "Data akun Anda tidak dapat dimuat saat ini. Periksa koneksi Anda, lalu coba lagi.",
+    "retry": "Muat ulang"
+  },
+  "CleanerPermission": {
+    "granted": "Diizinkan",
+    "prompt": "Ditanya saat check-in",
+    "denied": "Ditolak",
+    "deniedHint": "Izinkan lokasi untuk situs ini di pengaturan browser sebelum check-in."
+  },
+  "AgencySummaryPage": {
+    "title": "Ringkasan",
+    "description": "Imbalan, pekerjaan, dan pembayaran untuk agensi Anda.",
+    "rangeLabel": "Rentang waktu",
+    "range": "{days, number} hari",
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "errorTitle": "Ringkasan imbalan belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi. Jika tetap gagal, hubungi admin HomeKlin.",
+    "statsLabel": "Angka utama, {days, number} hari terakhir",
+    "stats": {
+      "total": "Imbalan agensi",
+      "totalHint": "dari pekerjaan selesai {days, number} hari terakhir",
+      "jobs": "Pekerjaan selesai",
+      "jobsHint": "pekerjaan dengan imbalan",
+      "average": "Rata-rata imbalan",
+      "averageHint": "imbalan dibagi pekerjaan",
+      "pending": "Menunggu dibayarkan",
+      "pendingHint": "sudah dibayarkan {paid}"
+    },
+    "byCleanerTitle": "Imbalan per petugas",
+    "byCleanerEmpty": "Belum ada imbalan pada rentang ini.",
+    "byServiceTitle": "Imbalan per layanan",
+    "byServiceEmpty": "Belum ada imbalan pada rentang ini.",
+    "shareDescription": "{days, number} hari terakhir, total {total}",
+    "daily": {
+      "title": "Imbalan harian",
+      "description": "{count, number} hari terakhir, {from} sampai {to}",
+      "sentence": "Imbalan {count, number} hari terakhir berjumlah {total}. Tertinggi {high} pada {highDay}.",
+      "noneSentence": "Belum ada imbalan dalam {count, number} hari terakhir.",
+      "showTable": "Lihat angka per hari",
+      "day": "Hari",
+      "fee": "Imbalan",
+      "titleWeekly": "Imbalan mingguan",
+      "descriptionWeekly": "{count, number} hari terakhir per minggu, {from} sampai {to}",
+      "sentenceWeekly": "Imbalan {count, number} hari terakhir berjumlah {total}. Minggu tertinggi {high}, {highDay}.",
+      "showTableWeekly": "Lihat angka per minggu",
+      "week": "Minggu",
+      "weekRange": "{from} sampai {to}"
+    },
+    "payouts": {
+      "title": "Pembayaran dari HomeKlin",
+      "description": "Imbalan dibayarkan ke agensi Anda setiap pekan.",
+      "emptyTitle": "Belum ada pembayaran",
+      "emptyBody": "Setiap pekan HomeKlin mengumpulkan imbalan pekerjaan yang selesai menjadi satu pembayaran. Pembayaran pertama muncul di sini.",
+      "date": "Tanggal",
+      "amount": "Jumlah",
+      "status": "Status",
+      "period": "Pekan {from} sampai {to}, {count, plural, other {# pekerjaan}}",
+      "paid": "Dibayar",
+      "pending": "Menunggu"
+    }
+  },
+  "AgencySchedulePage": {
+    "title": "Jadwal",
+    "description": "Jendela kedatangan agensi Anda per area. Pelanggan hanya ditawari jendela yang masih punya tempat, tanpa nama agensi. Semua waktu dalam WIB.",
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "errorTitle": "Jadwal belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "areaFilter": "Tampilkan area",
+    "allAreas": "Semua area",
+    "weekLabel": "{from} sampai {to}",
+    "weekNav": "Pilih minggu",
+    "previousWeek": "Minggu sebelumnya",
+    "nextWeek": "Minggu berikutnya",
+    "thisWeek": "Minggu ini, {from} sampai {to}",
+    "daySummary": "{windows, plural, other {# jendela}}, {booked, number} dari {capacity, number} tempat terisi",
+    "weekSummary": "{count, plural, =0 {Belum ada jendela} other {# jendela}}",
+    "emptyTitle": "Belum ada jendela minggu ini",
+    "emptyBody": "Tambahkan jendela dengan formulir di samping. Pelanggan langsung melihatnya sebagai waktu kedatangan yang bisa dipilih.",
+    "window": "{start}-{end} WIB",
+    "places": "{booked, number} dari {capacity, number} terisi",
+    "full": "Penuh",
+    "bookedLock": "Tidak bisa dihapus, sudah ada pesanan",
+    "capacity": "Kapasitas",
+    "capacityFor": "Kapasitas {window}, {area}",
+    "save": "Simpan",
+    "saving": "Menyimpan…",
+    "saved": "Kapasitas disimpan.",
+    "remove": "Hapus",
+    "removeFor": "Hapus jendela {window}, {area}",
+    "removeConfirm": "Hapus jendela ini?",
+    "removeYes": "Ya, hapus",
+    "removeNo": "Batal",
+    "removing": "Menghapus…",
+    "removed": "Jendela dihapus.",
+    "form": {
+      "title": "Tambah jendela",
+      "description": "Satu jendela adalah rentang waktu kedatangan di satu area, dengan jumlah petugas yang bisa Anda kirim.",
+      "area": "Area",
+      "areaPlaceholder": "Pilih area",
+      "date": "Tanggal",
+      "start": "Mulai",
+      "end": "Selesai",
+      "timeHint": "Waktu Jakarta (WIB). Paling lama 12 jam, paling jauh 60 hari ke depan.",
+      "capacity": "Kapasitas",
+      "capacityHint": "Jumlah petugas yang bisa Anda kirim, 1 sampai 20.",
+      "submit": "Tambah jendela",
+      "pending": "Menambahkan…",
+      "added": "Jendela ditambahkan: {weekday} {date}, {start}-{end} WIB, {area}.",
+      "areaMissing": "Pilih area dulu."
+    },
+    "back": "Petugas"
+  },
+  "AgencyCleanersPage": {
+    "title": "Petugas dan ketersediaan",
+    "description": "Petugas agensi Anda dan jam yang bisa menerima pekerjaan dari HomeKlin. Pelanggan melihat nama dan foto petugas sebagai Petugas HomeKlin, tanpa nama agensi.",
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "errorTitle": "Daftar petugas belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "listTitle": "Petugas Anda",
+    "count": "{count, plural, other {# petugas}}",
+    "photoAlt": "Foto {name}",
+    "emptyTitle": "Belum ada petugas",
+    "emptyBody": "Tambahkan petugas pertama Anda dengan formulir di bawah. Setelah itu Anda bisa menugaskannya ke pekerjaan.",
+    "form": {
+      "title": "Tambah petugas",
+      "name": "Nama lengkap",
+      "email": "Email",
+      "emailHint": "Petugas masuk di halaman Masuk dengan kode 6 angka yang kami kirim ke email ini. Tidak perlu kata sandi.",
+      "photo": "Foto (opsional)",
+      "photoHint": "JPG, PNG atau WebP, paling besar 2 MB. Pelanggan melihat foto ini bersama nama petugas.",
+      "removePhoto": "Hapus foto",
+      "previewAlt": "Pratinjau foto petugas",
+      "submit": "Tambah petugas",
+      "pending": "Menambahkan…",
+      "added": "{name} ditambahkan. Petugas bisa masuk dengan kode yang dikirim ke {email}.",
+      "choosePhoto": "Pilih foto",
+      "changePhoto": "Ganti foto",
+      "close": "Tutup"
+    },
+    "atWork": "Sedang bertugas",
+    "upcoming": "{count, plural, =0 {Belum ada pekerjaan mendatang} other {# pekerjaan mendatang}}",
+    "table": {
+      "cleaner": "Petugas",
+      "status": "Status",
+      "week": "Pekerjaan pekan ini",
+      "phone": "Nomor HP",
+      "area": "Area",
+      "edit": "Ubah"
+    },
+    "notAtWork": "Tidak sedang bertugas",
+    "availability": {
+      "title": "Jadwal ketersediaan",
+      "thisWeek": "Pekan ini, {from} sampai {to}",
+      "week": "Pekan {from} sampai {to}",
+      "weekNav": "Pilih pekan",
+      "previous": "Pekan sebelumnya",
+      "next": "Pekan berikutnya",
+      "emptyTitle": "Belum ada jendela pekan ini",
+      "emptyBody": "Tambahkan jendela kedatangan di halaman Jadwal. Pelanggan hanya ditawari jam yang masih punya tempat.",
+      "caption": "Jendela kedatangan {from} sampai {to}, tempat kosong per jam",
+      "closed": "Tutup",
+      "full": "Penuh",
+      "free": "{free, number} dari {capacity, number} kosong",
+      "note": "Setiap kotak menunjukkan tempat kosong pada jendela yang mulai pada jam itu, di semua area Anda. Jam bertanda Tutup tidak menerima pekerjaan.",
+      "manage": "Atur jadwal"
+    },
+    "noPhone": "Nomor HP belum diisi",
+    "noArea": "Area belum dipilih",
+    "details": {
+      "edit": "Ubah",
+      "editFor": "Ubah nomor HP dan area {name}",
+      "formLabel": "Nomor HP dan area {name}",
+      "phone": "Nomor HP",
+      "phoneHint": "Misalnya 0812 3456 7890. Kosongkan untuk menghapus.",
+      "area": "Area",
+      "areaHint": "Hanya area yang dilayani agensi Anda.",
+      "noArea": "Belum dipilih",
+      "save": "Simpan",
+      "saving": "Menyimpan…",
+      "cancel": "Batal",
+      "saved": "Data {name} disimpan."
+    },
+    "weekJobsValue": "{count, plural, =0 {Belum ada pekerjaan pekan ini} other {# pekerjaan pekan ini}}"
+  },
+  "AgencyOrdersPage": {
+    "title": "Pekerjaan masuk",
+    "description": "Pekerjaan yang HomeKlin arahkan ke agensi Anda. Tugaskan petugas Anda sendiri untuk tiap pekerjaan, sampai petugas check-in.",
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "errorTitle": "Pekerjaan belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "countsLabel": "Jumlah pekerjaan",
+    "counts": {
+      "unassigned": "Perlu petugas",
+      "assigned": "Sudah ditugaskan",
+      "inProgress": "Sedang berlangsung",
+      "completedThisWeek": "Selesai minggu ini"
+    },
+    "listTitle": "Daftar pekerjaan",
+    "filterLabel": "Filter status",
+    "filter": {
+      "all": "Semua",
+      "unassigned": "Perlu petugas",
+      "assigned": "Ditugaskan",
+      "inProgress": "Berlangsung"
+    },
+    "searchLabel": "Cari pekerjaan",
+    "searchPlaceholder": "Nomor pesanan, layanan, alamat, petugas",
+    "searchSubmit": "Cari",
+    "count": "{count, plural, =0 {Tidak ada pekerjaan} other {# pekerjaan}}, paling awal di atas",
+    "countSearch": "{count, plural, =0 {Tidak ada pekerjaan} other {# pekerjaan}} untuk “{query}”",
+    "searchEmptyTitle": "Tidak ada pekerjaan yang cocok",
+    "searchEmptyBody": "Coba kata lain, atau hapus pencarian untuk melihat semua pekerjaan.",
+    "emptyTitle": "Belum ada pekerjaan masuk",
+    "emptyBody": "Pekerjaan yang sudah dibayar dan diarahkan ke agensi Anda muncul di sini. Dari halaman ini Anda menugaskan petugas.",
+    "filterEmptyTitle": "Tidak ada pekerjaan dengan status ini",
+    "filterEmptyBody": "Pilih Semua untuk melihat setiap pekerjaan yang belum selesai.",
+    "caption": "Pekerjaan masuk agensi Anda",
+    "table": {
+      "order": "Pesanan",
+      "when": "Jadwal",
+      "status": "Status",
+      "cleaner": "Petugas",
+      "detail": "Detail",
+      "fee": "Imbalan agensi"
+    },
+    "serviceFallback": "Layanan tidak aktif",
+    "change": "Ganti",
+    "changeFor": "Ganti petugas {name}",
+    "whenValue": "{day}, {window} WIB",
+    "windowValue": "{window} WIB",
+    "status": {
+      "unassigned": "Perlu petugas",
+      "assigned": "Ditugaskan",
+      "inProgress": "Berlangsung",
+      "completed": "Selesai",
+      "overdue": "Belum check-out"
+    },
+    "detailFor": "Lihat detail {service}, {day}",
+    "assign": {
+      "label": "Petugas untuk pesanan ini",
+      "placeholder": "Pilih petugas",
+      "submit": "Tugaskan",
+      "pending": "Menugaskan…",
+      "done": "Ditugaskan ke {name}.",
+      "noCleaners": "Belum ada petugas.",
+      "addCleaners": "Tambahkan petugas",
+      "errors": {
+        "notAllowed": "Hanya akun agensi yang dapat menugaskan petugas.",
+        "notFound": "Pesanan ini tidak ditemukan lagi. Muat ulang halaman.",
+        "cleanerNotFound": "Pilih salah satu petugas agensi Anda.",
+        "started": "Petugas sudah check-in, jadi petugasnya tidak bisa diganti lagi.",
+        "unavailable": "Penugasan belum bisa disimpan. Coba lagi sebentar lagi."
+      }
+    },
+    "estimate": "perkiraan",
+    "feeEstimate": "{fee} (perkiraan)",
+    "feeValue": "Imbalan agensi {fee}"
+  },
+  "AgencyPastPage": {
+    "title": "Pesanan selesai",
+    "description": "Pekerjaan yang sudah selesai dikerjakan petugas agensi Anda, lengkap dengan imbalan dan rekamannya.",
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "errorTitle": "Pesanan selesai belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "listTitle": "Daftar pesanan selesai",
+    "filterLabel": "Filter rekaman",
+    "filter": {
+      "all": "Semua",
+      "available": "Rekaman tersedia",
+      "deleted": "Rekaman dihapus"
+    },
+    "searchLabel": "Cari pesanan",
+    "searchPlaceholder": "Nomor pesanan, layanan, alamat, petugas",
+    "searchSubmit": "Cari",
+    "count": "{count, plural, =0 {Tidak ada pesanan} other {# pesanan}}, terbaru di atas",
+    "countSearch": "{count, plural, =0 {Tidak ada pesanan} other {# pesanan}} untuk “{query}”",
+    "searchEmptyTitle": "Tidak ada pesanan yang cocok",
+    "searchEmptyBody": "Coba kata lain, atau hapus pencarian untuk melihat semua pesanan selesai.",
+    "filterEmptyTitle": "Tidak ada pesanan dengan rekaman seperti ini",
+    "filterEmptyBody": "Pilih Semua untuk melihat setiap pesanan selesai.",
+    "emptyTitle": "Belum ada pesanan selesai",
+    "emptyBody": "Setelah petugas Anda check-out, pekerjaannya muncul di sini dengan imbalan dan rekamannya.",
+    "caption": "Pesanan selesai agensi Anda",
+    "table": {
+      "order": "Pesanan",
+      "finished": "Selesai",
+      "cleaner": "Petugas",
+      "recording": "Rekaman",
+      "fee": "Imbalan agensi",
+      "detail": "Detail"
+    },
+    "serviceFallback": "Layanan tidak aktif",
+    "finishedValue": "Selesai {day}, {window} WIB",
+    "windowValue": "{window} WIB",
+    "feeValue": "Imbalan agensi {fee}",
+    "noCleaner": "Tanpa petugas",
+    "detailFor": "Lihat detail {service}, {day}",
+    "recording": {
+      "available": "Tersedia sampai {day}",
+      "expired": "Dihapus setelah 7 hari",
+      "none": "Tidak ada rekaman"
+    },
+    "estimate": "perkiraan",
+    "feeEstimate": "{fee} (perkiraan)"
+  },
+  "AgencyJobPage": {
+    "title": "Detail pesanan",
+    "back": {
+      "incoming": "Kembali ke pekerjaan masuk",
+      "past": "Kembali ke pesanan selesai"
+    },
+    "errorTitle": "Pesanan belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "notFoundTitle": "Pesanan tidak ditemukan",
+    "notFoundBody": "Pesanan ini bukan milik agensi Anda, atau sudah tidak ada. Buka pesanan dari daftar pekerjaan.",
+    "serviceFallback": "Layanan tidak aktif",
+    "whenValue": "{date}, {window} WIB",
+    "subtitleCode": "Pesanan {code}, {when}",
+    "durationValue": "Sekitar {hours, plural, =0 {{minutes, number} menit} other {# jam{minutes, plural, =0 {} other { {minutes, number} menit}}}}",
+    "facts": {
+      "service": "Layanan",
+      "when": "Jadwal lengkap",
+      "duration": "Durasi",
+      "area": "Area",
+      "address": "Alamat",
+      "fee": "Imbalan agensi",
+      "note": "Catatan pelanggan"
+    },
+    "factsTitle": "Detail pesanan",
+    "asideLabel": "Petugas dan status",
+    "cleanerTitle": "Petugas",
+    "ownCleaner": "Petugas agensi Anda",
+    "noCleaner": "Belum ada petugas",
+    "stepsTitle": "Status pekerjaan",
+    "steps": {
+      "assigned": "Ditugaskan",
+      "checkedIn": "Check-in di alamat",
+      "completed": "Selesai",
+      "yes": "Sudah",
+      "notYet": "Belum"
+    },
+    "status": {
+      "unassigned": "Perlu petugas",
+      "assigned": "Ditugaskan",
+      "inProgress": "Berlangsung",
+      "completed": "Selesai",
+      "overdue": "Belum check-out"
+    },
+    "recordingTitle": "Rekaman pekerjaan",
+    "loading": "Memuat video…",
+    "recordingLabel": "Rekaman {service}, {day}",
+    "recordingExpired": "Rekaman sudah dihapus otomatis 7 hari setelah pekerjaan selesai.",
+    "recordingNone": "Pekerjaan ini tidak punya rekaman.",
+    "recordingKept": "Rekaman tersimpan 7 hari setelah pekerjaan selesai, lalu dihapus otomatis.",
+    "liveTitle": "Siaran langsung",
+    "liveLabel": "Siaran langsung {name}",
+    "liveSince": "Check-in pukul {time} WIB.",
+    "recordingAfter": "Rekaman tersedia setelah pekerjaan selesai, selama 7 hari.",
+    "liveNone": "Belum ada siaran untuk pekerjaan ini.",
+    "liveLater": "Siaran dimulai saat petugas check-in di alamat.",
+    "noNote": "Tidak ada catatan.",
+    "feeEstimate": "{fee} (perkiraan, pasti setelah petugas check-out)"
+  },
+  "AgencyServicesPage": {
+    "title": "Layanan",
+    "description": "Pilih layanan HomeKlin yang dapat dikerjakan agensi Anda. Daftar dan harga ditetapkan oleh HomeKlin; agensi tidak dapat menambah layanan atau mengubah harga.",
+    "errorTitle": "Daftar layanan belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "emptyTitle": "Belum ada layanan aktif",
+    "emptyBody": "Layanan muncul di sini setelah admin HomeKlin mengaktifkannya.",
+    "listTitle": "Layanan HomeKlin",
+    "caption": "Layanan HomeKlin dan harganya",
+    "table": {
+      "service": "Layanan",
+      "duration": "Durasi",
+      "price": "Harga pelanggan",
+      "offered": "Ditawarkan"
+    },
+    "durationValue": "Sekitar {hours, plural, =0 {{minutes, number} menit} other {# jam{minutes, plural, =0 {} other { {minutes, number} menit}}}}",
+    "offered": "Ditawarkan",
+    "type": "Jenis: {type}",
+    "categories": {
+      "whole-home": "Seluruh rumah",
+      "rooms": "Per ruangan",
+      "fabrics": "Kain & kasur"
+    },
+    "noAgencyTitle": "Akun ini belum terhubung ke agensi.",
+    "noAgencyBody": "Hubungi admin HomeKlin agar akun Anda dihubungkan ke agensi Anda.",
+    "noteAll": "Agensi Anda menawarkan semua layanan aktif HomeKlin, juga layanan baru setelah admin mengaktifkannya. Pelanggan hanya dapat memesan layanan yang ditawarkan agensi di area mereka.",
+    "noteRestricted": "Layanan baru dari HomeKlin muncul di daftar ini setelah berstatus aktif, tetapi tidak ditawarkan sampai Anda mencentangnya. Pelanggan hanya dapat memesan layanan yang ditawarkan agensi di area mereka.",
+    "notOffered": "Tidak ditawarkan",
+    "offerService": "Tawarkan {name}",
+    "offerAll": "Tawarkan semua layanan, juga layanan baru dari HomeKlin",
+    "edit": "Ubah pilihan",
+    "cancel": "Batal",
+    "save": "Simpan pilihan",
+    "saving": "Menyimpan…",
+    "saved": "Pilihan layanan disimpan.",
+    "editing": "Mode ubah aktif: centang layanan yang ingin Anda tawarkan, lalu pilih Simpan pilihan."
+  },
+  "AgencyRecordingsPage": {
+    "title": "Video petugas",
+    "description": "Siaran langsung dan rekaman pekerjaan petugas Anda. Rekaman disimpan 7 hari setelah pekerjaan selesai, lalu dihapus otomatis.",
+    "errorTitle": "Video belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "liveTitle": "Sedang siaran",
+    "liveCount": "{count, plural, other {# siaran}}",
+    "liveEmptyTitle": "Tidak ada siaran saat ini",
+    "liveEmptyBody": "Siaran muncul di sini saat petugas Anda check-in dan mulai bekerja. Muat ulang halaman untuk melihat siaran baru.",
+    "recordingsTitle": "Rekaman pekerjaan selesai",
+    "recordingsDescription": "Pekerjaan yang sudah selesai, terbaru di atas.",
+    "recordingsCaption": "Rekaman pekerjaan petugas Anda",
+    "recordingsEmptyTitle": "Belum ada pekerjaan selesai",
+    "recordingsEmptyBody": "Setelah petugas Anda check-out, rekamannya muncul di sini selama 7 hari, lalu dihapus otomatis.",
+    "table": {
+      "finished": "Selesai",
+      "service": "Layanan",
+      "cleaner": "Petugas",
+      "recording": "Rekaman"
+    },
+    "finishedAt": "{day}, {time} WIB",
+    "available": "Tersedia sampai {day}, {time} WIB",
+    "expired": "Sudah dihapus setelah 7 hari",
+    "none": "Tidak ada rekaman",
+    "play": "Putar",
+    "playFor": "Putar rekaman {service}, {day}",
+    "playing": "Sedang diputar",
+    "playerTitle": "Rekaman {service}, {day}",
+    "close": "Tutup pemutar",
+    "serviceFallback": "Layanan tidak aktif",
+    "noCleaner": "Tanpa petugas",
+    "expiredTitle": "Rekaman sudah dihapus",
+    "expiredBody": "Rekaman dihapus otomatis 7 hari setelah pekerjaan selesai, jadi tidak bisa diputar lagi.",
+    "notFoundTitle": "Rekaman tidak ditemukan",
+    "notFoundBody": "Rekaman ini bukan milik pekerjaan agensi Anda, atau sudah tidak ada.",
+    "linkErrorTitle": "Rekaman belum bisa dimuat.",
+    "linkErrorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "playerFallbackTitle": "Rekaman yang dipilih",
+    "loading": "Memuat rekaman…"
+  },
+  "AgencyErrors": {
+    "notAllowed": "Hanya akun agensi yang dapat melakukan perubahan ini.",
+    "areaNotServed": "Agensi Anda tidak melayani area ini.",
+    "windowInvalid": "Periksa waktunya: jendela harus di masa depan, selesai setelah mulai, paling lama 12 jam, dan paling jauh 60 hari ke depan.",
+    "capacityInvalid": "Kapasitas harus angka 1 sampai 20.",
+    "slotExists": "Sudah ada jendela di area ini yang mulai pada waktu itu.",
+    "slotNotFound": "Jendela ini tidak ditemukan lagi. Muat ulang halaman.",
+    "capacityBelowBooked": "Kapasitas tidak boleh di bawah jumlah tempat yang sudah dipesan.",
+    "slotBooked": "Jendela ini sudah dipesan, jadi tidak bisa dihapus.",
+    "nameInvalid": "Isi nama lengkap petugas, 2 sampai 120 huruf.",
+    "emailInvalid": "Isi alamat email yang benar.",
+    "emailTaken": "Email ini sudah dipakai akun lain.",
+    "photoInvalid": "Foto harus JPG, PNG atau WebP dan paling besar 2 MB.",
+    "phoneInvalid": "Periksa nomor HP, misalnya 0812 3456 7890.",
+    "cleanerNotFound": "Petugas ini bukan petugas agensi Anda. Muat ulang halaman.",
+    "serviceInvalid": "Pilih layanan dari daftar.",
+    "unavailable": "Perubahan belum bisa disimpan. Coba lagi sebentar lagi."
+  },
+  "AgencyLiveStream": {
+    "videoLabel": "Siaran langsung {name}",
+    "region": "Siaran {name}, {service}",
+    "started": "Mulai {time} WIB",
+    "status": {
+      "active": "Sedang berlangsung",
+      "weak": "Sinyal lemah",
+      "disconnected": "Terputus, menunggu sambungan",
+      "ended": "Siaran berakhir"
+    },
+    "unsupported": "Browser Anda tidak dapat memutar video ini.",
+    "failed": "Video belum dapat dimuat.",
+    "reload": "Muat ulang video",
+    "reloading": "Memuat ulang video…",
+    "ended": "Siaran ini sudah berakhir.",
+    "loading": "Memuat siaran…",
+    "cleanerFallback": "Petugas belum tercatat",
+    "serviceFallback": "Layanan tidak aktif"
+  },
+  "AgencyRecordingPlayer": {
+    "unsupported": "Browser Anda tidak dapat memutar video ini.",
+    "unplayable": "Video tidak dapat diputar saat ini.",
+    "failed": "Video belum dapat dimuat. Periksa koneksi Anda, lalu coba lagi.",
+    "reload": "Muat ulang video",
+    "reloading": "Memuat ulang video…",
+    "expiredTitle": "Rekaman sudah dihapus",
+    "expiredBody": "Rekaman dihapus otomatis 7 hari setelah pekerjaan selesai, jadi tidak bisa diputar lagi."
+  },
+  "AdminMonitorPage": {
+    "title": "Pemantauan langsung",
+    "summary": "{live, plural, other {# pekerjaan sedang berlangsung}}. {troubled, plural, other {# terkendala}}.",
+    "summaryWaiting": "{waiting, plural, other {# belum check-in}}.",
+    "emptyTitle": "Tidak ada pekerjaan yang sedang berlangsung",
+    "emptyBody": "Siaran langsung semua pekerjaan yang sedang berlangsung muncul di sini dalam satu tampilan.",
+    "gridLabel": "Pekerjaan yang dipantau",
+    "refresh": "Perbarui daftar",
+    "errorTitle": "Siaran langsung belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "jobsErrorTitle": "Daftar yang belum check-in belum bisa dimuat.",
+    "jobsErrorBody": "Siaran langsung tetap tampil. Muat ulang halaman untuk mencoba lagi.",
+    "status": {
+      "active": "Sedang berlangsung",
+      "weak": "Sinyal lemah",
+      "disconnected": "Terputus",
+      "ended": "Selesai"
+    },
+    "waiting": "Belum check-in",
+    "startsAt": "Mulai pukul {time} WIB",
+    "orderCode": "Nomor pesanan",
+    "agency": "Agensi",
+    "open": "Buka",
+    "openLabel": "Buka siaran {name} dalam layar penuh",
+    "videoLabel": "Siaran langsung {name}",
+    "cleanerFallback": "Petugas belum tercatat",
+    "serviceFallback": "Layanan tidak aktif",
+    "loading": "Memuat siaran…",
+    "unsupported": "Browser Anda tidak dapat memutar video ini.",
+    "failed": "Siaran belum dapat diputar.",
+    "disconnected": "Siaran terputus",
+    "ended": "Siaran ini sudah berakhir.",
+    "retry": "Coba lagi",
+    "retrying": "Memuat ulang siaran…",
+    "filters": {
+      "label": "Filter pemantauan",
+      "viewLabel": "Tampilkan",
+      "views": {
+        "all": "Semua",
+        "troubled": "Terkendala"
+      },
+      "areaLabel": "Area layanan",
+      "allAreas": "Semua area",
+      "apply": "Terapkan",
+      "showAll": "Tampilkan semua pekerjaan"
+    },
+    "filteredEmptyTitle": "Tidak ada pekerjaan yang cocok",
+    "filteredEmptyBody": "Tidak ada pekerjaan dengan filter ini saat ini.",
+    "orderLink": "Lihat detail pesanan {code}",
+    "openOrder": "Buka detail pesanan {code}",
+    "playLabel": "Putar {name}",
+    "summaryOverdue": "{count, plural, other {# belum check-out}}.",
+    "overdue": {
+      "title": "Belum check-out ({count, number})",
+      "body": "Petugas sudah check-in tetapi belum check-out, lebih dari 3 jam setelah jadwal selesai. Buka pesanan untuk menghubungi petugas.",
+      "ended": "Jadwal selesai {day}, {time} WIB"
+    }
+  },
+  "AdminTicketsPage": {
+    "title": "Obrolan bantuan",
+    "description": "Pertanyaan pelanggan dari halaman Bantuan: yang menunggu jawaban di atas, yang mendesak lebih dulu, lalu yang paling lama.",
+    "emptyTitle": "Belum ada tiket",
+    "emptyBody": "Pertanyaan pelanggan yang diteruskan dari halaman Bantuan muncul di sini, diurutkan dari yang paling mendesak.",
+    "listLabel": "Daftar tiket",
+    "summary": "{waiting, plural, =0 {Tidak ada yang menunggu jawaban} other {# menunggu jawaban}}",
+    "messageCount": "{count, plural, other {# pesan}}",
+    "customerFallback": "Pelanggan",
+    "opened": "Dibuka {time}",
+    "live": {
+      "connected": "Tiket baru muncul otomatis",
+      "connecting": "Menyambungkan…",
+      "offline": "Terputus. Muat ulang halaman untuk melihat tiket baru.",
+      "reload": "Muat ulang"
+    },
+    "pickTitle": "Pilih tiket",
+    "pickBody": "Pilih tiket di daftar untuk membaca percakapan dan membalas.",
+    "notFoundTitle": "Tiket tidak ditemukan",
+    "notFoundBody": "Tiket ini tidak ada atau sudah dihapus. Pilih tiket lain di daftar.",
+    "back": "Kembali ke daftar tiket",
+    "errorTitle": "Tiket belum bisa dimuat",
+    "errorBody": "Coba muat ulang halaman.",
+    "close": {
+      "button": "Tutup tiket",
+      "question": "Tutup tiket ini? Pelanggan tidak bisa membalas lagi.",
+      "confirm": "Ya, tutup tiket",
+      "cancel": "Batal",
+      "pending": "Menutup…",
+      "error": "Tiket belum bisa ditutup. Coba lagi sebentar lagi."
+    },
+    "inboxTitle": "Kotak masuk",
+    "search": {
+      "label": "Cari percakapan",
+      "placeholder": "Cari nama atau nomor pesanan",
+      "none": "Tidak ada percakapan yang cocok.",
+      "clear": "Tampilkan semua"
+    },
+    "show": {
+      "label": "Tampilkan",
+      "all": "Semua",
+      "waiting": "Perlu dijawab",
+      "closed": "Ditutup",
+      "withCount": "{view} ({count, number})",
+      "apply": "Terapkan"
+    },
+    "orderLine": "Pesanan {code}, {service}, {when}",
+    "orderLineShort": "Pesanan {code}, {when}",
+    "guest": "Tamu"
+  },
+  "AdminRecordingsPage": {
+    "title": "Rekaman",
+    "description": "Pekerjaan yang selesai dalam 30 hari terakhir. Rekaman disimpan 7 hari setelah pekerjaan selesai, lalu dihapus otomatis. Waktu dalam WIB.",
+    "emptyTitle": "Belum ada pekerjaan selesai",
+    "emptyBody": "Pekerjaan yang selesai dalam 30 hari terakhir muncul di sini, dengan rekamannya selama masih disimpan.",
+    "summary": "{count, plural, other {# pekerjaan selesai}}",
+    "tableCaption": "Pekerjaan selesai",
+    "table": {
+      "finished": "Selesai",
+      "service": "Layanan",
+      "agency": "Agensi",
+      "cleaner": "Petugas",
+      "recording": "Rekaman"
+    },
+    "finishedAt": "{day}, {time} WIB",
+    "state": {
+      "available": "Tersedia sampai {day}, {time} WIB",
+      "expired": "Sudah dihapus",
+      "none": "Tidak ada rekaman"
+    },
+    "play": "Putar",
+    "playing": "Sedang diputar",
+    "noCleaner": "Belum ditugaskan",
+    "serviceFallback": "Layanan tidak aktif",
+    "listErrorTitle": "Daftar pekerjaan belum bisa dimuat.",
+    "errorBody": "Muat ulang halaman untuk mencoba lagi.",
+    "playerTitle": "Rekaman pekerjaan",
+    "playerLabel": "Rekaman {service} oleh {cleaner}",
+    "close": "Tutup rekaman",
+    "availableUntil": "Tersedia sampai {day}, {time} WIB",
+    "privacy": "Hanya pelanggan pekerjaan ini, agensinya, dan admin HomeKlin yang dapat memutar rekaman ini.",
+    "loading": "Memuat rekaman…",
+    "expiredTitle": "Rekaman sudah dihapus",
+    "expiredBody": "Rekaman dihapus otomatis 7 hari setelah pekerjaan selesai dan tidak dapat diputar lagi.",
+    "noneTitle": "Rekaman tidak ditemukan",
+    "noneBody": "Pilih rekaman yang masih tersedia dari daftar di bawah.",
+    "unavailableTitle": "Rekaman belum dapat dimuat.",
+    "retryPage": "Muat ulang halaman",
+    "unsupported": "Browser Anda tidak dapat memutar video ini.",
+    "unplayable": "Video tidak dapat diputar saat ini.",
+    "failed": "Video belum dapat dimuat. Periksa koneksi Anda, lalu coba lagi.",
+    "reload": "Muat ulang video",
+    "reloading": "Memuat ulang video…"
+  },
+  "AdminServicesPage": {
+    "title": "Layanan dan harga",
+    "description": "Satu daftar harga untuk semua pelanggan. Harga tampil penuh di situs HomeKlin dan halaman depan. Pilih sebuah layanan untuk membuka detailnya dan mengubahnya.",
+    "add": "Tambah layanan",
+    "emptyTitle": "Belum ada layanan",
+    "emptyBody": "Tambahkan layanan pertama HomeKlin dengan tombol Tambah layanan. Pelanggan melihat harga ini apa adanya, tanpa biaya tambahan.",
+    "loadErrorTitle": "Daftar layanan belum dapat dimuat",
+    "loadErrorBody": "Muat ulang halaman ini. Jika masih gagal, coba lagi beberapa menit lagi.",
+    "list": {
+      "label": "Layanan HomeKlin dan harganya",
+      "photo": "Foto",
+      "service": "Layanan",
+      "duration": "Durasi",
+      "price": "Harga",
+      "status": "Status",
+      "order": "Urutan"
+    },
+    "row": {
+      "open": "Ubah layanan",
+      "category": "Jenis: {category}",
+      "active": "Aktif",
+      "draft": "Draf",
+      "order": "Urutan"
+    },
+    "categories": {
+      "whole-home": "Seluruh rumah",
+      "rooms": "Per ruangan",
+      "fabrics": "Kain & kasur"
+    },
+    "duration": {
+      "hours": "Sekitar {hours, plural, other {# jam}}",
+      "minutes": "Sekitar {minutes, plural, other {# menit}}",
+      "hoursMinutes": "Sekitar {hours, plural, other {# jam}} {minutes, plural, other {# menit}}"
+    },
+    "notice": {
+      "created": "{name} ditambahkan.",
+      "saved": "Perubahan pada {name} disimpan.",
+      "live": "Pelanggan melihat layanan ini di katalog dengan harga {price}.",
+      "hidden": "Layanan ini masih draf, jadi belum tampil di katalog pelanggan."
+    },
+    "create": {
+      "title": "Layanan baru",
+      "description": "Isi kedua bahasa. Layanan baru tersimpan sebagai Draf sampai Anda mencentang Tampilkan di situs pelanggan."
+    }
+  },
+  "AdminServiceForm": {
+    "fields": {
+      "id": "ID layanan",
+      "idHint": "Huruf kecil, angka, dan tanda hubung, misalnya cuci-kasur. Tidak dapat diubah setelah disimpan.",
+      "idFixed": "ID tidak dapat diubah.",
+      "category": "Jenis",
+      "categoryPlaceholder": "Pilih jenis",
+      "sortOrder": "Urutan tampil",
+      "sortOrderHint": "Angka kecil tampil lebih dulu di katalog.",
+      "nameId": "Nama layanan (Bahasa Indonesia)",
+      "nameEn": "Nama layanan (Inggris)",
+      "descriptionId": "Deskripsi singkat (Bahasa Indonesia)",
+      "descriptionEn": "Deskripsi singkat (Inggris)",
+      "descriptionHint": "Satu atau dua kalimat, paling banyak 300 karakter.",
+      "price": "Harga penuh (Rp)",
+      "priceHint": "Harga penuh yang dibayar pelanggan, tanpa biaya lain. Misalnya 85000 atau 85.000.",
+      "duration": "Durasi (menit)",
+      "durationHint": "Perkiraan lama pekerjaan, 30 sampai 720 menit.",
+      "active": "Tampilkan di situs pelanggan",
+      "activeHint": "Pelanggan langsung melihat layanan ini dengan harga di atas. Tanpa centang, layanan menjadi Draf dan tetap tersimpan untuk pesanan lama."
+    },
+    "submitCreate": "Simpan layanan",
+    "submitEdit": "Simpan perubahan",
+    "pending": "Menyimpan…",
+    "cancel": "Batal",
+    "errorSummary": "{count, plural, other {Periksa # kolom yang ditandai.}}",
+    "errors": {
+      "idRequired": "Masukkan ID layanan.",
+      "idInvalid": "Gunakan huruf kecil, angka, dan tanda hubung saja, misalnya cuci-kasur.",
+      "idTooLong": "ID paling banyak 40 karakter.",
+      "idTaken": "ID ini sudah dipakai layanan lain. Pilih ID lain.",
+      "categoryRequired": "Pilih jenis layanan.",
+      "nameRequired": "Masukkan nama layanan.",
+      "nameTooLong": "Nama paling banyak 80 karakter.",
+      "descriptionRequired": "Masukkan deskripsi singkat.",
+      "descriptionTooLong": "Deskripsi paling banyak 300 karakter.",
+      "priceRequired": "Masukkan harga.",
+      "priceInvalid": "Tulis harga dalam rupiah penuh, misalnya 85000 atau 85.000.",
+      "priceTooLow": "Harga harus lebih dari Rp 0.",
+      "priceTooHigh": "Harga paling tinggi Rp 100.000.000.",
+      "durationRequired": "Masukkan durasi dalam menit.",
+      "durationInvalid": "Tulis durasi sebagai angka menit, misalnya 120.",
+      "durationRange": "Durasi antara 30 dan 720 menit.",
+      "sortOrderInvalid": "Tulis urutan sebagai angka bulat dari 0 sampai 9999.",
+      "photoInvalid": "Foto harus JPG, PNG atau WebP dan paling besar 2 MB."
+    },
+    "formErrors": {
+      "forbidden": "Hanya admin yang dapat mengubah layanan. Masuk dengan akun admin, lalu coba lagi.",
+      "notFound": "Layanan ini tidak ditemukan lagi. Buka daftar layanan, lalu coba lagi.",
+      "unavailable": "Perubahan belum dapat disimpan. Coba lagi sebentar lagi."
+    },
+    "photo": {
+      "title": "Foto layanan",
+      "own": "Foto ini tampil di kartu layanan pelanggan.",
+      "fallback": "Kartu layanan memakai foto bawaan HomeKlin atau ikon jenisnya. Tambahkan foto untuk menggantinya.",
+      "chosen": "Foto baru dipilih. Tersimpan setelah Anda menyimpan layanan.",
+      "removing": "Foto akan dihapus saat Anda menyimpan layanan.",
+      "add": "Tambah foto",
+      "change": "Ganti foto",
+      "takeBack": "Batalkan foto",
+      "remove": "Hapus foto layanan ini",
+      "previewAlt": "Pratinjau foto layanan",
+      "hint": "JPG, PNG atau WebP, paling besar 2 MB. Foto dipotong menjadi 3:2 di kartu layanan.",
+      "invalid": "Foto harus JPG, PNG atau WebP dan paling besar 2 MB."
+    }
+  },
+  "AdminRiskPage": {
+    "title": "Risiko pembayaran",
+    "description": "Setiap pembayaran dinilai sebelum ditagih. Pembayaran yang ditahan menunggu keputusan Anda di sini: setujui bila wajar, tolak bila mencurigakan. Waktu dalam WIB.",
+    "loadErrorTitle": "Data risiko belum dapat dibaca.",
+    "loadErrorBody": "Muat ulang halaman sebentar lagi. Bila terus begini, periksa layanan basis data.",
+    "decided": {
+      "approved": "Pembayaran disetujui.",
+      "approvedBody": "Pelanggan kini dapat membayar pesanannya.",
+      "rejected": "Pembayaran ditolak.",
+      "rejectedBody": "Pesanan dibatalkan dan tempatnya dilepas."
+    },
+    "kpi": {
+      "label": "Ringkasan 30 hari terakhir",
+      "period": "30 hari terakhir",
+      "assessed": "Dinilai",
+      "assessedHint": "pembayaran yang dinilai",
+      "held": "Ditahan",
+      "heldHint": "ditahan untuk ditinjau",
+      "blocked": "Diblokir",
+      "blockedHint": "ditolak otomatis",
+      "loss": "Kerugian dicegah",
+      "lossHint": "perkiraan, dari yang diblokir atau ditolak",
+      "precision": "Presisi review",
+      "precisionHint": "dari yang ditinjau, yang ditolak",
+      "median": "Median waktu putusan",
+      "medianHint": "dari ditahan sampai diputuskan",
+      "latency": "Latensi p95",
+      "latencyHint": "95% penilaian selesai dalam",
+      "none": "Belum ada data"
+    },
+    "duration": {
+      "seconds": "{value} dtk",
+      "minutes": "{value} mnt",
+      "hours": "{hours} j {minutes} mnt",
+      "ms": "{value} ms"
+    },
+    "queue": {
+      "title": "Menunggu keputusan",
+      "count": "{count, plural, =0 {Tidak ada yang menunggu} other {# menunggu}}",
+      "emptyTitle": "Tidak ada pembayaran yang menunggu",
+      "emptyBody": "Pembayaran yang ditahan muncul di sini dengan alasannya, yang paling lama di atas. Pelanggan melihat bahwa pembayarannya sedang diperiksa.",
+      "order": "Pesanan",
+      "openOrder": "Buka pesanan {code}",
+      "amount": "Jumlah",
+      "score": "Skor risiko",
+      "scoreValue": "{score} dari 100",
+      "loss": "Perkiraan kerugian",
+      "waiting": "Menunggu {age}",
+      "channel": "Cara bayar",
+      "model": "Penilai: {model}",
+      "reasonsTitle": "Mengapa ditahan",
+      "noReasons": "Tidak ada alasan yang dilaporkan.",
+      "contextTitle": "Konteks pelanggan",
+      "approve": "Setujui",
+      "reject": "Tolak",
+      "approveHelp": "Setujui: pelanggan boleh membayar, juga untuk percobaan berikutnya.",
+      "rejectHelp": "Tolak: pesanan dibatalkan dan tempatnya dilepas.",
+      "noteLabel": "Catatan (opsional)",
+      "notePlaceholder": "Mengapa diputuskan begini",
+      "pending": "Menyimpan…",
+      "regionLabel": "Pembayaran yang menunggu keputusan"
+    },
+    "context": {
+      "age": "Umur akun",
+      "ageValue": "{value} hari",
+      "device": "Perangkat",
+      "deviceNew": "Baru",
+      "deviceKnown": "Pernah dipakai",
+      "address": "Alamat layanan",
+      "addressNew": "Baru",
+      "addressKnown": "Pernah dipakai",
+      "attempts1h": "Percobaan bayar, 1 jam",
+      "attempts24h": "Percobaan bayar, 24 jam",
+      "failedLogins": "Gagal masuk, 24 jam",
+      "distance": "Jarak dari area biasa",
+      "distanceValue": "{value} km",
+      "hour": "Jam bayar",
+      "hourValue": "{value}.00",
+      "vsAvg": "Dibanding rata-rata pelanggan",
+      "vsAvgValue": "{value}×"
+    },
+    "reasons": {
+      "amount_vs_avg": "Jumlahnya {value}× rata-rata pesanan pelanggan",
+      "new_beneficiary": "Alamat layanan baru untuk pelanggan ini",
+      "new_device": "Dibayar dari perangkat yang belum dikenal",
+      "txn_count_1h": "{value} percobaan bayar dalam 1 jam terakhir",
+      "txn_count_24h": "{value} percobaan bayar dalam 24 jam terakhir",
+      "failed_login_24h": "{value} kali gagal masuk dalam 24 jam terakhir",
+      "geo_distance_km": "Area pesanan {value} km dari area biasa pelanggan",
+      "acct_age_days": "Akun baru: berumur {value} hari",
+      "hour": "Dibayar pukul {value}.00 WIB",
+      "amount": "Nominal besar: {value}",
+      "channel": "Cara bayar {value}",
+      "other": "Faktor {feature}: {value}"
+    },
+    "recent": {
+      "title": "Keputusan terbaru",
+      "caption": "Penilaian pembayaran terbaru, yang terbaru di atas",
+      "filterLabel": "Tampilkan",
+      "apply": "Terapkan",
+      "filters": {
+        "all": "Semua",
+        "allow": "Lolos",
+        "review": "Ditahan",
+        "block": "Diblokir",
+        "approved": "Disetujui",
+        "rejected": "Ditolak"
+      },
+      "table": {
+        "time": "Waktu",
+        "order": "Pesanan",
+        "amount": "Jumlah",
+        "score": "Skor",
+        "decision": "Keputusan",
+        "outcome": "Hasil peninjauan",
+        "reasons": "Alasan"
+      },
+      "decision": {
+        "allow": "Lolos",
+        "review": "Ditahan",
+        "block": "Diblokir"
+      },
+      "outcome": {
+        "pending": "Menunggu",
+        "approved": "Disetujui",
+        "rejected": "Ditolak",
+        "none": "Tanpa peninjauan"
+      },
+      "noteLabel": "Catatan: {note}",
+      "empty": "Belum ada penilaian untuk pilihan ini."
+    },
+    "errors": {
+      "forbidden": "Hanya admin yang dapat memutuskan.",
+      "notFound": "Penilaian ini tidak ditemukan.",
+      "notPending": "Sudah diputuskan oleh admin lain. Muat ulang halaman.",
+      "invalid": "Keputusan tidak sah. Muat ulang halaman dan coba lagi.",
+      "unavailable": "Keputusan belum dapat disimpan. Coba lagi sebentar lagi."
+    }
+  },
+  "AdminFaqPage": {
+    "title": "Pertanyaan umum",
+    "emptyTitle": "Belum ada pertanyaan",
+    "emptyBody": "Pertanyaan umum yang tampil di halaman Bantuan pelanggan muncul di sini. Tambahkan yang pertama dengan Tambah pertanyaan.",
+    "description": "Pertanyaan dan jawaban yang tampil di halaman bantuan pelanggan. Isi dalam bahasa Indonesia dan Inggris.",
+    "counts": "{published, plural, other {# dipublikasikan}}, {drafts, plural, other {# draf}}.",
+    "add": "Tambah pertanyaan",
+    "loadErrorTitle": "Pertanyaan umum belum dapat dimuat.",
+    "loadErrorBody": "Muat ulang halaman ini sebentar lagi.",
+    "list": {
+      "label": "Daftar pertanyaan umum",
+      "order": "Urutan",
+      "question": "Pertanyaan",
+      "status": "Status",
+      "edit": "Ubah"
+    },
+    "row": {
+      "open": "Ubah pertanyaan",
+      "order": "Urutan",
+      "keywords": "Kata kunci: {keywords}",
+      "published": "Dipublikasikan",
+      "draft": "Draf"
+    },
+    "create": {
+      "title": "Pertanyaan baru",
+      "description": "Isi pertanyaan dan jawaban dalam dua bahasa."
+    },
+    "notice": {
+      "created": "{question} ditambahkan.",
+      "saved": "{question} disimpan.",
+      "live": "Pelanggan melihatnya di halaman Bantuan sekarang.",
+      "hidden": "Masih Draf, jadi belum tampil untuk pelanggan."
+    }
+  },
+  "OwnerDashboardPage": {
+    "title": "Ringkasan",
+    "description": "Pendapatan, pesanan, dan pembayaran ke agensi mitra. Tanpa data pribadi pelanggan.",
+    "errorTitle": "Ringkasan tidak dapat dimuat.",
+    "errorBody": "Muat ulang halaman ini sebentar lagi.",
+    "rangeLabel": "Rentang waktu",
+    "range": "{days, number} hari",
+    "statsLabel": "Angka utama, {days, number} hari terakhir",
+    "stats": {
+      "revenue": "Pendapatan",
+      "orders": "Pesanan",
+      "ordersHint": "pesanan dibayar",
+      "average": "Rata-rata nilai pesanan",
+      "averageHint": "pendapatan dibagi pesanan",
+      "paidOut": "Dibayarkan ke agensi mitra",
+      "paidOutHint": "Sisa untuk HomeKlin {amount}"
+    },
+    "growth": {
+      "up": "naik {percent, number}% dari {days, number} hari sebelumnya",
+      "down": "turun {percent, number}% dari {days, number} hari sebelumnya",
+      "same": "sama dengan {days, number} hari sebelumnya",
+      "none": "belum ada pembanding dari {days, number} hari sebelumnya"
+    },
+    "daily": {
+      "title": "Pendapatan harian",
+      "description": "{days, number} hari terakhir, {from} sampai {to}",
+      "sentence": "Pendapatan {count, number} hari terakhir berjumlah {total}. Tertinggi {high} pada {highDay}.",
+      "noneSentence": "Belum ada pendapatan dalam {count, number} hari terakhir.",
+      "showTable": "Lihat angka per hari",
+      "tableCaption": "Pendapatan per hari, {days, number} hari terakhir",
+      "day": "Tanggal",
+      "revenue": "Pendapatan",
+      "titleWeekly": "Pendapatan mingguan",
+      "descriptionWeekly": "{days, number} hari terakhir per minggu, {from} sampai {to}",
+      "sentenceWeekly": "Pendapatan {count, number} hari terakhir berjumlah {total}. Minggu tertinggi {high}, {highDay}.",
+      "showTableWeekly": "Lihat angka per minggu",
+      "tableCaptionWeekly": "Pendapatan per minggu, {days, number} hari terakhir",
+      "week": "Minggu",
+      "weekRange": "{from} sampai {to}"
+    },
+    "payouts": {
+      "title": "Pembayaran per agensi",
+      "description": "{days, number} hari terakhir, total {total}",
+      "empty": "Belum ada imbalan agensi mitra pada rentang ini.",
+      "allPartners": "Lihat semua mitra"
+    },
+    "status": {
+      "title": "Pesanan menurut status",
+      "description": "Pesanan dalam {days, number} hari terakhir menurut tanggal pembayarannya; yang masih menunggu menurut tanggal dibuat.",
+      "total": "{count, plural, other {# pesanan}} dalam periode ini",
+      "share": "{percent, number}%",
+      "paid": "Dibayar",
+      "pending_payment": "Menunggu pembayaran",
+      "failed": "Gagal",
+      "cancelled": "Dibatalkan"
+    }
+  },
+  "OwnerAgenciesPage": {
+    "title": "Mitra agensi",
+    "description": "Agensi yang menyediakan petugas. Pelanggan tidak melihat nama agensi.",
+    "summary": "{total, plural, other {# mitra}}, {active, plural, other {# aktif}}",
+    "addLink": "Tambah mitra",
+    "errorTitle": "Daftar mitra tidak dapat dimuat.",
+    "errorBody": "Muat ulang halaman ini sebentar lagi.",
+    "list": {
+      "title": "Daftar mitra",
+      "description": "Angka untuk 30 hari terakhir. Tepat waktu berarti petugas check-in sesuai jadwal."
+    },
+    "table": {
+      "caption": "Daftar mitra agensi",
+      "name": "Agensi",
+      "status": "Status",
+      "areas": "Area",
+      "cleaners": "Petugas",
+      "completed": "Selesai",
+      "onTime": "Tepat waktu",
+      "cancelled": "Batal",
+      "paidOut": "Dibayarkan",
+      "noOnTime": "Belum ada",
+      "signIn": "Akun agensi",
+      "actions": "Tindakan",
+      "since": "Sejak {date}",
+      "noAreas": "Belum ada area"
+    },
+    "signIn": {
+      "yes": "Sudah dibuat",
+      "no": "Belum dibuat"
+    },
+    "status": {
+      "active": "Aktif",
+      "suspended": "Ditangguhkan"
+    },
+    "suspend": {
+      "button": "Tangguhkan",
+      "label": "Tangguhkan {name}",
+      "question": "Tangguhkan {name}?",
+      "body": "Selama ditangguhkan, mitra ini tidak menerima pesanan baru dan jadwal kosongnya tidak ditawarkan kepada pelanggan. Pekerjaan yang sudah dipesan tetap berjalan.",
+      "confirm": "Ya, tangguhkan",
+      "pending": "Menangguhkan…",
+      "done": "{name} ditangguhkan."
+    },
+    "reactivate": {
+      "button": "Aktifkan lagi",
+      "label": "Aktifkan lagi {name}",
+      "question": "Aktifkan {name} lagi?",
+      "body": "Mitra ini kembali menerima pesanan baru dan jadwal kosongnya ditawarkan lagi kepada pelanggan.",
+      "confirm": "Ya, aktifkan",
+      "pending": "Mengaktifkan…",
+      "done": "{name} aktif lagi."
+    },
+    "cancel": "Batal",
+    "empty": {
+      "title": "Belum ada mitra agensi",
+      "body": "Tambahkan mitra pertama dengan tombol Tambah mitra."
+    },
+    "form": {
+      "name": "Nama mitra",
+      "nameHint": "Nama usaha mitra, 2 sampai 120 karakter.",
+      "areas": "Area yang dilayani",
+      "areasHint": "Boleh lebih dari satu, atau dipilih nanti.",
+      "submit": "Tambah mitra",
+      "pending": "Menambahkan…",
+      "done": "{name} ditambahkan.",
+      "cancel": "Batal",
+      "toList": "Lihat daftar mitra"
+    },
+    "errors": {
+      "notAllowed": "Hanya pemilik yang dapat mengubah mitra.",
+      "nameInvalid": "Nama mitra perlu 2 sampai 120 karakter.",
+      "areaNotFound": "Salah satu area tidak dikenal. Muat ulang halaman, lalu pilih lagi.",
+      "agencyNotFound": "Mitra ini tidak ditemukan. Muat ulang halaman.",
+      "statusInvalid": "Status ini tidak dikenal. Muat ulang halaman.",
+      "unavailable": "Perubahan belum tersimpan. Coba lagi sebentar lagi."
+    }
+  },
+  "OwnerPartnerNewPage": {
+    "title": "Tambah mitra agensi",
+    "description": "Mitra baru langsung aktif, tetapi baru menerima pesanan setelah jadwal kosongnya diisi.",
+    "back": "Kembali ke mitra agensi"
+  },
+  "OwnerAdminsPage": {
+    "title": "Akun admin",
+    "description": "Hanya pemilik yang dapat membuat atau menghapus akun admin.",
+    "summary": "{count, plural, other {# akun admin}}",
+    "addLink": "Tambah akun admin",
+    "errorTitle": "Daftar admin tidak dapat dimuat.",
+    "errorBody": "Muat ulang halaman ini sebentar lagi.",
+    "list": {
+      "label": "Daftar akun admin",
+      "nameEmail": "Nama dan email",
+      "role": "Peran",
+      "created": "Dibuat",
+      "detail": "Detail",
+      "roleAdmin": "Admin",
+      "open": "Detail akun {name}",
+      "email": "Email",
+      "access": "Hak akses",
+      "accessValue": "Pemantauan langsung, layanan dan harga, obrolan bantuan, pertanyaan umum, dan rekaman",
+      "lastSignIn": "Terakhir masuk",
+      "status": "Status",
+      "today": "Hari ini, {time}",
+      "yesterday": "Kemarin, {time}",
+      "never": "Belum pernah masuk",
+      "active": "Aktif",
+      "notYet": "Belum masuk",
+      "manage": "Kelola"
+    },
+    "empty": {
+      "title": "Belum ada akun admin",
+      "body": "Buat akun admin pertama dengan tombol Tambah akun admin."
+    },
+    "remove": {
+      "button": "Hapus admin",
+      "label": "Hapus admin {name}",
+      "question": "Hapus akses admin {name}?",
+      "body": "{name} tidak bisa lagi membuka konsol admin. Akunnya tetap ada sebagai akun biasa, tanpa akses admin.",
+      "confirm": "Ya, hapus",
+      "pending": "Menghapus…",
+      "cancel": "Batal",
+      "done": "{name} bukan admin lagi."
+    },
+    "form": {
+      "fullName": "Nama lengkap",
+      "email": "Email",
+      "emailHint": "Admin masuk dengan email ini.",
+      "password": "Kata sandi awal",
+      "passwordHint": "Paling sedikit 8 karakter.",
+      "showPassword": "Tampilkan kata sandi",
+      "shareTitle": "Bagikan kata sandi secara pribadi",
+      "shareBody": "Sampaikan kata sandi ini langsung kepada admin, misalnya lewat telepon, bukan di grup chat atau email bersama. Admin juga dapat masuk dengan kode yang dikirim ke emailnya.",
+      "submit": "Buat akun admin",
+      "pending": "Membuat akun…",
+      "done": "Akun admin untuk {email} dibuat. Admin dapat masuk sekarang.",
+      "cancel": "Batal",
+      "toList": "Lihat daftar admin"
+    },
+    "errors": {
+      "notAllowed": "Hanya pemilik yang dapat mengelola akun admin.",
+      "nameInvalid": "Nama perlu 2 sampai 120 karakter.",
+      "emailInvalid": "Periksa alamat email ini.",
+      "emailTaken": "Email ini sudah dipakai akun lain.",
+      "passwordInvalid": "Kata sandi perlu paling sedikit 8 karakter.",
+      "adminNotFound": "Akun admin ini tidak ditemukan. Muat ulang halaman.",
+      "unavailable": "Perubahan belum tersimpan. Coba lagi sebentar lagi."
+    }
+  },
+  "OwnerAdminNewPage": {
+    "title": "Buat akun admin",
+    "description": "Admin mengelola layanan, harga, pemantauan langsung, dan obrolan bantuan.",
+    "back": "Kembali ke akun admin"
+  },
+  "Reviews": {
+    "title": "Ulasan",
+    "lead": "Bagaimana pekerjaan ini? Penilaian Anda membantu HomeKlin menjaga mutu layanan.",
+    "serviceGroup": "Layanan HomeKlin",
+    "cleanerGroup": "Petugas HomeKlin, {name}",
+    "cleanerLabel": "Petugas HomeKlin",
+    "stars": "{count, number} dari 5 bintang",
+    "chosen": "{count, number} dari 5",
+    "notChosen": "Belum dipilih",
+    "comment": "Komentar (opsional)",
+    "commentHint": "Paling banyak 500 karakter. Ulasan tampil tanpa nama Anda.",
+    "submit": "Kirim ulasan",
+    "pending": "Mengirim…",
+    "missingService": "Pilih nilai untuk layanan HomeKlin terlebih dahulu.",
+    "errors": {
+      "notAllowed": "Hanya pelanggan yang memesan pekerjaan ini yang dapat memberi ulasan.",
+      "notFound": "Pekerjaan ini belum selesai atau tidak ditemukan.",
+      "exists": "Anda sudah memberi ulasan untuk pekerjaan ini.",
+      "ratingInvalid": "Pilih nilai 1 sampai 5 bintang.",
+      "commentInvalid": "Komentar paling banyak 500 karakter.",
+      "unavailable": "Ulasan belum terkirim. Coba lagi sebentar lagi."
+    },
+    "given": {
+      "thanks": "Terima kasih, ulasan Anda sudah tersimpan.",
+      "date": "Dikirim {date}"
+    },
+    "loadError": "Ulasan belum dapat dimuat. Muat ulang halaman ini sebentar lagi.",
+    "summary": {
+      "label": "Nilai {average} dari 5, {count, plural, other {# ulasan}}",
+      "count": "({count, plural, other {# ulasan}})",
+      "show": "Lihat ulasan",
+      "listLabel": "Ulasan terbaru {service}",
+      "cleaner": "Petugas {name}"
+    }
+  },
+  "AuthShell": {
+    "homeLink": "HomeKlin, halaman depan",
+    "back": "Kembali ke beranda",
+    "panelLabel": "Tentang HomeKlin",
+    "tagline": "Satu pintu untuk <accent>semua</accent> akun HomeKlin",
+    "lead": "Pelanggan, petugas, dan tim HomeKlin masuk dari sini. Setelah masuk, Anda langsung sampai di halaman Anda.",
+    "featureLive": "Pantau pembersihan secara langsung",
+    "featureRecordings": "Rekaman tersedia selama 7 hari",
+    "featureHelp": "Bantuan dari tim HomeKlin"
+  },
+  "LoginPage": {
+    "metaTitle": "Masuk",
+    "title": "Masuk",
+    "leadCode": "Masukkan email akun Anda, lalu kami kirim kode 6 angka untuk masuk.",
+    "leadPassword": "Masuk dengan email dan kata sandi akun Anda.",
+    "linkExpired": "Tautan di email ini sudah tidak berlaku. Masuk dengan kode yang kami kirim ke email Anda untuk melihat pesanan.",
+    "helpPrompt": "Butuh bantuan untuk masuk?",
+    "helpLink": "Hubungi tim HomeKlin"
+  },
+  "SignupPage": {
+    "metaTitle": "Daftar",
+    "title": "Daftar",
+    "lead": "Buat akun untuk memesan, membayar, dan menonton pekerjaan di rumah Anda secara langsung."
+  },
+  "Auth": {
+    "fields": {
+      "email": "Email",
+      "password": "Kata sandi",
+      "showPassword": "Tampilkan kata sandi",
+      "fullName": "Nama lengkap",
+      "passwordHint": "Minimal 8 karakter."
+    },
+    "login": {
+      "submit": "Masuk",
+      "pending": "Sedang masuk…"
+    },
+    "errors": {
+      "emailRequired": "Masukkan email Anda.",
+      "emailInvalid": "Periksa penulisan email Anda, misalnya nama@domain.com.",
+      "passwordRequired": "Masukkan kata sandi Anda.",
+      "passwordTooShort": "Kata sandi minimal 8 karakter.",
+      "passwordTooLong": "Kata sandi terlalu panjang. Gunakan paling banyak 72 karakter.",
+      "nameRequired": "Masukkan nama lengkap Anda.",
+      "nameTooLong": "Nama terlalu panjang. Gunakan paling banyak 120 karakter.",
+      "invalidCredentials": "Email atau kata sandi salah. Periksa lagi, lalu coba masuk kembali.",
+      "emailTaken": "Email ini sudah terdaftar. Silakan masuk dengan email tersebut.",
+      "rateLimited": "Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.",
+      "weakPassword": "Kata sandi ini terlalu mudah ditebak. Pilih kata sandi lain.",
+      "emailRejected": "Email ini tidak dapat digunakan. Gunakan alamat email lain.",
+      "confirmEmail": "Email Anda belum dikonfirmasi. Pilih Kode email di atas, masukkan email Anda, lalu ketik kode 6 angka yang kami kirim.",
+      "unavailable": "Permintaan Anda belum dapat diproses. Coba lagi sebentar lagi.",
+      "codeInvalid": "Kode salah atau sudah tidak berlaku. Periksa email Anda atau kirim kode baru."
+    },
+    "signup": {
+      "submit": "Buat akun",
+      "pending": "Sedang membuat akun…",
+      "codeTitle": "Masukkan kode dari email",
+      "codeSentTo": "Kami sudah mengirim kode 6 angka ke <strong>{email}</strong>. Masukkan kode itu untuk mengaktifkan akun Anda.",
+      "verify": "Aktifkan akun",
+      "verifying": "Sedang mengaktifkan…",
+      "switchPrompt": "Sudah punya akun?",
+      "switchLink": "Masuk"
+    }
+  },
+  "AuthLogin": {
+    "submitCode": "Kirim kode",
+    "pendingCode": "Mengirim kode…",
+    "verify": "Masuk",
+    "verifying": "Sedang masuk…",
+    "codeTitle": "Masukkan kode dari email",
+    "codeSentTo": "Jika <strong>{email}</strong> terdaftar di HomeKlin, kami sudah mengirim kode 6 angka ke email itu.",
+    "forgotPassword": "Lupa kata sandi? Masuk dengan kode email",
+    "modeLabel": "Cara masuk",
+    "modes": {
+      "code": {
+        "title": "Kode email",
+        "hint": "Tanpa kata sandi"
+      },
+      "password": {
+        "title": "Kata sandi",
+        "hint": "Email + sandi"
+      }
+    },
+    "signupPrompt": "Belum punya akun?",
+    "signupLink": "Daftar"
+  },
+  "CodeEntry": {
+    "codeLabel": "Kode 6 angka",
+    "codeHint": "Belum ada emailnya? Periksa juga folder spam.",
+    "resend": "Kirim ulang kode",
+    "resendIn": "Kirim ulang kode dalam {seconds} detik",
+    "changeEmail": "Ganti email",
+    "resent": "Kode baru sudah dikirim. Gunakan kode yang terbaru."
+  },
+  "AccountChip": {
+    "signIn": "Masuk",
+    "account": "{name}, akun Anda",
+    "accountNoName": "Akun Anda",
+    "dashboard": "{name}, dasbor Anda",
+    "dashboardNoName": "Dasbor Anda"
+  },
+  "AccountSummary": {
+    "signedInAs": "Masuk sebagai",
+    "noName": "Akun HomeKlin"
+  },
+  "SignOut": {
+    "submit": "Keluar",
+    "pending": "Sedang keluar…"
+  },
+  "GateFallback": {
+    "loading": "Memuat…"
+  },
+  "AdminOrderPage": {
+    "title": "Detail pesanan",
+    "back": "Kembali ke pemantauan langsung",
+    "subtitle": "Pesanan {code}, {day}, {window}",
+    "openChat": "Buka obrolan pelanggan",
+    "asideLabel": "Pelanggan, petugas, pembayaran, status",
+    "notFoundTitle": "Pesanan tidak ditemukan",
+    "notFoundBody": "Nomor pesanan ini tidak ada atau belum dibayar. Pilih pekerjaan dari pemantauan langsung.",
+    "errorTitle": "Pesanan belum dapat dimuat.",
+    "errorBody": "Muat ulang halaman ini sebentar lagi.",
+    "state": {
+      "unassigned": "Belum ada petugas",
+      "assigned": "Belum check-in",
+      "active": "Sedang berlangsung",
+      "weak": "Sinyal lemah",
+      "disconnected": "Terputus",
+      "inProgress": "Sedang dikerjakan",
+      "completed": "Selesai"
+    },
+    "video": {
+      "title": "Siaran langsung",
+      "activeNote": "Siaran langsung aktif, check-in {time}.",
+      "activeNoteNoTime": "Siaran langsung aktif.",
+      "weakNote": "Sinyal siaran lemah, dilaporkan pukul {time}.",
+      "disconnectedNote": "Siaran terputus pukul {time}. Petugas belum tersambung kembali.",
+      "waitingNote": "Siaran dimulai setelah petugas check-in di alamat.",
+      "unassignedNote": "Agensi belum menugaskan petugas, jadi belum ada siaran.",
+      "noStreamFrame": "Belum ada siaran",
+      "noStreamNote": "Petugas check-in pukul {time}, tetapi belum memulai siaran.",
+      "endedFrame": "Siaran berakhir",
+      "completedNote": "Pekerjaan selesai pukul {time}.",
+      "playRecording": "Putar rekaman",
+      "recordingExpired": "Rekaman sudah dihapus setelah 7 hari.",
+      "recordingNone": "Pekerjaan ini tidak memiliki rekaman.",
+      "retention": "Rekaman tersimpan 7 hari setelah pekerjaan selesai, lalu dihapus otomatis.",
+      "callCleaner": "Telepon petugas"
+    },
+    "details": {
+      "title": "Detail pesanan",
+      "service": "Layanan",
+      "schedule": "Jadwal",
+      "scheduleValue": "{day}, {window}",
+      "duration": "Perkiraan durasi",
+      "area": "Area",
+      "address": "Alamat",
+      "note": "Catatan pelanggan",
+      "noNote": "Tidak ada catatan."
+    },
+    "customer": {
+      "title": "Pelanggan",
+      "fallback": "Pelanggan",
+      "noPhone": "Nomor telepon tidak tercatat",
+      "call": "Telepon"
+    },
+    "cleaner": {
+      "title": "Petugas dan agensi",
+      "role": "Petugas {agency}",
+      "none": "Agensi belum menugaskan petugas.",
+      "agency": "Agensi",
+      "area": "Area layanan",
+      "call": "Telepon",
+      "noPhone": "Agensi belum mengisi nomor HP petugas ini."
+    },
+    "payment": {
+      "title": "Pembayaran",
+      "paid": "Lunas",
+      "price": "Harga pelanggan",
+      "agencyFee": "Imbalan agensi",
+      "agencyFeePercent": "Imbalan agensi ({percent}%)",
+      "income": "Pendapatan HomeKlin",
+      "estimate": "perkiraan",
+      "estimateNote": "Imbalan pasti tercatat setelah petugas check-out.",
+      "method": "Dibayar dengan {method}",
+      "status": {
+        "pending_payment": "Menunggu pembayaran",
+        "failed": "Pembayaran gagal",
+        "cancelled": "Dibatalkan",
+        "paid": "Lunas"
+      },
+      "methods": {
+        "gopay": "GoPay",
+        "shopeepay": "ShopeePay",
+        "qris": "QRIS",
+        "bank_transfer": "transfer bank",
+        "credit_card": "kartu kredit atau debit",
+        "cstore": "gerai ritel",
+        "other": "metode lain"
+      }
+    },
+    "timeline": {
+      "title": "Status pekerjaan",
+      "steps": {
+        "assigned": "Ditugaskan",
+        "checkedIn": "Check-in di alamat",
+        "weak": "Sinyal lemah",
+        "disconnected": "Siaran terputus",
+        "completed": "Selesai",
+        "created": "Dipesan",
+        "paid": "Dibayar"
+      },
+      "states": {
+        "done": "sudah",
+        "problem": "ada kendala",
+        "pending": "belum"
+      },
+      "notYet": "Belum",
+      "dated": "{date}, {time}"
+    }
+  },
+  "AdminFaqForm": {
+    "fields": {
+      "questionId": "Pertanyaan (Indonesia)",
+      "questionIdPlaceholder": "Tulis pertanyaan",
+      "questionEn": "Pertanyaan (Inggris)",
+      "questionEnPlaceholder": "Write the question",
+      "answerId": "Jawaban (Indonesia)",
+      "answerIdPlaceholder": "Tulis jawaban",
+      "answerEn": "Jawaban (Inggris)",
+      "answerEnPlaceholder": "Write the answer",
+      "keywords": "Kata kunci (pisahkan dengan koma)",
+      "keywordsHint": "Kata lain yang dicari pelanggan, dalam bahasa apa pun.",
+      "keywordsPlaceholder": "Contoh: pesan, jadwal, pembayaran",
+      "sortOrder": "Urutan",
+      "sortOrderHint": "Angka kecil tampil lebih dulu.",
+      "published": "Tampilkan di halaman bantuan",
+      "publishedHint": "Tanpa centang, pertanyaan menjadi Draf dan tidak tampil untuk pelanggan."
+    },
+    "submitCreate": "Simpan pertanyaan",
+    "submitEdit": "Simpan perubahan",
+    "pending": "Menyimpan…",
+    "cancel": "Batal",
+    "errorSummary": "{count, plural, other {Periksa # kolom yang ditandai.}}",
+    "errors": {
+      "questionRequired": "Masukkan pertanyaan.",
+      "questionTooShort": "Pertanyaan paling sedikit 5 karakter.",
+      "questionTooLong": "Pertanyaan paling banyak 200 karakter.",
+      "answerRequired": "Masukkan jawaban.",
+      "answerTooShort": "Jawaban paling sedikit 5 karakter.",
+      "answerTooLong": "Jawaban paling banyak 2.000 karakter.",
+      "keywordsTooLong": "Kata kunci paling banyak 300 karakter.",
+      "sortOrderInvalid": "Tulis urutan sebagai angka bulat dari 0 sampai 9999."
+    },
+    "formErrors": {
+      "forbidden": "Hanya admin yang dapat mengubah pertanyaan umum. Masuk dengan akun admin, lalu coba lagi.",
+      "notFound": "Pertanyaan ini tidak ditemukan lagi. Muat ulang daftar, lalu coba lagi.",
+      "unavailable": "Perubahan belum dapat disimpan. Coba lagi sebentar lagi."
+    }
+  },
+  "BookingSteps": {
+    "label": "Langkah pemesanan",
+    "steps": {
+      "service": "Layanan",
+      "details": "Pesan",
+      "payment": "Bayar"
+    },
+    "doneSuffix": ", selesai",
+    "progress": "Langkah {step} dari 3",
+    "allDone": "Semua langkah selesai"
+  },
+  "BookingHeader": {
+    "back": "Kembali",
+    "toOrders": "Ke pesanan Anda"
+  },
+  "ServiceStep": {
+    "areaTitle": "Area Anda",
+    "areaLead": "Jam kosong menyesuaikan area rumah Anda.",
+    "windowsTitle": "Jam kosong di {area}",
+    "windowsLead": "Durasi {duration}. Petugas tiba dalam rentang jam yang Anda pilih.",
+    "windowsLeadNoService": "Pilih layanan di atas untuk melihat jam yang cocok dengannya.",
+    "dayLabel": "Tanggal",
+    "dayFull": "{day} (penuh)",
+    "windowsError": "Jam kosong tidak dapat dimuat saat ini. Muat ulang halaman untuk mencoba lagi.",
+    "windowsEmpty": "Semua jam di {area} untuk {days, plural, other {# hari}} ke depan sudah terisi. Coba lagi nanti, atau pilih area lain.",
+    "chipsLegend": "Jam datang, {day}",
+    "timeNote": "Waktu dalam WIB (waktu Jakarta). Jam yang penuh tidak dapat dipilih.",
+    "summaryTitle": "Ringkasan",
+    "summaryService": "Layanan",
+    "summaryNoService": "Belum dipilih",
+    "summaryArea": "Area",
+    "summarySchedule": "Jadwal",
+    "summaryWindow": "{start}-{end} WIB",
+    "summaryNoWindow": "Belum dipilih",
+    "total": "Total",
+    "totalNote": "Harga penuh, tanpa biaya tambahan.",
+    "submit": "Pesan sekarang",
+    "chooseServiceFirst": "Pilih layanan dulu untuk melanjutkan.",
+    "nextNote": "Untuk memesan, masuk atau buat akun dulu. Alamat dan nomor HP Anda diisi di langkah berikutnya.",
+    "asideLabel": "Ringkasan pesanan",
+    "servicesLegend": "Pilih satu layanan",
+    "serviceMissing": "Pilih salah satu layanan untuk melanjutkan.",
+    "nextNoteSignedIn": "Alamat dan nomor HP Anda diisi di langkah berikutnya.",
+    "barNoService": "Belum ada layanan",
+    "barNoTime": "Jam belum dipilih",
+    "barWindow": "{start}-{end} WIB"
+  },
+  "PaymentMethod": {
+    "qris": "QRIS",
+    "bankTransfer": "Virtual account",
+    "card": "Kartu kredit atau debit",
+    "ewallet": "Dompet digital",
+    "store": "Gerai ritel",
+    "other": "Metode lain"
+  },
+  "OrderHero": {
+    "region": "Petugas HomeKlin",
+    "eyebrow": "Petugas HomeKlin Anda",
+    "role": "Petugas HomeKlin",
+    "photoAlt": "Foto {name}",
+    "unassignedName": "Petugas sedang kami tugaskan",
+    "headlineAwaiting": "Menunggu konfirmasi selesai",
+    "headlineMissed": "Pesanan ini tidak terlaksana",
+    "missedName": "Tidak ada Petugas",
+    "missedBody": "Jadwalnya sudah lewat. Hubungi bantuan bila Anda perlu jadwal baru.",
+    "unassignedBody": "Nama dan fotonya tampil di sini setelah ditugaskan.",
+    "checkedInFact": "Check-in di alamat Anda pukul {time} WIB",
+    "liveFact": "Dapat ditonton langsung dari halaman ini",
+    "livePill": "Sedang berlangsung",
+    "headlineUnassigned": "Pesanan Anda sudah dibayar",
+    "headlineAssigned": "Petugas HomeKlin datang sesuai jadwal",
+    "headlineCheckedIn": "Petugas sudah check-in pukul {time} WIB",
+    "headlineDone": "Pekerjaan selesai pukul {time} WIB",
+    "orderLine": "Pesanan {code}, {service}, {arrival}",
+    "privacy": "Hanya Anda dan tim pemantau HomeKlin yang dapat menonton.",
+    "watch": "Tonton langsung"
+  },
+  "OrderTimeline": {
+    "title": "Status pekerjaan",
+    "listLabel": "Perkembangan pekerjaan",
+    "when": "{day}, {time} WIB",
+    "estimate": "Perkiraan {time} WIB. Tautan rekaman dikirim ke email Anda.",
+    "state": {
+      "done": "Sudah:",
+      "current": "Sekarang:",
+      "upcoming": "Berikutnya:"
+    },
+    "steps": {
+      "awaiting": "Menunggu konfirmasi selesai",
+      "ordered": {
+        "done": "Dipesan",
+        "current": "Dipesan",
+        "upcoming": "Dipesan"
+      },
+      "paid": {
+        "done": "Dibayar",
+        "current": "Menunggu pembayaran",
+        "upcoming": "Dibayar"
+      },
+      "assigned": {
+        "done": "Petugas ditugaskan",
+        "current": "Menugaskan Petugas",
+        "upcoming": "Petugas ditugaskan"
+      },
+      "checkedIn": {
+        "done": "Check-in di alamat Anda pukul {time} WIB",
+        "current": "Check-in di alamat Anda",
+        "upcoming": "Petugas check-in di alamat"
+      },
+      "inProgress": {
+        "done": "Dikerjakan",
+        "current": "Sedang berlangsung",
+        "upcoming": "Sedang berlangsung"
+      },
+      "completed": {
+        "done": "Selesai pukul {time} WIB",
+        "current": "Selesai",
+        "upcoming": "Selesai"
+      }
+    }
+  },
+  "PaymentStep": {
+    "title": "Pembayaran",
+    "lead": "Pilih cara membayar. Total yang Anda bayar sama dengan harga layanan.",
+    "closedLead": {
+      "pending_payment": "Bayar pesanan ini agar jadwalnya tetap untuk Anda.",
+      "paid": "Pesanan ini sudah dibayar.",
+      "failed": "Pembayaran tidak berhasil, jadi jadwal ini tidak lagi kami simpan.",
+      "cancelled": "Pesanan ini dibatalkan, jadi jadwal ini tidak lagi kami simpan."
+    },
+    "closedBody": "Pesanan ini tidak dapat dibayar lagi. Pilih jadwal baru untuk memesan.",
+    "bookAgain": "Pesan lagi",
+    "sandboxBodyNoCard": "Selesaikan dengan simulator Midtrans.",
+    "sandboxBody": "Selesaikan dengan simulator Midtrans atau kartu uji.",
+    "orderLabel": "Pesanan Anda",
+    "orderTitle": "Pesanan Anda",
+    "fields": {
+      "code": "Nomor pesanan",
+      "service": "Layanan",
+      "window": "Jadwal kedatangan",
+      "area": "Area",
+      "address": "Alamat"
+    },
+    "total": "Total",
+    "seeOrder": "Lihat detail pesanan",
+    "emailNoteTitle": "Setelah pembayaran, kami mengirim email.",
+    "emailNoteBody": "Isinya detail pesanan dan tautan ke halaman pesanan Anda. Profil Petugas HomeKlin menyusul setelah ditugaskan."
+  },
+  "PaymentChooser": {
+    "methodsTitle": "Metode pembayaran",
+    "methods": {
+      "qris": {
+        "title": "QRIS",
+        "body": "Scan kode QR dari aplikasi bank atau dompet digital apa pun."
+      },
+      "bank": {
+        "title": "Virtual account",
+        "body": "Transfer ke nomor virtual account dari bank pilihan Anda."
+      },
+      "card": {
+        "title": "Kartu kredit atau debit",
+        "body": "Visa dan Mastercard."
+      }
+    },
+    "bankLegend": "Bank",
+    "banks": {
+      "bca": "BCA",
+      "mandiri": "Mandiri",
+      "bni": "BNI",
+      "bri": "BRI"
+    },
+    "card": {
+      "number": "Nomor kartu",
+      "expiry": "Berlaku sampai (BB/TT)",
+      "cvv": "CVV",
+      "secure": "Nomor kartu dikirim langsung ke Midtrans dan tidak pernah sampai ke HomeKlin.",
+      "test": "Kartu uji: 4811 1111 1111 1114, berlaku sampai bulan dan tahun mana pun di masa depan, CVV 123. Kata sandi 3-D Secure: 112233."
+    },
+    "pending": "Memproses pembayaran",
+    "errors": {
+      "offline": "Tidak ada koneksi internet, jadi pembayaran belum dimulai. Coba lagi setelah tersambung.",
+      "cardFields": "Isi nomor kartu, tanggal berlaku, dan CVV dengan benar.",
+      "cardInvalid": "Kartu tidak diterima. Periksa nomor, tanggal berlaku, dan CVV Anda.",
+      "cardUnavailable": "Pembayaran kartu belum dapat dipakai sekarang. Pilih cara lain atau coba lagi nanti.",
+      "cardDeclined": "Kartu ditolak oleh bank. Pesanan ini tidak dapat dibayar lagi; pilih jadwal baru untuk memesan.",
+      "cardNotVerified": "Verifikasi kartu tidak berhasil. Pilih Ganti cara bayar untuk mencoba lagi."
+    },
+    "waiting": {
+      "title": "Menunggu pembayaran Anda",
+      "auto": "Halaman ini berubah sendiri setelah pembayaran kami terima.",
+      "change": "Ganti cara bayar",
+      "changing": "Memproses",
+      "expires": "Bayar sebelum {time} WIB",
+      "amount": "Jumlah yang dibayar",
+      "copy": "Salin",
+      "copied": "Tersalin",
+      "qris": {
+        "title": "Scan kode QR untuk membayar",
+        "body": "Buka aplikasi bank atau dompet digital apa pun, pilih scan QR, lalu arahkan ke kode ini.",
+        "alt": "Kode QRIS untuk membayar pesanan ini"
+      },
+      "va": {
+        "title": "Transfer ke virtual account {bank}",
+        "body": "Di aplikasi atau ATM {bank}, pilih transfer ke virtual account dan masukkan nomor ini. Jumlahnya terisi otomatis.",
+        "number": "Nomor virtual account"
+      },
+      "mandiri": {
+        "title": "Bayar lewat Mandiri",
+        "body": "Di Livin’ by Mandiri atau ATM Mandiri, pilih Bayar, lalu Multipayment. Masukkan kode perusahaan dan kode pembayaran ini.",
+        "biller": "Kode perusahaan",
+        "key": "Kode pembayaran"
+      },
+      "card": {
+        "title": "Pembayaran kartu sedang diproses",
+        "body": "Kami menunggu kabar dari bank. Jika verifikasi 3-D Secure tertutup sebelum selesai, pilih Ganti cara bayar untuk mencoba lagi."
+      },
+      "sandbox": {
+        "title": "Mode uji Midtrans",
+        "body": "Tidak ada uang yang dipindahkan. Untuk menyelesaikan pembayaran ini, buka simulator Midtrans dan masukkan nomor atau kode di atas.",
+        "link": "Buka simulator Midtrans"
+      }
+    },
+    "threeDs": {
+      "title": "Verifikasi kartu dari bank",
+      "close": "Tutup"
+    }
+  },
+  "PaymentConfirmed": {
+    "title": "Pembayaran berhasil",
+    "body": "Pesanan {code} sudah dibayar. Detail pesanan dikirim ke email Anda, dan nama serta foto Petugas HomeKlin menyusul setelah ditugaskan.",
+    "spam": "Belum masuk? Periksa folder spam, atau <link>hubungi bantuan</link>.",
+    "nextTitle": "Yang terjadi selanjutnya",
+    "next": {
+      "email": {
+        "title": "Buka email dari HomeKlin",
+        "body": "Isinya detail pesanan, profil Petugas HomeKlin, dan tautan ke halaman pesanan Anda."
+      },
+      "dayOf": {
+        "title": "Buka halaman pesanan pada hari pekerjaan",
+        "body": "Di sana Anda melihat status dan menonton siaran langsung setelah Petugas check-in."
+      },
+      "recording": {
+        "title": "Rekaman dikirim lewat email terpisah",
+        "body": "Setelah pekerjaan selesai, tautan rekaman datang ke email yang sama. Rekaman tersedia 7 hari."
+      }
+    },
+    "summaryTitle": "Ringkasan pesanan",
+    "method": "Pembayaran",
+    "totalPaid": "Total dibayar",
+    "seeOrder": "Lihat pesanan",
+    "privacyTitle": "Hanya Anda dan tim pemantau HomeKlin yang dapat menonton.",
+    "privacyBody": "Siaran langsung dan rekaman dibuka dari halaman pesanan Anda."
+  },
+  "ResendEmail": {
+    "submit": "Kirim ulang email",
+    "pending": "Mengirim…",
+    "sent": "Email sudah kami kirim ulang.",
+    "errors": {
+      "notCustomer": "Sesi Anda sudah berakhir. Masuk lagi untuk meminta email.",
+      "notFound": "Pesanan ini tidak ditemukan di akun Anda.",
+      "tooSoon": "Email baru saja dikirim. Coba lagi dalam 5 menit.",
+      "unavailable": "Email belum dapat dikirim. Coba lagi dalam beberapa saat.",
+      "notResendable": "Email hanya bisa dikirim ulang untuk pesanan yang menunggu pembayaran atau sudah dibayar."
+    }
+  },
+  "OrderEmails": {
+    "title": "Email pesanan",
+    "body": "Tautan di email pesanan langsung memasukkan Anda ke akun ini. Jika email itu sampai ke orang lain, batalkan tautannya. Email berikutnya membawa tautan baru.",
+    "revoke": {
+      "submit": "Batalkan tautan email",
+      "pending": "Membatalkan…",
+      "done": "Tautan di email lama tidak bisa dibuka lagi.",
+      "errors": {
+        "notCustomer": "Sesi Anda sudah berakhir. Masuk lagi untuk membatalkan tautan.",
+        "notFound": "Pesanan ini tidak ditemukan di akun Anda.",
+        "unavailable": "Tautan belum dapat dibatalkan. Coba lagi dalam beberapa saat."
+      }
+    }
+  },
+  "OrdersOverview": {
+    "title": "Pesanan Anda",
+    "lead": "Di sini Anda melihat pesanan yang sedang berjalan dan yang akan datang. Pesanan yang sudah selesai ada di Riwayat pesanan.",
+    "leadNamed": "Halo, {name}. Di sini Anda melihat pesanan yang sedang berjalan dan yang akan datang. Pesanan yang sudah selesai ada di Riwayat pesanan.",
+    "bookAgain": "Pesan layanan lagi",
+    "ongoingTitle": "Sedang berlangsung",
+    "livePill": "Sedang berlangsung",
+    "orderLine": "Pesanan {code}, {arrival}",
+    "photoAlt": "Foto {name}",
+    "cleanerRole": "Petugas HomeKlin",
+    "cleanerCheckedIn": "Petugas HomeKlin, check-in pukul {time} WIB",
+    "recordingLater": "Rekaman tersedia setelah layanan selesai.",
+    "watch": "Tonton langsung",
+    "seeOrder": "Lihat pesanan",
+    "upcomingTitle": "Akan datang",
+    "ongoingEmptyTitle": "Tidak ada pesanan yang sedang berjalan",
+    "ongoingEmptyBody": "Pesanan yang menunggu pembayaran, menunggu jadwal, atau sedang dikerjakan muncul di sini. Pesanan yang sudah selesai ada di Riwayat pesanan.",
+    "emptyTitle": "Belum ada pesanan",
+    "emptyBody": "Pesanan Anda muncul di sini dengan statusnya, dari dibayar sampai selesai. Saat petugas bekerja, Anda dapat menonton siaran langsung dari halaman ini.",
+    "asideLabel": "Akun dan bantuan",
+    "accountTitle": "Akun Anda",
+    "accountBody": "Anda masuk dengan email yang Anda isi saat memesan. Tautan pesanan dan rekaman dikirim ke email ini.",
+    "recordingTitle": "Tentang rekaman",
+    "recordingFacts": {
+      "replay": "Dapat diputar ulang setelah pesanan selesai.",
+      "kept": "Tersedia 7 hari, lalu dihapus otomatis.",
+      "private": "Hanya Anda dan tim HomeKlin yang dapat melihatnya."
+    },
+    "seeRecordings": "Lihat semua rekaman",
+    "historyLinkTitle": "Riwayat pesanan",
+    "historyLinkBody": "{count, plural, other {# pesanan}} selesai atau tidak jadi, dan rekamannya"
+  },
+  "OrdersHistory": {
+    "title": "Riwayat pesanan",
+    "lead": "Semua pesanan yang sudah selesai atau tidak jadi, dari yang terbaru. Buka pesanan untuk melihat detailnya atau memutar ulang rekamannya.",
+    "ongoingNote": "{count, plural, other {# pesanan}} masih berjalan.",
+    "ongoingLink": "Lihat di Beranda",
+    "summaryLabel": "Ringkasan riwayat",
+    "stats": {
+      "done": "Pekerjaan selesai",
+      "recordings": "Rekaman tersedia",
+      "paid": "Total dibayar"
+    },
+    "filterLabel": "Saring riwayat",
+    "filters": {
+      "all": "Semua",
+      "done": "Selesai",
+      "notDone": "Tidak terlaksana"
+    },
+    "rowLine": "{code} · {start}-{end} WIB",
+    "emptyTitle": "Belum ada riwayat pesanan",
+    "emptyBody": "Pesanan yang sudah selesai, dibatalkan, atau gagal dibayar muncul di sini, lengkap dengan rekamannya.",
+    "filterEmptyTitle": "Tidak ada pesanan di sini",
+    "filterEmptyBody": "Belum ada pesanan dengan status ini. Pilih Semua untuk melihat seluruh riwayat.",
+    "monthSelect": "Pilih bulan",
+    "monthOption": "{month} ({count})",
+    "olderMonth": "Bulan sebelumnya",
+    "newerMonth": "Bulan berikutnya"
+  },
+  "SupportGuestForm": {
+    "offline": "Tidak ada koneksi internet, jadi pesan belum terkirim. Isian Anda masih ada; coba lagi setelah tersambung.",
+    "name": "Nama Anda",
+    "email": "Email (opsional)",
+    "emailHint": "Isi bila Anda ingin dihubungi lewat email juga.",
+    "question": "Pertanyaan Anda",
+    "tooShort": "Tulis pertanyaan Anda, paling sedikit 5 karakter.",
+    "submit": "Chat dengan admin",
+    "pending": "Membuka chat…"
+  },
+  "Replay": {
+    "title": "Rekaman pekerjaan",
+    "backToCode": "Pesanan {code}",
+    "lead": "{service}, {day}, {start} sampai {end} WIB",
+    "asideLabel": "Rekaman Anda dan bantuan",
+    "listTitle": "Rekaman Anda",
+    "listNote": "Rekaman yang lebih dari 7 hari dihapus otomatis dan tidak bisa dipulihkan.",
+    "rowLine": "{code}, {day}, {detail}",
+    "rowSelected": "sedang dipilih",
+    "rowDeleted": "sudah dihapus",
+    "rowDaysLeft": "{days, plural, other {# hari}} lagi",
+    "rowSoon": "kurang dari sehari lagi",
+    "emptyTitle": "Belum ada rekaman",
+    "emptyBody": "Rekaman muncul di sini setelah Petugas HomeKlin check-out dari pekerjaan yang disiarkan, dan tersedia 7 hari.",
+    "toOrders": "Ke pesanan Anda",
+    "errorTitle": "Rekaman belum bisa ditampilkan",
+    "errorBody": "Ada gangguan saat membaca pesanan Anda. Muat ulang halaman untuk mencoba lagi.",
+    "retry": "Muat ulang",
+    "open": "Buka halaman rekaman"
+  },
+  "TimeChip": {
+    "label": "{start} sampai {end} WIB",
+    "fullLabel": "{start} sampai {end} WIB, penuh",
+    "range": "{start}-{end}",
+    "full": "penuh"
+  },
+  "BookingTrust": {
+    "line": "Petugas HomeKlin check-in di alamat Anda, dan hanya Anda serta tim pemantau HomeKlin yang dapat menonton siarannya."
+  },
+  "BookingBar": {
+    "label": "Pilihan Anda"
+  }
+}
